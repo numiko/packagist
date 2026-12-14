@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/social-share-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/social-share-block.git",
                     "reference": "bcf19c418944d4db56379770f6dfd929e7143150"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/social-share-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/social-share-block.git",
                     "reference": "ef04d488de303d351933a941ab8dab6dceff7e81"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/social-share-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/social-share-block.git",
                     "reference": "6af84630961d8c216eb56282398c8e96b8fe3b5f"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.0.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/social-share-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/social-share-block.git",
                     "reference": "292e2f99830609e07cf03369725d5bb2a4f8a5ce"
                 },
                 "dist": {

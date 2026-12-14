@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migration-logging.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migration-logging.git",
                     "reference": "7378545595dadc59da8af5681759ab7e94976e4d"
                 },
                 "dist": {
@@ -52,7 +52,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migration-logging.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migration-logging.git",
                     "reference": "16c55f56cf126bcd8cc2504cb00ca67717a0856e"
                 },
                 "dist": {
@@ -97,7 +97,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migration-logging.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migration-logging.git",
                     "reference": "069ab6d0f306974fee432441dca8ef051eb25f2b"
                 },
                 "dist": {
@@ -141,7 +141,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migration-logging.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migration-logging.git",
                     "reference": "8d54bf6570acb441471e92301e84948556f2c339"
                 },
                 "dist": {

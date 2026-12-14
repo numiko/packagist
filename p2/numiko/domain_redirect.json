@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "ab5ec3ab431e85a91411159e735ed871de63acf2"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "5ec0e86125d2e31e8ab42058d9a8bbcc5019cddf"
                 },
                 "dist": {
@@ -67,7 +67,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "31b0bd03af287556cf7e7753b71ab9b80a759b9b"
                 },
                 "dist": {
@@ -97,7 +97,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "4749a1593be6ede28dbd5624924736ce4b0873e5"
                 },
                 "dist": {
@@ -127,7 +127,7 @@
                 "version_normalized": "8.1.3.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "0bc818c2b0b35d8c45b2adfb0be18150fe3f59a8"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "8.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "1d514b012aac4cf715bd2c99cd66150061632cc1"
                 },
                 "dist": {
@@ -187,7 +187,7 @@
                 "version_normalized": "8.1.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "c68c582d826afeb7f20e0588d0dff087e3a27706"
                 },
                 "dist": {
@@ -217,7 +217,7 @@
                 "version_normalized": "8.1.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "daf9383ca1b23249ce2bd1b40192721fcd9c47f7"
                 },
                 "dist": {
@@ -247,7 +247,7 @@
                 "version_normalized": "8.1.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "8239d1aecf955e9f41057c6ab831c69cad477d9e"
                 },
                 "dist": {
@@ -277,7 +277,7 @@
                 "version_normalized": "8.1.8.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "5c4664374137b9ac3b1123af9e8f462b21b77a2f"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "8.1.9.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "07640de16ec31ab1e8a20e5dc5d7c84994111002"
                 },
                 "dist": {
@@ -337,7 +337,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "1ea873aa2146d2ef55f1f6fd991eb80b7e16f825"
                 },
                 "dist": {
@@ -367,7 +367,7 @@
                 "version_normalized": "8.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "42b5c781fa8cffdc57f9f7a59e20a98190530f9f"
                 },
                 "dist": {
@@ -397,7 +397,7 @@
                 "version_normalized": "8.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "1601ba974b4ab8f2a3874b3a227d3e53c915dd57"
                 },
                 "dist": {
@@ -427,7 +427,7 @@
                 "version_normalized": "8.2.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "95a218afeaab0a982e3fde228fb26fcdd793faf3"
                 },
                 "dist": {
@@ -457,7 +457,7 @@
                 "version_normalized": "8.2.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "5cac34f888406c527ae8ee2c5de1e0edaa6bf154"
                 },
                 "dist": {
@@ -487,7 +487,7 @@
                 "version_normalized": "8.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "1db7a3b27b44655c061d029b3974412ccd509f0b"
                 },
                 "dist": {
@@ -517,7 +517,7 @@
                 "version_normalized": "8.3.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "4390dce852ed302f17e9a9c4d84be67c15091266"
                 },
                 "dist": {
@@ -547,7 +547,7 @@
                 "version_normalized": "8.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "4d570037e427b41d4dc8913e45b86bba3da93429"
                 },
                 "dist": {
@@ -577,7 +577,7 @@
                 "version_normalized": "8.4.1.0-alpha1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "b7a7a20261eac61454e4b94facac996e86f6124e"
                 },
                 "dist": {
@@ -607,7 +607,7 @@
                 "version_normalized": "8.4.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "b7a7a20261eac61454e4b94facac996e86f6124e"
                 },
                 "dist": {
@@ -637,7 +637,7 @@
                 "version_normalized": "8.4.1.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "49d45dda69afa56e36b87900846001d8b57cc001"
                 },
                 "dist": {
@@ -667,7 +667,7 @@
                 "version_normalized": "8.5.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "49d45dda69afa56e36b87900846001d8b57cc001"
                 },
                 "dist": {
@@ -697,7 +697,7 @@
                 "version_normalized": "8.6.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "abcc9d660fbbeebe1590a33f7fc7949c441e5205"
                 },
                 "dist": {
@@ -731,7 +731,7 @@
                 "version_normalized": "8.6.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "71be4c81cacddd28cb589aa2f46a45df752bf9e7"
                 },
                 "dist": {
@@ -765,7 +765,7 @@
                 "version_normalized": "8.6.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-redirect.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-redirect.git",
                     "reference": "a323666e4c893da1a26952277c9c2f9f944dab3f"
                 },
                 "dist": {

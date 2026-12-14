@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "d00dbe279e7af9a750ba188861abdd4d3348c4ec"
                 },
                 "dist": {
@@ -26,7 +26,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "2f2786f4f1882664eec1ceaedd59fe18b528c491"
                 },
                 "dist": {
@@ -45,7 +45,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "79dc91dd3f671b82e70ca4169260c1c831a5a549"
                 },
                 "dist": {
@@ -64,7 +64,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "f11dc2f2c0f8a3ea15ddd68a165fac11244b92fa"
                 },
                 "dist": {
@@ -83,7 +83,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "5abf00009ab899fade3cb182e4068707410014b4"
                 },
                 "dist": {
@@ -105,7 +105,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "1bdb2dcffe39dba6ac74ed5877bcba8a87872126"
                 },
                 "dist": {
@@ -127,7 +127,7 @@
                 "version_normalized": "1.1.10.0-alpha1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "8005e0213c5a0eda692c415fe9d2ceb01e8e4088"
                 },
                 "dist": {
@@ -151,7 +151,7 @@
                 "version_normalized": "1.1.10.0-alpha2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "a87f82bd97b339c00c2fe918c676ff557fa5824c"
                 },
                 "dist": {
@@ -175,7 +175,7 @@
                 "version_normalized": "1.1.10.0-alpha3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "2b0e0e1bed95e4dd6e074fb05335d424a800037e"
                 },
                 "dist": {
@@ -199,7 +199,7 @@
                 "version_normalized": "1.1.10.0-alpha4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "a65cb9a603ca529c93aef11d7c13589ec3000119"
                 },
                 "dist": {
@@ -223,7 +223,7 @@
                 "version_normalized": "1.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "cd2313108475d5884c61c968dd254a299aacd0e0"
                 },
                 "dist": {
@@ -246,7 +246,7 @@
                 "version_normalized": "1.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "b05ec448f4fa7f380aad47244e8fb4756e3bca40"
                 },
                 "dist": {
@@ -269,7 +269,7 @@
                 "version_normalized": "1.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "04322e53003640200c836435767a53269867fa34"
                 },
                 "dist": {
@@ -292,7 +292,7 @@
                 "version_normalized": "1.1.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "299f7fb34e150b6a93aba9563d825bc83b3f4eb9"
                 },
                 "dist": {
@@ -315,7 +315,7 @@
                 "version_normalized": "1.1.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "9d4c3359a3d918f1b01cb4bc227d298aac6d3c7d"
                 },
                 "dist": {
@@ -338,7 +338,7 @@
                 "version_normalized": "1.1.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "1b1eebed6800e3d4368a024c084d56a79a2b061e"
                 },
                 "dist": {
@@ -361,7 +361,7 @@
                 "version_normalized": "1.1.7.0-alpha1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "0aa4583ecf6f85cb4d64f4d1d5a951dddeb331f3"
                 },
                 "dist": {
@@ -384,7 +384,7 @@
                 "version_normalized": "1.1.7.0-alpha2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "525e4153b70ecb2f9fd59d32c4ad862ea70f8e4d"
                 },
                 "dist": {
@@ -407,7 +407,7 @@
                 "version_normalized": "1.1.8.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "eef1867fa3cb1766b72f3b7e4d1c31b86278f6b8"
                 },
                 "dist": {
@@ -431,7 +431,7 @@
                 "version_normalized": "1.1.8.0-alpha1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "7c2eb6b7976a6e31c6dbb188172135c23e415766"
                 },
                 "dist": {
@@ -455,7 +455,7 @@
                 "version_normalized": "1.1.9.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "fadbf3968ba7e77e1eeaf5c4ab16a77eeb4476ba"
                 },
                 "dist": {
@@ -479,7 +479,7 @@
                 "version_normalized": "1.1.9.0-alpha1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "7c2eb6b7976a6e31c6dbb188172135c23e415766"
                 },
                 "dist": {
@@ -503,7 +503,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "7214ac36aebef446d9005641261eadbb8dc14508"
                 },
                 "dist": {

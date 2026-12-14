@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "08c234b55f761cf5aa274ccbc9546e4760f2abdb"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "2f1fd7d62bacd86afab26dd01e2ad7e44f466197"
                 },
                 "dist": {
@@ -67,7 +67,7 @@
                 "version_normalized": "1.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "61d4d0191d91a9552d0e7c87ba2268b1882d56ac"
                 },
                 "dist": {
@@ -97,7 +97,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "60bdc411875bdcc149b92977d1089bb56f7dbea3"
                 },
                 "dist": {
@@ -127,7 +127,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "75ef3f61adacfc148cc74fb63a003f212122da2e"
                 },
                 "dist": {

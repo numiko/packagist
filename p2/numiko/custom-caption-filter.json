@@ -7,7 +7,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "de138ed21034a77a4bfda6667e32fce961359fbf"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "00fc0e668fc9abcb23ec86624d0e5d5d5db676aa"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "5b6607f86ab029f6fba08b7e3d49fd774367fb04"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "481cf9afcccba66563c202f948fe2e016ce293be"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "819573efe7ee850eb5f415225b9dfa32e25061d1"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "3.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "1e8c6b3071efffce37705f2965074498cd6b1e8a"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "3.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "8e010b32b6c266cfbb4a6a9c6514dd99e50efa68"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "3.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "15c43ece34d1e8b1fc90a3a50022b619883445b5"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "3.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "8ef2f66b6f765ef6e3fb7f81126923baa61bb1d0"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "3.1.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "fb4bb7e74149d3fad8136e36de87016b99d074a8"
                 },
                 "dist": {
@@ -257,7 +257,7 @@
                 "version_normalized": "3.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "ca44f7416ebbd14319520dde143f2e3e720ae040"
                 },
                 "dist": {
@@ -282,7 +282,7 @@
                 "version_normalized": "3.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "735534ab34edb371b35f9f99f406400e5f9ce8f4"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "3.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "6b1bc46c2404c36954fadea461ad8265760044d1"
                 },
                 "dist": {
@@ -332,7 +332,7 @@
                 "version_normalized": "3.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "5e168bb39d0a5908ac69bd124686c8a6bf8801f1"
                 },
                 "dist": {
@@ -357,7 +357,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "da750cdb6c820972141ae2d45c9cb8acdb772624"
                 },
                 "dist": {
@@ -382,7 +382,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "eb88166accfd8c9d9b2f5e537627ca33a4465c4e"
                 },
                 "dist": {
@@ -407,7 +407,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "eda0af46064d3170c5e2a38f34d4d66f2745862c"
                 },
                 "dist": {

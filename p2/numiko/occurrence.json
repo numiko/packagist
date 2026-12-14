@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "78ce442a3f7ca6f9a2805ebdfdf94c72996e8c0e"
                 },
                 "dist": {
@@ -35,7 +35,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "f0e9975fbb6c85b810a41632ceb288f1da8e46c0"
                 },
                 "dist": {
@@ -63,7 +63,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "01be961a9cd6d8627339e712b1a5f8445f8a5c8e"
                 },
                 "dist": {
@@ -91,7 +91,7 @@
                 "version_normalized": "1.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "be4aae9c2a8ccdda598598734a7a558ea14ef9a7"
                 },
                 "dist": {
@@ -119,7 +119,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "b1a5ebd61ba3eefd3ce9511109820d107071b615"
                 },
                 "dist": {
@@ -147,7 +147,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "5318c288500a1d46ecc2b8fd74ea97482c5d9c09"
                 },
                 "dist": {
@@ -175,7 +175,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "0787758222bfee9bb1bdfede7ce67cdc874e291a"
                 },
                 "dist": {
@@ -203,7 +203,7 @@
                 "version_normalized": "1.0.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "d8915635c97f213f8f96e14453d169de72da910a"
                 },
                 "dist": {
@@ -231,7 +231,7 @@
                 "version_normalized": "1.0.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "13d3c33f9b3be4a80303a0acc56b192cfce7054a"
                 },
                 "dist": {
@@ -259,7 +259,7 @@
                 "version_normalized": "1.0.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "f6b6f329a7796388f7bba512c98e30b108b591b8"
                 },
                 "dist": {
@@ -287,7 +287,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "8f095025aa56596d4fcc7a72aafb4665e05628ca"
                 },
                 "dist": {
@@ -315,7 +315,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "7d0cd2772c3e94277a69d42da474288591facf24"
                 },
                 "dist": {
@@ -343,7 +343,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "b48518f968d9af402f64c4a2877d14525d246647"
                 },
                 "dist": {
@@ -371,7 +371,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "28195f703c0a622363b1e6083413aa10c0f7d86a"
                 },
                 "dist": {
@@ -399,7 +399,7 @@
                 "version_normalized": "1.5.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/occurrences.git",
+                    "url": "git@ssh.bitbucket.org:numiko/occurrences.git",
                     "reference": "053705499568d8d433a49501c3274d4c189ff572"
                 },
                 "dist": {

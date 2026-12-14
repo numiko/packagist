@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "9228de480dba94454d39c4c2e9eb5b2bff994fdb"
                 },
                 "dist": {
@@ -121,7 +121,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "7db1871091088842898bfbbe086a99ff1a1c46c3"
                 },
                 "dist": {
@@ -235,7 +235,7 @@
                 "version_normalized": "1.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "655bbe2f31d610a89fef96e4b35609ed634f2d0a"
                 },
                 "dist": {
@@ -349,7 +349,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "29bdfd6832ed95a15810f42fd62ba1a22c0391fa"
                 },
                 "dist": {
@@ -462,7 +462,7 @@
                 "version_normalized": "1.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "140f79723b62d432c695d81b89e812b71a720e16"
                 },
                 "dist": {
@@ -573,7 +573,7 @@
                 "version_normalized": "1.1.0.0-beta10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "3fe44568bc3670263dfb29cad90e67ee4b55f3d9"
                 },
                 "dist": {
@@ -684,7 +684,7 @@
                 "version_normalized": "1.1.0.0-beta11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "423342728772308348a5fe9dd30616a8d103611a"
                 },
                 "dist": {
@@ -795,7 +795,7 @@
                 "version_normalized": "1.1.0.0-beta12",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "412a7a4cadfa13e49d4aafb3dda4884168b1b4fc"
                 },
                 "dist": {
@@ -906,7 +906,7 @@
                 "version_normalized": "1.1.0.0-beta13",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "8e7a5875d5e08d3c5376edf5d544e1e42f246f87"
                 },
                 "dist": {
@@ -1018,7 +1018,7 @@
                 "version_normalized": "1.1.0.0-beta14",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "9808270d306c94879f65a2a50abd4790db10afe3"
                 },
                 "dist": {
@@ -1130,7 +1130,7 @@
                 "version_normalized": "1.1.0.0-beta15",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "c11390a3828188c104d061935117fb88532c88ef"
                 },
                 "dist": {
@@ -1242,7 +1242,7 @@
                 "version_normalized": "1.1.0.0-beta16",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "b4b6dd45ebed07dfc3ff32e8ec5adcbc3c9c723d"
                 },
                 "dist": {
@@ -1353,7 +1353,7 @@
                 "version_normalized": "1.1.0.0-beta17",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "4dea88a2ef6aed59247bd7d46815ebb5e1c3867e"
                 },
                 "dist": {
@@ -1466,7 +1466,7 @@
                 "version_normalized": "1.1.0.0-beta18",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "53fbbfaa55365fc086fc4e1916441cf3a15d1889"
                 },
                 "dist": {
@@ -1579,7 +1579,7 @@
                 "version_normalized": "1.1.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "1ff2d2427ee8d60a1488f85d831c9e38d9a029e5"
                 },
                 "dist": {
@@ -1691,7 +1691,7 @@
                 "version_normalized": "1.1.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "81db8f8cf91183c4996af3484386b3e5e4d9774e"
                 },
                 "dist": {
@@ -1803,7 +1803,7 @@
                 "version_normalized": "1.1.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "4fdb65988babb5765bcb6fee27bb1a9a92bba04e"
                 },
                 "dist": {
@@ -1915,7 +1915,7 @@
                 "version_normalized": "1.1.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e545f0d6be2f6d7a853026076bf9c4203fbb539b"
                 },
                 "dist": {
@@ -2027,7 +2027,7 @@
                 "version_normalized": "1.1.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "12232ffbfd99e674c622a4703a84bc4b44a23a0d"
                 },
                 "dist": {
@@ -2139,7 +2139,7 @@
                 "version_normalized": "1.1.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e33ec221bde2680b78e3cd8e3073aed02ff32d2d"
                 },
                 "dist": {
@@ -2251,7 +2251,7 @@
                 "version_normalized": "1.1.0.0-beta8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "9a8c30394f7e52381c0cf81ec210d5dc4efb8a75"
                 },
                 "dist": {
@@ -2362,7 +2362,7 @@
                 "version_normalized": "1.1.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "3d83f6de6f5402c20dd44a9fea773ecd71cc72c5"
                 },
                 "dist": {
@@ -2471,7 +2471,7 @@
                 "version_normalized": "1.1.1.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "d1985269c4f18815bc95e9963ef6bd6c5d7480b4"
                 },
                 "dist": {
@@ -2577,7 +2577,7 @@
                 "version_normalized": "1.1.1.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "1b90e0cb227b8e61a2d47a99b2b99d90ae3f74bc"
                 },
                 "dist": {
@@ -2682,7 +2682,7 @@
                 "version_normalized": "1.1.1.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "0c460454b4144719500f2ad3923ac6f3ced0e274"
                 },
                 "dist": {
@@ -2787,7 +2787,7 @@
                 "version_normalized": "1.1.2.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "bdb3d89d7ca02549bbcad7c2582980bd477c1623"
                 },
                 "dist": {
@@ -2900,7 +2900,7 @@
                 "version_normalized": "1.1.2.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "7ebb2e7c21b49c063404177ff59a83df64d39c7e"
                 },
                 "dist": {
@@ -3005,7 +3005,7 @@
                 "version_normalized": "1.1.2.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "5155dde226d593f52323b1a72ef8498b78f99ff2"
                 },
                 "dist": {
@@ -3110,7 +3110,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "3b0b9b99b8d9e90f2fbddcb9c5c11652a87844c5"
                 },
                 "dist": {
@@ -3219,7 +3219,7 @@
                 "version_normalized": "1.2.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "81c77c66e810ffd8dcdb68301f4c4922bccaad69"
                 },
                 "dist": {
@@ -3333,7 +3333,7 @@
                 "version_normalized": "1.2.0.0-beta10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "114ceadaeb3c57c359d686661f137452e8e7d01f"
                 },
                 "dist": {
@@ -3437,7 +3437,7 @@
                 "version_normalized": "1.2.0.0-beta11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "34b8c9a068eafa2bfe51b2847e86b4fcbf524c7a"
                 },
                 "dist": {
@@ -3541,7 +3541,7 @@
                 "version_normalized": "1.2.0.0-beta12",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "c35711eea3891547f20b1d651ab08371a916c0d0"
                 },
                 "dist": {
@@ -3645,7 +3645,7 @@
                 "version_normalized": "1.2.0.0-beta13",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "7c60c19e21fec000bf166876507f2f2955a0892d"
                 },
                 "dist": {
@@ -3749,7 +3749,7 @@
                 "version_normalized": "1.2.0.0-beta14",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "c1b5b0c36fc9f2b449ded08a8077c2030ab4e648"
                 },
                 "dist": {
@@ -3858,7 +3858,7 @@
                 "version_normalized": "1.2.0.0-beta15",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "2887df43d65ea6fecda3f3b8bd56fad3103fdbc0"
                 },
                 "dist": {
@@ -3967,7 +3967,7 @@
                 "version_normalized": "1.2.0.0-beta16",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "765db3fd8a8336ae11166a98b0bfa17788653355"
                 },
                 "dist": {
@@ -4076,7 +4076,7 @@
                 "version_normalized": "1.2.0.0-beta17",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "75fd5f04b077a878c04b62dda41fc1340050488c"
                 },
                 "dist": {
@@ -4186,7 +4186,7 @@
                 "version_normalized": "1.2.0.0-beta18",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "8e07f38e45ed5309afed59261188d8a14ce45f28"
                 },
                 "dist": {
@@ -4296,7 +4296,7 @@
                 "version_normalized": "1.2.0.0-beta19",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "00d72bce2bef2c84cf065b43a9b7b6c6b6f3d6d1"
                 },
                 "dist": {
@@ -4406,7 +4406,7 @@
                 "version_normalized": "1.2.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e5b4225f48c55751ca2e70517d5dc402006a6f2a"
                 },
                 "dist": {
@@ -4520,7 +4520,7 @@
                 "version_normalized": "1.2.0.0-beta20",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e48c7483e8b8a8e63e4f4454447600e86aee33da"
                 },
                 "dist": {
@@ -4630,7 +4630,7 @@
                 "version_normalized": "1.2.0.0-beta21",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "0c8fb668ac5ab0c79ef133a69ca51513b1c6d646"
                 },
                 "dist": {
@@ -4740,7 +4740,7 @@
                 "version_normalized": "1.2.0.0-beta22",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "0618ad0a09a0a65a2c20f251016e32382a6e077c"
                 },
                 "dist": {
@@ -4850,7 +4850,7 @@
                 "version_normalized": "1.2.0.0-beta23",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "b6b30ff2526a0c8e2a288f72e82af8746e7f77e6"
                 },
                 "dist": {
@@ -4960,7 +4960,7 @@
                 "version_normalized": "1.2.0.0-beta24",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "19287dfaf310b32f4de822654b9fba4c849b2abd"
                 },
                 "dist": {
@@ -5070,7 +5070,7 @@
                 "version_normalized": "1.2.0.0-beta25",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "1d3fea2bc12a6a423e3b5cbaedea2d98e9cdc6b0"
                 },
                 "dist": {
@@ -5180,7 +5180,7 @@
                 "version_normalized": "1.2.0.0-beta26",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "04e58b2634cb76fd44324bfef49327aaa384bab7"
                 },
                 "dist": {
@@ -5290,7 +5290,7 @@
                 "version_normalized": "1.2.0.0-beta27",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "651b6f1d2e540ec348845acd9fb30847d3e39024"
                 },
                 "dist": {
@@ -5400,7 +5400,7 @@
                 "version_normalized": "1.2.0.0-beta28",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "2b82320dd06b1d780a33efe3057b570ec4f3fb20"
                 },
                 "dist": {
@@ -5510,7 +5510,7 @@
                 "version_normalized": "1.2.0.0-beta29",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "818bbb908cf790ab53553ce9eb4023abbfee1553"
                 },
                 "dist": {
@@ -5620,7 +5620,7 @@
                 "version_normalized": "1.2.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "d5bc23c9bfbd7b68fb7701ad75d2ee04c5b0a316"
                 },
                 "dist": {
@@ -5726,7 +5726,7 @@
                 "version_normalized": "1.2.0.0-beta30",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "6acba8626eb1fbd42a35874733c4c662651673ba"
                 },
                 "dist": {
@@ -5836,7 +5836,7 @@
                 "version_normalized": "1.2.0.0-beta31",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "5dabc06502e0df906fad9199478765bc27e90255"
                 },
                 "dist": {
@@ -5946,7 +5946,7 @@
                 "version_normalized": "1.2.0.0-beta32",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "51c1cbdaa5e4bb1b24d50cdcccd079c7c40887df"
                 },
                 "dist": {
@@ -6055,7 +6055,7 @@
                 "version_normalized": "1.2.0.0-beta33",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e7bdc4a63d8f1dce6f0a9225a42c8793dbfcfc6c"
                 },
                 "dist": {
@@ -6164,7 +6164,7 @@
                 "version_normalized": "1.2.0.0-beta34",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "3b0b9b99b8d9e90f2fbddcb9c5c11652a87844c5"
                 },
                 "dist": {
@@ -6273,7 +6273,7 @@
                 "version_normalized": "1.2.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "18029b29f38791842441b6c1473f9f8850155793"
                 },
                 "dist": {
@@ -6379,7 +6379,7 @@
                 "version_normalized": "1.2.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "be550febe8db1d007dbad021e475885687d9c7fa"
                 },
                 "dist": {
@@ -6485,7 +6485,7 @@
                 "version_normalized": "1.2.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "d5b41b3d69ba9aa5d8ce05a91bedf99cfe90d69c"
                 },
                 "dist": {
@@ -6591,7 +6591,7 @@
                 "version_normalized": "1.2.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "ab89dc416bb2662cb8d7288a0ddd77952a86d89b"
                 },
                 "dist": {
@@ -6698,7 +6698,7 @@
                 "version_normalized": "1.2.0.0-beta8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "9afed14b6c66957ed80cd5c72ef6282b19378ea2"
                 },
                 "dist": {
@@ -6802,7 +6802,7 @@
                 "version_normalized": "1.2.0.0-beta9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "b414af0277a2b1381e3b3d57c5865670894d7ef3"
                 },
                 "dist": {
@@ -6906,7 +6906,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "2dc2f9c44cff64a82fdc660d0d72d557b6e6b22e"
                 },
                 "dist": {
@@ -7014,7 +7014,7 @@
                 "version_normalized": "1.3.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "52f1d0eb39bced0398c439f5f595037bda1abe9c"
                 },
                 "dist": {
@@ -7124,7 +7124,7 @@
                 "version_normalized": "1.3.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "c776595f8862862c986e9cf6e216c457a48b9ac7"
                 },
                 "dist": {
@@ -7235,7 +7235,7 @@
                 "version_normalized": "1.3.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "6e567b1b4eef8b77be115b850d3884c9927d1eaf"
                 },
                 "dist": {
@@ -7348,7 +7348,7 @@
                 "version_normalized": "1.3.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "6c148b17b2cadbb416455cd31e534ae6e88b1ec6"
                 },
                 "dist": {
@@ -7457,7 +7457,7 @@
                 "version_normalized": "1.3.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "6c0830452b6cf4c4627f4f1ed9b1b521849d7621"
                 },
                 "dist": {
@@ -7565,7 +7565,7 @@
                 "version_normalized": "1.3.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "8d26b23ce36bfb0640841140b0644b0e5e2d07b2"
                 },
                 "dist": {
@@ -7673,7 +7673,7 @@
                 "version_normalized": "1.3.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "2dc2f9c44cff64a82fdc660d0d72d557b6e6b22e"
                 },
                 "dist": {
@@ -7781,7 +7781,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "f45cf5a3b5c1a14983df9c2913af439b6c30f0d5"
                 },
                 "dist": {
@@ -7887,7 +7887,7 @@
                 "version_normalized": "1.4.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "cf49c2cdf0f415f3aca30ea91be94ed6098e1418"
                 },
                 "dist": {
@@ -7993,7 +7993,7 @@
                 "version_normalized": "1.4.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "15cb95e28166fdcc4aee966736fab5ed57b83d77"
                 },
                 "dist": {
@@ -8096,7 +8096,7 @@
                 "version_normalized": "1.4.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "ebf7be23a60fea317990102b50e53aa966a763b6"
                 },
                 "dist": {
@@ -8199,7 +8199,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "1614ce47481ffdddfad88a63b51b4124f18a288d"
                 },
                 "dist": {
@@ -8221,7 +8221,7 @@
                 "version_normalized": "1.5.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "d2fa64360f8b7abf36ca8770c6ec4a7782bf635c"
                 },
                 "dist": {
@@ -8243,7 +8243,7 @@
                 "version_normalized": "1.5.0.0-beta10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "025f6f629d6c8ff90c4ec37955eefd90acdc28e8"
                 },
                 "dist": {
@@ -8265,7 +8265,7 @@
                 "version_normalized": "1.5.0.0-beta11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "20cc706a0f0b839f0f8b6799087e9925d857a594"
                 },
                 "dist": {
@@ -8287,7 +8287,7 @@
                 "version_normalized": "1.5.0.0-beta12",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "2d65b6d9124c4127ceb71fa1998a9189fddd30d4"
                 },
                 "dist": {
@@ -8309,7 +8309,7 @@
                 "version_normalized": "1.5.0.0-beta13",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "5e137bddbfa092d32a1fdfbd945a85014a582f0e"
                 },
                 "dist": {
@@ -8331,7 +8331,7 @@
                 "version_normalized": "1.5.0.0-beta14",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "675842abb402fb867990e8e1dbefb6e705509ed8"
                 },
                 "dist": {
@@ -8353,7 +8353,7 @@
                 "version_normalized": "1.5.0.0-beta15",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "d6cc6eeabb248c78cf0a6edce6459b03592fd776"
                 },
                 "dist": {
@@ -8375,7 +8375,7 @@
                 "version_normalized": "1.5.0.0-beta16",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "d903d0fc4d91a3bb4a1920822fa14da3e5d0050b"
                 },
                 "dist": {
@@ -8397,7 +8397,7 @@
                 "version_normalized": "1.5.0.0-beta17",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "67c485f83cd3ba66092a84e5ce7662b93d0b9cd1"
                 },
                 "dist": {
@@ -8419,7 +8419,7 @@
                 "version_normalized": "1.5.0.0-beta18",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "2f979c5c68d15c9f910aef55448a6487075a3efd"
                 },
                 "dist": {
@@ -8441,7 +8441,7 @@
                 "version_normalized": "1.5.0.0-beta19",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "1614ce47481ffdddfad88a63b51b4124f18a288d"
                 },
                 "dist": {
@@ -8463,7 +8463,7 @@
                 "version_normalized": "1.5.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "1c1b10a93c9558a14452b9780401406de3e9be36"
                 },
                 "dist": {
@@ -8485,7 +8485,7 @@
                 "version_normalized": "1.5.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "8c3800306e65621cee9a5cb75314de821752b643"
                 },
                 "dist": {
@@ -8507,7 +8507,7 @@
                 "version_normalized": "1.5.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "782f233c5f7051f30d7a5d7a2f473a957cae37ff"
                 },
                 "dist": {
@@ -8529,7 +8529,7 @@
                 "version_normalized": "1.5.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "3cf1a3bded70c8130735a2ab785d177cf9b539bd"
                 },
                 "dist": {
@@ -8551,7 +8551,7 @@
                 "version_normalized": "1.5.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "f2b55df028be1c35fbccc55403fa7e98da07b62f"
                 },
                 "dist": {
@@ -8573,7 +8573,7 @@
                 "version_normalized": "1.5.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e00d3f49ad95c7d3aefa972582678dee7f1e3c0a"
                 },
                 "dist": {
@@ -8595,7 +8595,7 @@
                 "version_normalized": "1.5.0.0-beta8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "ddfc6cfbd3d6738dfe51dbfea26d879bd14e3343"
                 },
                 "dist": {
@@ -8617,7 +8617,7 @@
                 "version_normalized": "1.5.0.0-beta9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "d55c6d716adf7dd8fd573654433d6a9fa50db4b1"
                 },
                 "dist": {
@@ -8639,7 +8639,7 @@
                 "version_normalized": "1.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "0faee761ba493886bab41373bd2eb4c0f4875ad0"
                 },
                 "dist": {
@@ -8661,7 +8661,7 @@
                 "version_normalized": "1.6.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "6d81f734234e1a0394571eae0a4647450ee91429"
                 },
                 "dist": {
@@ -8683,7 +8683,7 @@
                 "version_normalized": "1.6.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "afb417735353caebbc908508fd1467454e3eee7f"
                 },
                 "dist": {
@@ -8705,7 +8705,7 @@
                 "version_normalized": "1.6.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "bd861d85d992daef0c895bb2cc0dd11858b17fc1"
                 },
                 "dist": {
@@ -8727,7 +8727,7 @@
                 "version_normalized": "1.6.1.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e42d2075afb0ce6b51a8651a715a7b8812602772"
                 },
                 "dist": {
@@ -8749,7 +8749,7 @@
                 "version_normalized": "1.7.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "a3d7b4a35d8475fa21934039f0ca3b9e3b0f5952"
                 },
                 "dist": {
@@ -8771,7 +8771,7 @@
                 "version_normalized": "1.7.0.0-alpha1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "dfc0a1a89f55aa0fe2f8d97d62b76186c97928d7"
                 },
                 "dist": {
@@ -8793,7 +8793,7 @@
                 "version_normalized": "1.7.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "1ce7ba24f0591f9007e345de101d2cd374d36529"
                 },
                 "dist": {
@@ -8815,7 +8815,7 @@
                 "version_normalized": "1.7.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "6f4d45f521164d40e787f58f83183fea93d4be0b"
                 },
                 "dist": {
@@ -8837,7 +8837,7 @@
                 "version_normalized": "1.7.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "92c975cbec2805c268ed7cdcc34db72d71d5c537"
                 },
                 "dist": {
@@ -8859,7 +8859,7 @@
                 "version_normalized": "1.7.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "9936eda0e93da4c8a5f6daa4f8bfef20d1f7d6ff"
                 },
                 "dist": {
@@ -8881,7 +8881,7 @@
                 "version_normalized": "1.7.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "a3d7b4a35d8475fa21934039f0ca3b9e3b0f5952"
                 },
                 "dist": {
@@ -8903,7 +8903,7 @@
                 "version_normalized": "2.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "94a72129a2fbbca7f289e5adae0acd15d86b2ff1"
                 },
                 "dist": {
@@ -8925,7 +8925,7 @@
                 "version_normalized": "3.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "fc4fdc4af193a5210a17465afdda487e3fcd9d8f"
                 },
                 "dist": {
@@ -8947,7 +8947,7 @@
                 "version_normalized": "3.0.0.0-beta10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-profile.git",
                     "reference": "e5cf0c38f9ea808d6d35917352a68c1533424c82"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/default-menu-link",
+                    "url": "git@ssh.bitbucket.org:numiko/default-menu-link",
                     "reference": "e566b848d26416c4266ed4017d04f9019bbd0396"
                 },
                 "dist": {

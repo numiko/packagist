@@ -7,7 +7,7 @@
                 "version_normalized": "dev-fix/current-domain-default-hack",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-path.git",
                     "reference": "048c3d0d66c0c30f4288ae58fc15482d1ad3de7c"
                 },
                 "require": {
@@ -29,7 +29,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-path.git",
                     "reference": "18e37f4620d45c6afe2e44e0691fdf02cf49a7ba"
                 },
                 "require": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
                     "reference": "5745a441e03ee48e109a28ccf7019b5b4bcce4f2"
                 },
                 "dist": {
@@ -39,7 +39,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
                     "reference": "38919956b7093544321a997d0eb34e85bdd95723"
                 },
                 "dist": {
@@ -71,7 +71,7 @@
                 "version_normalized": "1.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
                     "reference": "e36c201926ebd03bec64d0c8b058573bfa8f75b0"
                 },
                 "dist": {
@@ -103,7 +103,7 @@
                 "version_normalized": "1.0.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/hybrid-vector-query-re-ranking-plugin.git",
                     "reference": "f296f4b0e3f5507d044c7b5fedc9f4ea1aed254a"
                 },
                 "dist": {

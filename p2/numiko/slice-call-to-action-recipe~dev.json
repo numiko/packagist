@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-call-to-action-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-call-to-action-recipe.git",
                     "reference": "4b955b1c4c2cb22d98bd22c079222eafb7ea5da8"
                 },
                 "time": "2025-01-10T07:54:22+00:00",

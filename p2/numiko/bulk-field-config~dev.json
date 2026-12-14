@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/bulk-field-change",
+                    "url": "git@ssh.bitbucket.org:numiko/bulk-field-change",
                     "reference": "87d1e269683253ed124c921ae8f932e00da27dae"
                 },
                 "require": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media_wrapper_filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media_wrapper_filter.git",
                     "reference": "89fb43e3a6d9893b3acfd49de52b33fd07e5135d"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media_wrapper_filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media_wrapper_filter.git",
                     "reference": "4f996c582d5b8be637685df4aee492da87271505"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media_wrapper_filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media_wrapper_filter.git",
                     "reference": "c8958bd821dcaf23d2eb8f29336a40284aafde20"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media_wrapper_filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media_wrapper_filter.git",
                     "reference": "3a86f73f26c739e90464398d98e65c824571a9a2"
                 },
                 "dist": {

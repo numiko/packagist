@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/drupal-11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/view-sort-title-length.git",
+                    "url": "git@ssh.bitbucket.org:numiko/view-sort-title-length.git",
                     "reference": "fe939ba8454864a86752c6033d4fb91e8e85dd39"
                 },
                 "time": "2025-07-29T13:41:35+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/view-sort-title-length.git",
+                    "url": "git@ssh.bitbucket.org:numiko/view-sort-title-length.git",
                     "reference": "00bb6bcbf650fe6afda0e8c93d27b74ef30cc9a0"
                 },
                 "time": "2025-07-29T14:08:06+00:00",

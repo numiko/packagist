@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-author-name-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-author-name-recipe.git",
                     "reference": "85345a0f92b39cf22d1ec22abf876471f8a65792"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-author-name-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-author-name-recipe.git",
                     "reference": "cfbb2a6e80e4363153ee77a0deb80fe6d0aa393e"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-author-name-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-author-name-recipe.git",
                     "reference": "eb682b91a38913c3ed46e72dcbf096f344deaf1f"
                 },
                 "dist": {
@@ -79,7 +79,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-author-name-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-author-name-recipe.git",
                     "reference": "472a4577570a076015b808434db0416c532d9cc2"
                 },
                 "dist": {

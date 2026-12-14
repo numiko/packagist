@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-webform-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-webform-recipe.git",
                     "reference": "95f73366c9cba4a39746c7fdcbca03cd75dbb274"
                 },
                 "time": "2025-01-22T11:00:27+00:00",

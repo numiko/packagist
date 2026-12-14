@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/saml-existing-users.git",
+                    "url": "git@ssh.bitbucket.org:numiko/saml-existing-users.git",
                     "reference": "05e0d6a2a22e1ee84540ce50a1634c8f4032ea62"
                 },
                 "dist": {
@@ -29,7 +29,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/saml-existing-users.git",
+                    "url": "git@ssh.bitbucket.org:numiko/saml-existing-users.git",
                     "reference": "3a8814cd3232ee08a235c45f5a70f300fb01c0ba"
                 },
                 "dist": {

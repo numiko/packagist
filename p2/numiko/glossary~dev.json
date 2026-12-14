@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/drupal-11-compatibility",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/glossary.git",
+                    "url": "git@ssh.bitbucket.org:numiko/glossary.git",
                     "reference": "20e5dd508a57e6cb7bcf62b65a1eee42ecbf22bc"
                 },
                 "time": "2026-09-11T13:26:51+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/glossary.git",
+                    "url": "git@ssh.bitbucket.org:numiko/glossary.git",
                     "reference": "1eb777676169a4c08f15e880173d3f82ee7cd770"
                 },
                 "time": "2022-11-10T14:49:21+00:00",

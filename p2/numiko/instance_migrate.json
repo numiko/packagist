@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/instance-migrate.git",
+                    "url": "git@ssh.bitbucket.org:numiko/instance-migrate.git",
                     "reference": "27399766da22a78283f965aa48bd5d17977ee0e1"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/instance-migrate.git",
+                    "url": "git@ssh.bitbucket.org:numiko/instance-migrate.git",
                     "reference": "86d497f7f71ba90bcd5795d39643e7196578f3ce"
                 },
                 "dist": {
@@ -67,7 +67,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/instance-migrate.git",
+                    "url": "git@ssh.bitbucket.org:numiko/instance-migrate.git",
                     "reference": "ef86a485e01f567f4bd9519f7fe1cda410a2ce1e"
                 },
                 "dist": {
@@ -97,7 +97,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/instance-migrate.git",
+                    "url": "git@ssh.bitbucket.org:numiko/instance-migrate.git",
                     "reference": "0e6cbabe003df56382eba3ab835c7e3c5cda8976"
                 },
                 "dist": {
@@ -127,7 +127,7 @@
                 "version_normalized": "8.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/instance-migrate.git",
+                    "url": "git@ssh.bitbucket.org:numiko/instance-migrate.git",
                     "reference": "c15b43db3903b6dc81d3bed0fb666c9358b40cae"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/nested",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "1454be81e7d89444babad49fda345d318046142f"
                 },
                 "require": {
@@ -31,7 +31,7 @@
                 "version_normalized": "dev-feature/theme-suggestion",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "bb15ae9cba92bf87075719686dc5fd57321b98c1"
                 },
                 "require": {
@@ -55,7 +55,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reverse-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reverse-entity-reference.git",
                     "reference": "75ef3f61adacfc148cc74fb63a003f212122da2e"
                 },
                 "require": {

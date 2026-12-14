@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform_settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform_settings.git",
                     "reference": "03f9ef0743554b6a4225a64706b2bb5f256680bd"
                 },
                 "time": "2025-04-08T13:47:30+00:00",

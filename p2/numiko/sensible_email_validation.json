@@ -7,7 +7,7 @@
                 "version_normalized": "5.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "4b26867aa166ea4236f3681e30ddb904ef40dc93"
                 },
                 "dist": {
@@ -40,7 +40,7 @@
                 "version_normalized": "5.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "9a90bb3f09e0e88aa0be685960a5673ad7de8973"
                 },
                 "dist": {
@@ -73,7 +73,7 @@
                 "version_normalized": "6.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "dd6e423d23b04992502b5a1e999e6158b74e64b8"
                 },
                 "dist": {
@@ -106,7 +106,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "0e745fcb7b5f3aa64d1e9194ee919cf31fbff950"
                 },
                 "dist": {
@@ -139,7 +139,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "dfd6cf85eb5a4fe706910456f8cf0a7e8e2d16ff"
                 },
                 "dist": {
@@ -172,7 +172,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "0b76352da7b69f4d81e06edf9947e5a678ab448a"
                 },
                 "dist": {
@@ -205,7 +205,7 @@
                 "version_normalized": "8.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "d0e17a99bf1c1721597772bbf86a639b99ac6b1b"
                 },
                 "dist": {
@@ -238,7 +238,7 @@
                 "version_normalized": "8.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "df352281627e2754c42a45b16a6a19dc88790d9c"
                 },
                 "dist": {
@@ -271,7 +271,7 @@
                 "version_normalized": "8.4.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/sensible-email-validation.git",
+                    "url": "git@ssh.bitbucket.org:numiko/sensible-email-validation.git",
                     "reference": "1c460609cc6be6e81e69838a4e613e3446a585a7"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "e428ef5117b53e921e75f5238e86d80fa0b16119"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "79db99dd66426b4b3e81089ac26d44a765deb813"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "7b1e4d3a84884e33d5c9c5ae2279da48e16415c4"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "a45d196df4c753661344a55002aa6846250ba30c"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "2.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "5828b7de40602c42cb0f28033416d80c70a543fd"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "2.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "641421a6ff7664cea12f65a5181be2cc83b8d4f7"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "2.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "45e2fd953b92a64a0bf5113afd89ec90787c10b0"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "2.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "7bf8acfedcca4d05b02d57c5a4f378e5058dd100"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "2.3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "8b513017da6eda72951e172066dcc1758034671c"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "2.3.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-url-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-url-formatter.git",
                     "reference": "c0e86ea356bfb6406c8ecad972407149ab2e2f79"
                 },
                 "dist": {

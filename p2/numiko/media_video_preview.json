@@ -7,7 +7,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "e0a7f6f7956d0591c37eb1e3fe117b70ff14c4be"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "3.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "a57fe35aa1e1f9e39600b1b5a586133ed7679fe9"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "3.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "78752b830e1ee1e8213da6a59794f82828f27b18"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "4.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "39b26fad0650e90442dc3e4c01e13f10ce2286f5"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "5.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "feb0a6d1a5d3efc77d7f86d758d5a35cb29e60d7"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "3da835430446253886ed7fecd3d4f54802fd145a"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "8e62d0938f269566affb8c0bc410b0af777cc81e"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "209aba197d4bf1e4dff45df3d62ed46829223a08"
                 },
                 "dist": {

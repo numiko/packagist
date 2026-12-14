@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/minimum-breadcrumb",
+                    "url": "git@ssh.bitbucket.org:numiko/minimum-breadcrumb",
                     "reference": "32a4551505eda2a9ffa31d3ef7097d92e223aa9c"
                 },
                 "dist": {

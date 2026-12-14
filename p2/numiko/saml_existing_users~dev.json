@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/saml-existing-users.git",
+                    "url": "git@ssh.bitbucket.org:numiko/saml-existing-users.git",
                     "reference": "3a8814cd3232ee08a235c45f5a70f300fb01c0ba"
                 },
                 "require": {

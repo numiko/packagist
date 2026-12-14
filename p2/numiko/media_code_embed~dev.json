@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/drupal-11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "5e8a61cc0fe89879cbe9f460d7f7e5290227bbc3"
                 },
                 "time": "2025-01-08T15:34:52+00:00",
@@ -20,7 +20,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "85758c0bdfb71ec3daf72b235eb083378f729287"
                 },
                 "time": "2025-12-15T11:03:07+00:00",

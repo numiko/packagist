@@ -7,7 +7,7 @@
                 "version_normalized": "dev-fix/filter-collapse-all",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "403719e41e72a59189524c203df2486680600392"
                 },
                 "time": "2024-06-05T13:27:39+00:00",
@@ -26,10 +26,10 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
-                    "reference": "08fbd91d92b4a0395bc99f6fa5a387ae7feec9db"
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "reference": "beb5cfb2aa48cc00640751a5ea8b419d0fb97b2d"
                 },
-                "time": "2026-02-02T09:44:20+00:00",
+                "time": "2026-12-02T10:50:43+00:00",
                 "default-branch": true,
                 "type": "drupal-module",
                 "license": [

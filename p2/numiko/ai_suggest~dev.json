@@ -7,7 +7,7 @@
                 "version_normalized": "dev-IB-29",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "c8c9b64e606cb8f1a23958632682255cddbbffa1"
                 },
                 "require": {
@@ -33,7 +33,7 @@
                 "version_normalized": "dev-d11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "0ef01a1d556bb1b7db6dd10f0ab77ba044ceefdf"
                 },
                 "require": {
@@ -59,7 +59,7 @@
                 "version_normalized": "dev-feature/character-limit",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "7099b862e8f8aef6caed6f64750aa254cd488628"
                 },
                 "require": {
@@ -85,7 +85,7 @@
                 "version_normalized": "dev-feature/generate-terms",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "0ad6e9ba8588ed8ecbfac6ea7ea90eeb8c96fc5d"
                 },
                 "require": {
@@ -111,7 +111,7 @@
                 "version_normalized": "dev-feature/taxonomy-prompt",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "80e444d7e03837320776fba175ade857cdb7dfaf"
                 },
                 "require": {
@@ -137,7 +137,7 @@
                 "version_normalized": "dev-feature/text-area-with-summary",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "f2a0034b6fced620c6adaf1dfc27fb9523cf8ccc"
                 },
                 "require": {
@@ -163,7 +163,7 @@
                 "version_normalized": "dev-fix/suggest-controller",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "81073090fb47281a0bb9a62041621cde3f34d91e"
                 },
                 "require": {
@@ -189,7 +189,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "3d1286eb5e1c7f32b0e91cf1b25ef52696e84488"
                 },
                 "require": {

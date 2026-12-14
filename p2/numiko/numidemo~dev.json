@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/stable9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numidemo.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numidemo.git",
                     "reference": "173ed698c5529024c3f2f6df0ba58fabc0a4801d"
                 },
                 "time": "2025-01-08T14:41:32+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-feature/status",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numidemo.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numidemo.git",
                     "reference": "7f423cae8250ebbf7d4173faf2bf3b44a7f0c9a3"
                 },
                 "time": "2022-11-07T14:43:43+00:00",
@@ -45,7 +45,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numidemo.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numidemo.git",
                     "reference": "6a67576d649acd37ea8dff9fc28e99f0823bc385"
                 },
                 "time": "2022-11-04T15:54:23+00:00",

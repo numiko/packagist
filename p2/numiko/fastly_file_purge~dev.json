@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/d11-core-version",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/fastly-file-purge.git",
+                    "url": "git@ssh.bitbucket.org:numiko/fastly-file-purge.git",
                     "reference": "b8219298315aa27f582c526ca45026e41e5f113a"
                 },
                 "require": {
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/fastly-file-purge.git",
+                    "url": "git@ssh.bitbucket.org:numiko/fastly-file-purge.git",
                     "reference": "b3018b70824a214d9e49f788a0c4d6ce5f231242"
                 },
                 "require": {

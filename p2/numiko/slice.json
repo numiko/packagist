@@ -7,7 +7,7 @@
                 "version_normalized": "4.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "4708cb65a4a98c2461be3a0c7ce3578b2ff7f861"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "4.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "3b4eec8d79163435922041022de0b89a0ba71d03"
                 },
                 "dist": {
@@ -67,7 +67,7 @@
                 "version_normalized": "4.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "666f8807c83b4bee1189b485cd90c8c67f0f29d5"
                 },
                 "dist": {
@@ -100,7 +100,7 @@
                 "version_normalized": "5.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "6e76dab5a164d341cfc5ff21248de0069506f865"
                 },
                 "dist": {
@@ -130,7 +130,7 @@
                 "version_normalized": "5.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "4ca072dec1dc13bc67c078e11728a1ed25cfd9bd"
                 },
                 "dist": {
@@ -160,7 +160,7 @@
                 "version_normalized": "5.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "869664886a3418b2d498d823ea72f2a63482af2e"
                 },
                 "dist": {
@@ -190,7 +190,7 @@
                 "version_normalized": "5.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "3a063bfdb84f631cfe19d5a9800c050b29198465"
                 },
                 "dist": {
@@ -220,7 +220,7 @@
                 "version_normalized": "5.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "26849418e041ca08eba90e9fa6ef27d9b5ae1efd"
                 },
                 "dist": {
@@ -250,7 +250,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "e04f68de146ca737a98c1542bcf39bbb5962a15f"
                 },
                 "dist": {
@@ -280,7 +280,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "dcf5e9d9ca9b0d0edd2a2b0fe021c08b40019c54"
                 },
                 "dist": {
@@ -310,7 +310,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "f5712f04557568d7e0797e3f3833898dae0f8314"
                 },
                 "dist": {
@@ -340,7 +340,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "c541f909648ec1c869aaa2cdb01a46fd7de3a6f3"
                 },
                 "dist": {
@@ -370,7 +370,7 @@
                 "version_normalized": "8.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "3db9d24a292628acbf7d68503e8ce88f8d007fce"
                 },
                 "dist": {
@@ -400,7 +400,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "75fbe39780c1841ac8f61e57e5517b4e4bc55cc9"
                 },
                 "dist": {
@@ -430,7 +430,7 @@
                 "version_normalized": "8.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "d3613c507a091616339d4e819b71a709a732a5cd"
                 },
                 "dist": {
@@ -460,7 +460,7 @@
                 "version_normalized": "8.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "4efc1b90b95f8c5e0ea39668761d4a2b0bc102db"
                 },
                 "dist": {
@@ -490,7 +490,7 @@
                 "version_normalized": "8.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "bd63161f114312793a022a4e96db710d94b4926f"
                 },
                 "dist": {
@@ -520,7 +520,7 @@
                 "version_normalized": "8.3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "529f82c7fb25a49d305c55b8cc9f95427ae47cc8"
                 },
                 "dist": {
@@ -550,7 +550,7 @@
                 "version_normalized": "8.3.10.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "989da3562536688b5458ba92d4bc893b58a0fd0b"
                 },
                 "dist": {
@@ -580,7 +580,7 @@
                 "version_normalized": "8.3.11.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "5f312ad7b2da289d24194078810604b3432cf1ee"
                 },
                 "dist": {
@@ -610,7 +610,7 @@
                 "version_normalized": "8.3.12.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "f99e5de1f993c380401de681991b19cfdad8f752"
                 },
                 "dist": {
@@ -640,7 +640,7 @@
                 "version_normalized": "8.3.13.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "0246e1a867061d25b8c8a42bebb26b138911093e"
                 },
                 "dist": {
@@ -670,7 +670,7 @@
                 "version_normalized": "8.3.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "2baa76c56b440dd53d472113d43b84042580642a"
                 },
                 "dist": {
@@ -700,7 +700,7 @@
                 "version_normalized": "8.3.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "5176ce7348ddb8b7339899b2ed6b573590e0f2a9"
                 },
                 "dist": {
@@ -730,7 +730,7 @@
                 "version_normalized": "8.3.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "a0fbf3d0774405279219d96510c9a7c66a51af7f"
                 },
                 "dist": {
@@ -760,7 +760,7 @@
                 "version_normalized": "8.3.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "d08b1af7413e20cf21b24e720ece5305264ac253"
                 },
                 "dist": {
@@ -790,7 +790,7 @@
                 "version_normalized": "8.3.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "05626efe2db659f05f4cc6b207db436f631d06ad"
                 },
                 "dist": {
@@ -820,7 +820,7 @@
                 "version_normalized": "8.3.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "045583135c4ed94a3e14ba922e687664340cf088"
                 },
                 "dist": {
@@ -850,7 +850,7 @@
                 "version_normalized": "8.3.7.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "dfc73fb34e82022f1d8b285bbbb78ea714846411"
                 },
                 "dist": {
@@ -880,7 +880,7 @@
                 "version_normalized": "8.3.7.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "c680627ae3e2980d79b20ce05d65364ca62d0374"
                 },
                 "dist": {
@@ -910,7 +910,7 @@
                 "version_normalized": "8.3.7.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "c77c923fad43f046f7cf1a778114ec26df237a10"
                 },
                 "dist": {
@@ -940,7 +940,7 @@
                 "version_normalized": "8.3.8.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "0542cb46ec628d757cd3e36554561120bba90d97"
                 },
                 "dist": {
@@ -970,7 +970,7 @@
                 "version_normalized": "8.3.9.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "62fdc57b3eba15339c4112dc1ae8454f5f9cdb66"
                 },
                 "dist": {

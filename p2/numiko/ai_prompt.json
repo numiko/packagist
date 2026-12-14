@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-prompt.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-prompt.git",
                     "reference": "02b166b9236b143abc78c6b404f8098c55502fbd"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-prompt.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-prompt.git",
                     "reference": "9072c05e5d9d1c658de0525295b90c8efb2d17f8"
                 },
                 "dist": {

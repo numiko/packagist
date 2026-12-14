@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform-ajax.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform-ajax.git",
                     "reference": "534a71d6966ba628a0a6c4b893d637a309f15abe"
                 },
                 "time": "2021-10-22T10:28:47+00:00",

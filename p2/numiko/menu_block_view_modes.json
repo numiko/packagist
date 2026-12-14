@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "d7be8ed047d89caaad93acff0ac93abae8953d98"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "2.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "e457b31c82b0c630ad61005453ce3bab4e14de9a"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "2.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "a56c624dc80464a3270e375639a9fb94509705eb"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "2.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "fd559775d83c02214b3fd2e379052674a98ef82f"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "2.0.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "d639603ce1dadccdd3ceb5114524ea74ee37e6a0"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "2.0.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "7dffb9ef00d3940daf6770315d8e755f115ba8de"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "2.0.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "650cb9cf54fb9036c4d3da5ca16e0327574badfc"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "835fa2d832cc31417dfe7dad34f9a8206ecfd994"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "2c39c13c1bcfb9b33f9f9f136458514ab14bf795"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "bb972ba7240c8bdde33c965605a1ea28009b16e4"
                 },
                 "dist": {
@@ -257,7 +257,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "6ac98c689635c4926ac2f02e21516212ed01df88"
                 },
                 "dist": {
@@ -282,7 +282,7 @@
                 "version_normalized": "8.1.4.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/menu-block-view-modes.git",
+                    "url": "git@ssh.bitbucket.org:numiko/menu-block-view-modes.git",
                     "reference": "af12b82a39e3ab7d8e1f8e37167d745c31bc4884"
                 },
                 "dist": {

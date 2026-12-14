@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "cf15c0ddfe3d144a3a4228860c60bc757fcf82f3"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "8c72a8a04548b6a6a2cf674500dbcbb222fc56bd"
                 },
                 "dist": {
@@ -67,7 +67,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "c8b36bc8648d71a8bc573ffbbc7f655d799465ee"
                 },
                 "dist": {
@@ -97,7 +97,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "a797aafe6e7632d25ed4d839ae69dd3cc3cb29bb"
                 },
                 "dist": {
@@ -127,7 +127,7 @@
                 "version_normalized": "8.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "ef80f79bc2a74324c91a7999c530125765e46675"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "8.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "ccbc1dd8b04a8044d654d1aeb03c72cde4f40bb9"
                 },
                 "dist": {
@@ -187,7 +187,7 @@
                 "version_normalized": "8.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "2ffd238b9afc45c03de56dfbd9084a4c58690cf9"
                 },
                 "dist": {
@@ -217,7 +217,7 @@
                 "version_normalized": "8.4.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "9935759b295878320901b8809a23826380d9794c"
                 },
                 "dist": {
@@ -247,7 +247,7 @@
                 "version_normalized": "8.4.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "45746147ccde9111c1d8816c527527f13c347773"
                 },
                 "dist": {
@@ -277,7 +277,7 @@
                 "version_normalized": "8.4.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "a86d24a3d387a09a657e926f7987fabccd936574"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "8.4.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "204aa114816dda65ba5278acfb3f7a22bbc2292f"
                 },
                 "dist": {
@@ -337,7 +337,7 @@
                 "version_normalized": "8.4.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "933037cbf0b71b69099d64772225672160780141"
                 },
                 "dist": {
@@ -367,7 +367,7 @@
                 "version_normalized": "8.4.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "0d85121fe583621e3d827297a25ce4711622d67d"
                 },
                 "dist": {
@@ -397,7 +397,7 @@
                 "version_normalized": "8.4.8.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "6e915885440b772a1bde1c8effd6e45328f32314"
                 },
                 "dist": {
@@ -427,7 +427,7 @@
                 "version_normalized": "8.4.9.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "7a1a0494b4a64c1676fe9d68a20f84426fc83628"
                 },
                 "dist": {
@@ -457,7 +457,7 @@
                 "version_normalized": "8.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "ee823e3a33b67c152f3b50388fa1eadf50584707"
                 },
                 "dist": {
@@ -487,7 +487,7 @@
                 "version_normalized": "8.5.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "b603bbf1e7cb86c95391961210e7f3fc85d10477"
                 },
                 "dist": {
@@ -517,7 +517,7 @@
                 "version_normalized": "8.5.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "5b4e4f0c57f2b3d64c3acb02148c3ed14f53e077"
                 },
                 "dist": {
@@ -547,7 +547,7 @@
                 "version_normalized": "8.5.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "ee823e3a33b67c152f3b50388fa1eadf50584707"
                 },
                 "dist": {
@@ -577,7 +577,7 @@
                 "version_normalized": "8.5.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "335df48cc2d80f12873dd2a35f6492e068117781"
                 },
                 "dist": {
@@ -607,7 +607,7 @@
                 "version_normalized": "8.5.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "8eca808452745ef4d2eb135b9a6de91913682434"
                 },
                 "dist": {
@@ -637,7 +637,7 @@
                 "version_normalized": "8.5.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "fefdbbaf95dd5df434058624f4cfc103278701b6"
                 },
                 "dist": {
@@ -667,7 +667,7 @@
                 "version_normalized": "9.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "961b2baefc0c2bc188165e17126537340e40cbe0"
                 },
                 "dist": {
@@ -694,7 +694,7 @@
                 "version_normalized": "9.0.0.0-alpha1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "0668264cb5feb8cd318892c0316152090520bff0"
                 },
                 "dist": {
@@ -724,7 +724,7 @@
                 "version_normalized": "9.0.0.0-alpha10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "04a8d0a11cdd3b577a1f7eb700f789ca55c311d6"
                 },
                 "dist": {
@@ -751,7 +751,7 @@
                 "version_normalized": "9.0.0.0-alpha2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "ae8cb5d57c0a24d2b85070af1820c93ea153b6c2"
                 },
                 "dist": {
@@ -778,7 +778,7 @@
                 "version_normalized": "9.0.0.0-alpha3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "3e1c30ddd998e56f6565b9bf7d3538a05dd37c1b"
                 },
                 "dist": {
@@ -805,7 +805,7 @@
                 "version_normalized": "9.0.0.0-alpha4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "161d059c9cc94feed248ec8fdce42f0383d64759"
                 },
                 "dist": {
@@ -832,7 +832,7 @@
                 "version_normalized": "9.0.0.0-alpha5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "8d53e01e4eea2ebc3e297820b0686bdc6bf2e5d8"
                 },
                 "dist": {
@@ -859,7 +859,7 @@
                 "version_normalized": "9.0.0.0-alpha6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "91193e432728d91544b36c32d30f497183fefde6"
                 },
                 "dist": {
@@ -886,7 +886,7 @@
                 "version_normalized": "9.0.0.0-alpha7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "8aeae2206265753fc073559b74531355616e88a9"
                 },
                 "dist": {
@@ -913,7 +913,7 @@
                 "version_normalized": "9.0.0.0-alpha8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "723cc4f7f4b2c8d9522abaeb79b84132511ea56d"
                 },
                 "dist": {
@@ -940,7 +940,7 @@
                 "version_normalized": "9.0.0.0-alpha9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "545aad2b11f6b0ddad17e0f78d1a9cd79f676921"
                 },
                 "dist": {
@@ -967,7 +967,7 @@
                 "version_normalized": "9.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "04a8d0a11cdd3b577a1f7eb700f789ca55c311d6"
                 },
                 "dist": {
@@ -994,7 +994,7 @@
                 "version_normalized": "9.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "d235e6c7e4f58bfa5bf99d177844f0fcc24977bd"
                 },
                 "dist": {
@@ -1021,7 +1021,7 @@
                 "version_normalized": "9.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-jump-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-jump-links.git",
                     "reference": "668c1923fd21d0cfc953980525b36378c3d39682"
                 },
                 "dist": {

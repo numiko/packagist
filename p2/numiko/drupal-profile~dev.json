@@ -7,7 +7,7 @@
                 "version_normalized": "dev-SKP-17",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "1fbed03321a279785515ff25e92061506f63e15f"
                 },
                 "time": "2026-06-09T10:32:00+00:00",
@@ -23,7 +23,7 @@
                 "version_normalized": "dev-SKP-263",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "9a4ee31f34f038f13249c332c93b7397baad614f"
                 },
                 "time": "2026-06-11T15:39:41+00:00",
@@ -39,7 +39,7 @@
                 "version_normalized": "dev-SKP-32",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "80a5321683ff5849a72c39e9cb0eda76a53907a6"
                 },
                 "time": "2026-07-28T14:32:57+00:00",
@@ -55,7 +55,7 @@
                 "version_normalized": "dev-SKP-327",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "f083c8b54badef187c0c1e6471f0c425142ca894"
                 },
                 "time": "2026-06-09T15:41:08+00:00",
@@ -71,7 +71,7 @@
                 "version_normalized": "dev-feature/teaser-list-slice",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "a41876d86ed7907df73c380d797b889c0d41002b"
                 },
                 "time": "2025-10-15T15:12:22+00:00",
@@ -87,7 +87,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "f25ff2a9ca9b6054b50bc289dd27eee5a2220ff3"
                 },
                 "time": "2025-06-04T13:33:54+00:00",
@@ -104,7 +104,7 @@
                 "version_normalized": "dev-module-updates",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "d1b1f8a6dc5123ba4214ce1de50585fad1650cb3"
                 },
                 "time": "2025-01-02T09:22:06+00:00",
@@ -120,7 +120,7 @@
                 "version_normalized": "dev-release/3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "86eae665c2e33d9563334772ca503ce2f5970b35"
                 },
                 "time": "2024-12-13T15:57:42+00:00",
@@ -136,7 +136,7 @@
                 "version_normalized": "dev-release/3.1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "a5174a42107cd8c58c4b671a739dde2b11ba8b9a"
                 },
                 "time": "2025-02-25T09:53:11+00:00",
@@ -152,7 +152,7 @@
                 "version_normalized": "dev-release/3.2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "a5174a42107cd8c58c4b671a739dde2b11ba8b9a"
                 },
                 "time": "2025-02-25T09:53:11+00:00",
@@ -168,7 +168,7 @@
                 "version_normalized": "dev-release/4.1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "24d13a041b6351542660df90f784e10c1acdba5b"
                 },
                 "time": "2026-08-28T07:57:09+00:00",
@@ -184,7 +184,7 @@
                 "version_normalized": "dev-release/4.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "ab4b861a6b5788934c003fc839d891d76073ec49"
                 },
                 "time": "2025-10-28T10:21:24+00:00",
@@ -200,7 +200,7 @@
                 "version_normalized": "dev-small-config-change",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-profile.git",
                     "reference": "f44174cf20b97d42026563183067712a6c06fab7"
                 },
                 "time": "2025-10-16T14:35:07+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
                     "reference": "73e44b5c9d2f3a901b68925ab25c34f462dde0bb"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
                     "reference": "419a1786c6f53f6da72d6f8126faaf4f1250d639"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
                     "reference": "5b8b8ab39b10e864b22b9687ce31e687de882640"
                 },
                 "dist": {
@@ -79,7 +79,7 @@
                 "version_normalized": "1.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
                     "reference": "05927b6dd6ff7290cd5ad5de67aaa17f1ae27f1e"
                 },
                 "dist": {

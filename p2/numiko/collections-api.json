@@ -7,7 +7,7 @@
                 "version_normalized": "0.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "1750a54b67234a193561c6eb5dfdfd20e89b303e"
                 },
                 "dist": {
@@ -46,7 +46,7 @@
                 "version_normalized": "0.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "7e44083e4c36d4e8ce222fae06b8b984de827233"
                 },
                 "dist": {
@@ -85,7 +85,7 @@
                 "version_normalized": "0.1.10.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "5d6729e01d658cef000730a746de575f59affb17"
                 },
                 "dist": {
@@ -124,7 +124,7 @@
                 "version_normalized": "0.1.11.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "07f41397f49fe50c64ebb923a2a957c7f35ca690"
                 },
                 "dist": {
@@ -163,7 +163,7 @@
                 "version_normalized": "0.1.12.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "d7ba9cf8d9cdd658314c0300606400bf4d8fad9d"
                 },
                 "dist": {
@@ -202,7 +202,7 @@
                 "version_normalized": "0.1.13.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "81e81a01b792379b4ef69059f56ff41270aa2427"
                 },
                 "dist": {
@@ -241,7 +241,7 @@
                 "version_normalized": "0.1.14.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "be26e548bdfb6bd9e8e1e81c02cdc066e1796a41"
                 },
                 "dist": {
@@ -280,7 +280,7 @@
                 "version_normalized": "0.1.15.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "dcc3bcfe57ec3208b749ddf599831756082492ad"
                 },
                 "dist": {
@@ -319,7 +319,7 @@
                 "version_normalized": "0.1.16.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "424213a89fb062001835009bd46e92c0ff9bae06"
                 },
                 "dist": {
@@ -358,7 +358,7 @@
                 "version_normalized": "0.1.17.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "e54b51d04d71892902c2f600490ff298f3233f15"
                 },
                 "dist": {
@@ -397,7 +397,7 @@
                 "version_normalized": "0.1.18.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "72a97717cc104070c75023410d68cf2e56937aa7"
                 },
                 "dist": {
@@ -436,7 +436,7 @@
                 "version_normalized": "0.1.19.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "1f01ff71906bb8e31122242d140d036c53a25b2e"
                 },
                 "dist": {
@@ -475,7 +475,7 @@
                 "version_normalized": "0.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "dd68008630f35e75f7543463a79ff97a94383223"
                 },
                 "dist": {
@@ -514,7 +514,7 @@
                 "version_normalized": "0.1.20.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "a0b7f2350e40d90a2153c10e687edb5623103c54"
                 },
                 "dist": {
@@ -553,7 +553,7 @@
                 "version_normalized": "0.1.21.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "8b9fcec72cc451a3e494e998742fd8222076f147"
                 },
                 "dist": {
@@ -592,7 +592,7 @@
                 "version_normalized": "0.1.22.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "d598f93d8e58feb1ae91124903a56eddac5b93d4"
                 },
                 "dist": {
@@ -631,7 +631,7 @@
                 "version_normalized": "0.1.23.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "135ed25fca898b802ae0be3f68fba3a3732f5f7b"
                 },
                 "dist": {
@@ -670,7 +670,7 @@
                 "version_normalized": "0.1.24.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "8ed28053d88c74fa675edf12df73db0c6899bd10"
                 },
                 "dist": {
@@ -709,7 +709,7 @@
                 "version_normalized": "0.1.25.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "5b4f58fed3b0bc7021736b038eff32c8604184e0"
                 },
                 "dist": {
@@ -748,7 +748,7 @@
                 "version_normalized": "0.1.26.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "a6eb01cf48da76b052745281685229adf99cf407"
                 },
                 "dist": {
@@ -787,7 +787,7 @@
                 "version_normalized": "0.1.27.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "31961c67620ff6be86d020d32b436048b1f4eb88"
                 },
                 "dist": {
@@ -826,7 +826,7 @@
                 "version_normalized": "0.1.28.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "3413eff96fc1e2b7c8c63151002e372db4b039fb"
                 },
                 "dist": {
@@ -865,7 +865,7 @@
                 "version_normalized": "0.1.29.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "f0154a8f32048f032809dfb9c07d8ae15f45b879"
                 },
                 "dist": {
@@ -904,7 +904,7 @@
                 "version_normalized": "0.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "6c3a601b3315bacad37f8cea54ee17e75d5501ee"
                 },
                 "dist": {
@@ -943,7 +943,7 @@
                 "version_normalized": "0.1.30.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "cff256a0b1f0b2eb3a40b372f89412d146f69096"
                 },
                 "dist": {
@@ -982,7 +982,7 @@
                 "version_normalized": "0.1.31.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "5e4aa685273a3cbf93642d67f4c86fb5d661fb0c"
                 },
                 "dist": {
@@ -1021,7 +1021,7 @@
                 "version_normalized": "0.1.32.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "f3a54f09c73e4632d4add59bea18cbb03d7ad327"
                 },
                 "dist": {
@@ -1060,7 +1060,7 @@
                 "version_normalized": "0.1.33.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "f44ecc952c05a47e1348d7b18b106ec443ed1834"
                 },
                 "dist": {
@@ -1099,7 +1099,7 @@
                 "version_normalized": "0.1.34.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "b3b9929963dfcab1157958c86753b6e3ec901d46"
                 },
                 "dist": {
@@ -1138,7 +1138,7 @@
                 "version_normalized": "0.1.35.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "9656cc8c18f2dd36278225d737013b48ae4f3a2e"
                 },
                 "dist": {
@@ -1177,7 +1177,7 @@
                 "version_normalized": "0.1.36.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "a8f803cb3ad63766582c1cfc6ef1c68d5f065fd9"
                 },
                 "dist": {
@@ -1216,7 +1216,7 @@
                 "version_normalized": "0.1.37.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "b45fe41ffa80d8867f63d706cec76684b25b4046"
                 },
                 "dist": {
@@ -1255,7 +1255,7 @@
                 "version_normalized": "0.1.38.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "74ccf9452cdf9c7089c95f5d81f0bf5200e5e12b"
                 },
                 "dist": {
@@ -1294,7 +1294,7 @@
                 "version_normalized": "0.1.39.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "8b962cd5cd4e0c10c27b6deaf32d7e8724075292"
                 },
                 "dist": {
@@ -1333,7 +1333,7 @@
                 "version_normalized": "0.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "07250dda642a62c43b1e2c8d41c635f272f48073"
                 },
                 "dist": {
@@ -1372,7 +1372,7 @@
                 "version_normalized": "0.1.40.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "9667d963250e3c08960f56376a7991065743c69c"
                 },
                 "dist": {
@@ -1411,7 +1411,7 @@
                 "version_normalized": "0.1.41.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "a61abae57bbb579709ace333b74edb1e2a19950e"
                 },
                 "dist": {
@@ -1450,7 +1450,7 @@
                 "version_normalized": "0.1.42.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "95ed91f6ca68ddf266c26a144dce9eea126c0e9f"
                 },
                 "dist": {
@@ -1489,7 +1489,7 @@
                 "version_normalized": "0.1.43.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "b2965070103da8b5d42ec2752908660eaf10432a"
                 },
                 "dist": {
@@ -1528,7 +1528,7 @@
                 "version_normalized": "0.1.44.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "f9e3e48362b20645454b3ec07f808ebc207030e3"
                 },
                 "dist": {
@@ -1567,7 +1567,7 @@
                 "version_normalized": "0.1.45.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "b1834327cda7553dbdb5e4fdb557fc97a99d3933"
                 },
                 "dist": {
@@ -1606,7 +1606,7 @@
                 "version_normalized": "0.1.46.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "e1ab59bbe624b6ab51ef18daeac4aea803eae988"
                 },
                 "dist": {
@@ -1645,7 +1645,7 @@
                 "version_normalized": "0.1.47.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "79b023446cc5647962cc02712d63d5d7d827d0dd"
                 },
                 "dist": {
@@ -1684,7 +1684,7 @@
                 "version_normalized": "0.1.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "299ac00e620a975db82a23eab4f9171a9a07249e"
                 },
                 "dist": {
@@ -1723,7 +1723,7 @@
                 "version_normalized": "0.1.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "73978093da9ff9eed42beee9acd25814ba45b9c7"
                 },
                 "dist": {
@@ -1762,7 +1762,7 @@
                 "version_normalized": "0.1.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "07f64130f348939fbe926b908f97d0bf0721e765"
                 },
                 "dist": {
@@ -1801,7 +1801,7 @@
                 "version_normalized": "0.1.8.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "a4ef684ac2fea21027d7bd919b0ce9d5ed6161a8"
                 },
                 "dist": {
@@ -1840,7 +1840,7 @@
                 "version_normalized": "0.1.9.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "08335c97fce097df127eb6b442bd2423f6fbc05b"
                 },
                 "dist": {
@@ -1879,7 +1879,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "39fc302800fce137a5ca5cabf15e60e9ab2a8ea1"
                 },
                 "dist": {
@@ -1918,7 +1918,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "d4cddb645e94136da499262aa6eec3f8937928a6"
                 },
                 "dist": {
@@ -1957,7 +1957,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "db9e0cef827e7d78e282aafe8da32492ca07e6f9"
                 },
                 "dist": {
@@ -1996,7 +1996,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "7f79e05f772201608631daaf0171d4e2ea41ddab"
                 },
                 "dist": {
@@ -2035,7 +2035,7 @@
                 "version_normalized": "1.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "17989a66989a71c70f2ee618ab87f2dac1a25184"
                 },
                 "dist": {
@@ -2074,7 +2074,7 @@
                 "version_normalized": "1.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "c88c8c52308a73e6f974e06f42fb2f42ceaf23ed"
                 },
                 "dist": {
@@ -2113,7 +2113,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "17110e7a97bdcab3ba651420d482c68efbdc5c6a"
                 },
                 "dist": {
@@ -2152,7 +2152,7 @@
                 "version_normalized": "1.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "bf40dbc4ef3b745a2a6e55213c98bd870f48ccef"
                 },
                 "dist": {
@@ -2191,7 +2191,7 @@
                 "version_normalized": "1.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "14677414a90dc2f1f6e0540d00972e7a6d8e343f"
                 },
                 "dist": {
@@ -2230,7 +2230,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "ce6e5443fa3186044d8ca6c31194c5b84aa983cc"
                 },
                 "dist": {
@@ -2269,7 +2269,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "eecb984b47f5c62158883b72d53af5367b8d9f5a"
                 },
                 "dist": {
@@ -2308,7 +2308,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "9d9ee62974d0110c6cf6f9ec4229cc8d70fafc2b"
                 },
                 "dist": {
@@ -2347,7 +2347,7 @@
                 "version_normalized": "3.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "bd96829e260475cafc5149885a7e9e293dc185c9"
                 },
                 "dist": {
@@ -2386,7 +2386,7 @@
                 "version_normalized": "3.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "2225f2dad749aa3366ea44efdef202de6e96a049"
                 },
                 "dist": {
@@ -2425,7 +2425,7 @@
                 "version_normalized": "3.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "91d24a42dbe25bedec7482aefb198b5e637cdfee"
                 },
                 "dist": {
@@ -2464,7 +2464,7 @@
                 "version_normalized": "3.0.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "a0ec29773b1c09a8d62cacd2ff915c750d3af50a"
                 },
                 "dist": {
@@ -2503,7 +2503,7 @@
                 "version_normalized": "3.0.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "51be081237c792109bb3bea6977bac2590d883bc"
                 },
                 "dist": {
@@ -2542,7 +2542,7 @@
                 "version_normalized": "3.0.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "f0cc49683267cd2b1acc0b28ae4fbe8e7e485844"
                 },
                 "dist": {
@@ -2581,7 +2581,7 @@
                 "version_normalized": "3.0.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "c430bf85bb6215e98b76402bc9f7a7e503c5cb38"
                 },
                 "dist": {
@@ -2620,7 +2620,7 @@
                 "version_normalized": "3.0.0.0-beta8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "1b8dec48dad1f39b0dbab0953ff691a86cf44fa2"
                 },
                 "dist": {
@@ -2659,7 +2659,7 @@
                 "version_normalized": "3.0.0.0-beta9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "9d9ee62974d0110c6cf6f9ec4229cc8d70fafc2b"
                 },
                 "dist": {
@@ -2698,7 +2698,7 @@
                 "version_normalized": "3.0.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "0a17a3a099f8bf1be5b1260e1ece5f3b00c2277c"
                 },
                 "dist": {
@@ -2737,7 +2737,7 @@
                 "version_normalized": "3.0.1.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "d69160246a36562ff19b8baa39d0a84a62f0ac13"
                 },
                 "dist": {
@@ -2776,7 +2776,7 @@
                 "version_normalized": "3.0.1.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "464612ae7e4665df464024e902bce9b538e737c0"
                 },
                 "dist": {
@@ -2815,7 +2815,7 @@
                 "version_normalized": "3.0.1.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "635b6bed4b0c343cc8dcbf9be3a7f9ebd8f89c8f"
                 },
                 "dist": {
@@ -2854,7 +2854,7 @@
                 "version_normalized": "3.0.2.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "77baad342c46a4df04af4b9105c661df5e98c8b0"
                 },
                 "dist": {

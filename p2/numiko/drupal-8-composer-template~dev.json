@@ -7,7 +7,7 @@
                 "version_normalized": "8.9999999.9999999.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-8-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-8-composer-template.git",
                     "reference": "9c1966f092dcc9db6d29def620b68e638d3f53eb"
                 },
                 "require": {
@@ -88,7 +88,7 @@
                 "version_normalized": "dev-8.x-beta",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-8-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-8-composer-template.git",
                     "reference": "9c1966f092dcc9db6d29def620b68e638d3f53eb"
                 },
                 "require": {
@@ -169,7 +169,7 @@
                 "version_normalized": "dev-feature/docker",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-8-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-8-composer-template.git",
                     "reference": "5517dbf360ec0b703de8032d86b81a14e2cc394d"
                 },
                 "require": {
@@ -263,7 +263,7 @@
                 "version_normalized": "dev-feature/update-readme",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-8-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-8-composer-template.git",
                     "reference": "a7159029d1b95064554ced662b10ca2761e637be"
                 },
                 "require": {
@@ -359,7 +359,7 @@
                 "version_normalized": "dev-madalini/drupal-8-future-official-skeleton-alteration",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-8-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-8-composer-template.git",
                     "reference": "c1323b4a491d331f13494aa377697ec8015d5566"
                 },
                 "require": {
@@ -418,7 +418,7 @@
                 "version_normalized": "dev-release/2.1.1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-8-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-8-composer-template.git",
                     "reference": "518988e538df1dcc31205a2d8f77daad193c01b0"
                 },
                 "require": {
@@ -514,7 +514,7 @@
                 "version_normalized": "dev-release/2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-8-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-8-composer-template.git",
                     "reference": "fc4efb8557518d32d85062c2212138c55614d792"
                 },
                 "require": {

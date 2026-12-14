@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/glossary.git",
+                    "url": "git@ssh.bitbucket.org:numiko/glossary.git",
                     "reference": "84ab5bbd887defd5fee06fe83e2dfe3e33d69586"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/glossary.git",
+                    "url": "git@ssh.bitbucket.org:numiko/glossary.git",
                     "reference": "3bcd99c0bf3e2dca89135b09b6348f32d5608400"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/glossary.git",
+                    "url": "git@ssh.bitbucket.org:numiko/glossary.git",
                     "reference": "1eb777676169a4c08f15e880173d3f82ee7cd770"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "2.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/glossary.git",
+                    "url": "git@ssh.bitbucket.org:numiko/glossary.git",
                     "reference": "20e5dd508a57e6cb7bcf62b65a1eee42ecbf22bc"
                 },
                 "dist": {

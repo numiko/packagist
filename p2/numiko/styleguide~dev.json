@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/styleguide.git",
+                    "url": "git@ssh.bitbucket.org:numiko/styleguide.git",
                     "reference": "f9d92206b1a3787e5a269bc2d4ce0afe5e8297a4"
                 },
                 "require": {

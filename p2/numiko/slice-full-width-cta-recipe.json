@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-full-width-cta-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-full-width-cta-recipe.git",
                     "reference": "dc108ed44e57b23f7a7fa948f3e2ba696d373c5e"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-full-width-cta-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-full-width-cta-recipe.git",
                     "reference": "dbb5274ce1fb6841de05baa27bcfa46a0aadc1a3"
                 },
                 "dist": {
@@ -54,7 +54,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-full-width-cta-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-full-width-cta-recipe.git",
                     "reference": "70d44771071cc63b75bd1a85529a207a0c7dfa1a"
                 },
                 "dist": {

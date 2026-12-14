@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-existing-author-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-existing-author-recipe.git",
                     "reference": "6c1a40787ae8284c43c48e0112262d0e1f5f5a5e"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-existing-author-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-existing-author-recipe.git",
                     "reference": "220a06362b0a99c6ccf1930b60421b7af4caa802"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-existing-author-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-existing-author-recipe.git",
                     "reference": "49176e9d899c27f645bf18529d8819beab03147e"
                 },
                 "dist": {
@@ -79,7 +79,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-existing-author-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-existing-author-recipe.git",
                     "reference": "360061601f72cdabfd86f1800e956711ee5ebf13"
                 },
                 "dist": {
@@ -101,7 +101,7 @@
                 "version_normalized": "1.0.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-existing-author-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-existing-author-recipe.git",
                     "reference": "df1c4b56cf70d0b2e6ba87022b92ef51eddc77a7"
                 },
                 "dist": {
@@ -126,7 +126,7 @@
                 "version_normalized": "1.0.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-existing-author-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-existing-author-recipe.git",
                     "reference": "fc3b308894e0920c48b632f6469286d78026e32f"
                 },
                 "dist": {

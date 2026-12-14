@@ -7,7 +7,7 @@
                 "version_normalized": "0.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/field-lock-multi-values.git",
+                    "url": "git@ssh.bitbucket.org:numiko/field-lock-multi-values.git",
                     "reference": "768b6a9e12eea3289372b63d565f5c46023dea47"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "4118c639fd1552b7748770dee20c953a0db0c454"
                 },
                 "dist": {
@@ -118,7 +118,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "5a7e23df47d742a2424ac9f393353f2bc7ed8b09"
                 },
                 "dist": {
@@ -231,7 +231,7 @@
                 "version_normalized": "1.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "a34f6e9de17f25685509d866a04db06892cd1cc5"
                 },
                 "dist": {
@@ -344,7 +344,7 @@
                 "version_normalized": "1.0.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "0451efe3e63ba03d468fb07de97eaa07d55898f4"
                 },
                 "dist": {
@@ -457,7 +457,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "140241622f98e2620cb057a3d7a40d57b978d448"
                 },
                 "dist": {
@@ -570,7 +570,7 @@
                 "version_normalized": "1.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "4ba8f35da0c1419931b2ba88c548cc6a0033f79e"
                 },
                 "dist": {
@@ -683,7 +683,7 @@
                 "version_normalized": "1.1.0.0-beta10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "39cdfa83e4ea8e299908444cb10323f014889b8f"
                 },
                 "dist": {
@@ -796,7 +796,7 @@
                 "version_normalized": "1.1.0.0-beta11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "7408862d464317bd0edaf299e0c88142265fa765"
                 },
                 "dist": {
@@ -909,7 +909,7 @@
                 "version_normalized": "1.1.0.0-beta12",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "41e6cc0523ca639dc52722a91be81b64c49a2075"
                 },
                 "dist": {
@@ -1022,7 +1022,7 @@
                 "version_normalized": "1.1.0.0-beta13",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "c48459fbde89ee97f13fb547bf6d1c9c2bc5c14e"
                 },
                 "dist": {
@@ -1135,7 +1135,7 @@
                 "version_normalized": "1.1.0.0-beta14",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "9c5add48deb82b0bec14425cff0b8c156b524948"
                 },
                 "dist": {
@@ -1248,7 +1248,7 @@
                 "version_normalized": "1.1.0.0-beta15",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "140241622f98e2620cb057a3d7a40d57b978d448"
                 },
                 "dist": {
@@ -1361,7 +1361,7 @@
                 "version_normalized": "1.1.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "6fc302d69b2fc71d785cf47762c7842ab78672b0"
                 },
                 "dist": {
@@ -1474,7 +1474,7 @@
                 "version_normalized": "1.1.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "841f465ffeb6523c07cc594280aef77004073b49"
                 },
                 "dist": {
@@ -1587,7 +1587,7 @@
                 "version_normalized": "1.1.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "e87b78a1cf6fbb9f00812c9b2fed77e641cf593f"
                 },
                 "dist": {
@@ -1700,7 +1700,7 @@
                 "version_normalized": "1.1.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "08003f020528fa74157ac978b3526fd150d58e0c"
                 },
                 "dist": {
@@ -1813,7 +1813,7 @@
                 "version_normalized": "1.1.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "d2210371fcca0a64a409e01ec84f30cdcd9eacb9"
                 },
                 "dist": {
@@ -1926,7 +1926,7 @@
                 "version_normalized": "1.1.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "abd68140da70c798b760fcb0e7f165e0ee5c23c8"
                 },
                 "dist": {
@@ -2044,7 +2044,7 @@
                 "version_normalized": "1.1.0.0-beta8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "ae1da533898bdf7b8c7706b503fb3d18175b9d84"
                 },
                 "dist": {
@@ -2157,7 +2157,7 @@
                 "version_normalized": "1.1.0.0-beta9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "35a37785e475d463a52300ddf2ee94dd927f3f6b"
                 },
                 "dist": {
@@ -2270,7 +2270,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "5f54c0fe16b8c2394177bf3fcc4dfdd3a0aa1488"
                 },
                 "dist": {
@@ -2383,7 +2383,7 @@
                 "version_normalized": "1.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "a2b9f213e749db38d88e28d11cc2fc1afcf534ef"
                 },
                 "dist": {
@@ -2496,7 +2496,7 @@
                 "version_normalized": "1.1.2.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "6c0893a5c33a2d9e664c0b3806a65bc580cad323"
                 },
                 "dist": {
@@ -2609,7 +2609,7 @@
                 "version_normalized": "1.1.2.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "c92f3f90a85d5f4e01f571d5cba78a8970e1ee21"
                 },
                 "dist": {
@@ -2722,7 +2722,7 @@
                 "version_normalized": "1.1.2.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "29512b78123aaae6a4639b25640f677d2a149269"
                 },
                 "dist": {
@@ -2835,7 +2835,7 @@
                 "version_normalized": "1.1.2.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "3038b88bf2b0e31be91785735bc98d3fa3e8c768"
                 },
                 "dist": {
@@ -2948,7 +2948,7 @@
                 "version_normalized": "1.1.2.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "a2b9f213e749db38d88e28d11cc2fc1afcf534ef"
                 },
                 "dist": {
@@ -3061,7 +3061,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "074319d2e214f7c9accb0a52c62c4457ee739dc2"
                 },
                 "dist": {
@@ -3174,7 +3174,7 @@
                 "version_normalized": "1.2.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "5d5aaeffd9f89e7b68f80534cd28289575cd6cae"
                 },
                 "dist": {
@@ -3287,7 +3287,7 @@
                 "version_normalized": "1.2.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "6d05fe73588d9e8eb1179823dfb042bf28634f70"
                 },
                 "dist": {
@@ -3400,7 +3400,7 @@
                 "version_normalized": "1.2.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "e7e51299553fbe24bf167df357d72dd9b005ceb1"
                 },
                 "dist": {
@@ -3513,7 +3513,7 @@
                 "version_normalized": "1.2.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "1e5356c9777f8c4d766a4b781aec69807995fcec"
                 },
                 "dist": {
@@ -3626,7 +3626,7 @@
                 "version_normalized": "1.2.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "89b3a6a5fa4d1c3b14a923be689974a4c06f0e1e"
                 },
                 "dist": {
@@ -3739,7 +3739,7 @@
                 "version_normalized": "1.2.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "dc6e06ec1a0319e308c6a03b74ffdf43713a2cad"
                 },
                 "dist": {
@@ -3852,7 +3852,7 @@
                 "version_normalized": "1.2.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "02bf252ba2d88a1d87f1cf0abfcdbd93958e7b27"
                 },
                 "dist": {
@@ -3965,7 +3965,7 @@
                 "version_normalized": "1.2.0.0-beta8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "074319d2e214f7c9accb0a52c62c4457ee739dc2"
                 },
                 "dist": {
@@ -4078,7 +4078,7 @@
                 "version_normalized": "1.3.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "d5c903fbab0eaddda36a3c5345363b3a624201e2"
                 },
                 "dist": {
@@ -4191,7 +4191,7 @@
                 "version_normalized": "1.3.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "439186380f6799630c35828b1554350e858d930c"
                 },
                 "dist": {
@@ -4304,7 +4304,7 @@
                 "version_normalized": "1.3.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "ea9c90509581accd59059ab1da421aad955216e6"
                 },
                 "dist": {
@@ -4417,7 +4417,7 @@
                 "version_normalized": "1.3.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "3e908e475f9b124f753290e1c4cb6e2929d5efdd"
                 },
                 "dist": {
@@ -4530,7 +4530,7 @@
                 "version_normalized": "1.3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "3e908e475f9b124f753290e1c4cb6e2929d5efdd"
                 },
                 "dist": {
@@ -4643,7 +4643,7 @@
                 "version_normalized": "1.3.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "66e4d2ee22552f7c3879f749056ab58664ac971b"
                 },
                 "dist": {
@@ -4756,7 +4756,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "397aa6dc8298b692fb3a264f9dbb3931f8f710de"
                 },
                 "dist": {
@@ -4869,7 +4869,7 @@
                 "version_normalized": "1.4.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "128db5a179b85126651e543f7b43d5cd71eda1b4"
                 },
                 "dist": {
@@ -4982,7 +4982,7 @@
                 "version_normalized": "1.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "e1248d76178e06078e48db6e1adcdc53a855a12c"
                 },
                 "dist": {
@@ -5095,7 +5095,7 @@
                 "version_normalized": "1.4.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "b6e32b83e52c592fce7a9bee2fd72351ef6d59f1"
                 },
                 "dist": {
@@ -5208,7 +5208,7 @@
                 "version_normalized": "1.4.1.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "77d2ef91c507a3bcd9a60345f11cb2fc46fb6814"
                 },
                 "dist": {
@@ -5321,7 +5321,7 @@
                 "version_normalized": "1.4.1.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "a7ce18d3a8eed27ab018893fcc212cafaf29e6a7"
                 },
                 "dist": {
@@ -5434,7 +5434,7 @@
                 "version_normalized": "1.4.1.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "70861e104db3f55068668ece459093aa841efb14"
                 },
                 "dist": {
@@ -5547,7 +5547,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "8dc0a505f84c34a8ffad614a5b40bbd37f1833bb"
                 },
                 "dist": {
@@ -5745,7 +5745,7 @@
                 "version_normalized": "1.5.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "5dfe2391480604deb6fe2198128bb6ffffb5d434"
                 },
                 "dist": {
@@ -5859,7 +5859,7 @@
                 "version_normalized": "1.5.0.0-beta10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "71cf275b38a97d589ee3fe9f97547f6d1e5f0ffe"
                 },
                 "dist": {
@@ -6049,7 +6049,7 @@
                 "version_normalized": "1.5.0.0-beta11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "150506698e7f5679ea6bac63e6a7ad4a8a44d670"
                 },
                 "dist": {
@@ -6239,7 +6239,7 @@
                 "version_normalized": "1.5.0.0-beta12",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "0f52e4b0eb43824f077c9dcfcef826161c01c24a"
                 },
                 "dist": {
@@ -6430,7 +6430,7 @@
                 "version_normalized": "1.5.0.0-beta13",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "7d5fd826cc28931cd084fda9944d5de94abef376"
                 },
                 "dist": {
@@ -6622,7 +6622,7 @@
                 "version_normalized": "1.5.0.0-beta14",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "ff61cfd1c92c51bf60ee2bd78607aa78f8fdeee2"
                 },
                 "dist": {
@@ -6817,7 +6817,7 @@
                 "version_normalized": "1.5.0.0-beta15",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "bce7855bffeb9ff57ed1f50bbcca04f4bd7b1cb7"
                 },
                 "dist": {
@@ -7010,7 +7010,7 @@
                 "version_normalized": "1.5.0.0-beta16",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "4cd83cd008be97935205521c1188ed315a028802"
                 },
                 "dist": {
@@ -7204,7 +7204,7 @@
                 "version_normalized": "1.5.0.0-beta17",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "ead4f8856ff98dfa8ded453c1e4227e9762159b9"
                 },
                 "dist": {
@@ -7401,7 +7401,7 @@
                 "version_normalized": "1.5.0.0-beta18",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "c4532c7a0c84baae06e6931ff14ed6365ddb8fc4"
                 },
                 "dist": {
@@ -7598,7 +7598,7 @@
                 "version_normalized": "1.5.0.0-beta19",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "8dc0a505f84c34a8ffad614a5b40bbd37f1833bb"
                 },
                 "dist": {
@@ -7796,7 +7796,7 @@
                 "version_normalized": "1.5.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "425d8976b2b7f73fab2557a6148bf3c5e2ff5a9c"
                 },
                 "dist": {
@@ -7991,7 +7991,7 @@
                 "version_normalized": "1.5.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "1c553bc3215d7ce746570ce5afecb8a1bbf4d5c5"
                 },
                 "dist": {
@@ -8187,7 +8187,7 @@
                 "version_normalized": "1.5.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "13ae5ef9b836fde44ff56ff415e75f65afd7d28f"
                 },
                 "dist": {
@@ -8372,7 +8372,7 @@
                 "version_normalized": "1.5.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "091da046074228f2683aaa4177f070d667589b4f"
                 },
                 "dist": {
@@ -8569,7 +8569,7 @@
                 "version_normalized": "1.5.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "3ee7848fb51451c6b3e3cc3ab21d07dd9fff2de9"
                 },
                 "dist": {
@@ -8758,7 +8758,7 @@
                 "version_normalized": "1.5.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "da4e5b92e67474d8e4a856fca2e5256a95af553a"
                 },
                 "dist": {
@@ -8948,7 +8948,7 @@
                 "version_normalized": "1.5.0.0-beta8",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "bfef25872a28c9b1e2e3202c644456772d87c0ed"
                 },
                 "dist": {
@@ -9139,7 +9139,7 @@
                 "version_normalized": "1.5.0.0-beta9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "6a59818bfcaa9572eca620bf6dc948471db5590c"
                 },
                 "dist": {
@@ -9329,7 +9329,7 @@
                 "version_normalized": "1.5.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "3af5dea508ff0b75d03e53676273b94c0bf3e7b9"
                 },
                 "dist": {
@@ -9527,7 +9527,7 @@
                 "version_normalized": "1.5.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "b0b8208447d24e1542fcb65fd7f9a91c264148b2"
                 },
                 "dist": {
@@ -9725,7 +9725,7 @@
                 "version_normalized": "1.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "1c1d38dce7684cc8d261d13d6d29a231dbd2e972"
                 },
                 "dist": {
@@ -9923,7 +9923,7 @@
                 "version_normalized": "1.6.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "1e9b265482e4108f01dbf0fe7504724d678cbb8d"
                 },
                 "dist": {
@@ -10121,7 +10121,7 @@
                 "version_normalized": "1.6.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "d4ac14d63baedcdc9ac4a18f63ec42cedc5daf16"
                 },
                 "dist": {
@@ -10319,7 +10319,7 @@
                 "version_normalized": "1.6.1.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "fc894b4d13b7320d37ba8b4826e9001d05709d84"
                 },
                 "dist": {
@@ -10518,7 +10518,7 @@
                 "version_normalized": "1.7.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "21b81e5b0b1dbaa06049c2b997bd7a7ab4889b28"
                 },
                 "dist": {
@@ -10714,7 +10714,7 @@
                 "version_normalized": "1.7.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "b2bc24a7decca7249aa531ca7e99e10e527b5e3c"
                 },
                 "dist": {
@@ -10912,7 +10912,7 @@
                 "version_normalized": "1.7.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "c15dd5d2ba1e16ea3de05daad594df5e4c8a3f88"
                 },
                 "dist": {
@@ -11110,7 +11110,7 @@
                 "version_normalized": "1.7.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "e49bccfb6ac7ef04f05498de4e407e7b390990ab"
                 },
                 "dist": {
@@ -11309,7 +11309,7 @@
                 "version_normalized": "1.7.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "3e5c4019af84e1ee69993df10a504d85d64cc92f"
                 },
                 "dist": {
@@ -11505,7 +11505,7 @@
                 "version_normalized": "1.7.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "63ff37b4d9da5dc2e43662362a1044233d6f8d01"
                 },
                 "dist": {
@@ -11702,7 +11702,7 @@
                 "version_normalized": "1.7.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "83dc5b67e34b3fa007891948f2cba1bec86b4ad5"
                 },
                 "dist": {
@@ -11898,7 +11898,7 @@
                 "version_normalized": "1.7.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "21b81e5b0b1dbaa06049c2b997bd7a7ab4889b28"
                 },
                 "dist": {
@@ -12094,7 +12094,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "dab9f687243a84eef6db26b9451c45cbc7ca332c"
                 },
                 "dist": {
@@ -12290,7 +12290,7 @@
                 "version_normalized": "2.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "e194dbdea3c9dbe4b20e52c321ba5dbd4e68cb2b"
                 },
                 "dist": {
@@ -12486,7 +12486,7 @@
                 "version_normalized": "2.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "e36f5f1d63728a666fb90de9d989d2385ae36c4a"
                 },
                 "dist": {
@@ -12682,7 +12682,7 @@
                 "version_normalized": "2.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "84d0b15ba7bdb3595ff7d07b9e598aa9129d37f5"
                 },
                 "dist": {
@@ -12878,7 +12878,7 @@
                 "version_normalized": "2.0.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "dab9f687243a84eef6db26b9451c45cbc7ca332c"
                 },
                 "dist": {
@@ -13074,7 +13074,7 @@
                 "version_normalized": "3.0.0.0-beta10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "adef37218aafa24c4ffc4f18e4118e03364050b4"
                 },
                 "dist": {
@@ -13268,7 +13268,7 @@
                 "version_normalized": "3.0.0.0-beta11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "dec2bf5b7dfd122e170e185875d06e95b04d111d"
                 },
                 "dist": {
@@ -13462,7 +13462,7 @@
                 "version_normalized": "3.0.0.0-beta9",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-9-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-9-composer-template.git",
                     "reference": "5385296f39aedcff12b2434db205b394706ee70b"
                 },
                 "dist": {

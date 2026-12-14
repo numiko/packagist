@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/drupal-11-compatibility",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig_smart_split.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig_smart_split.git",
                     "reference": "b80171e1022fb49739b1a1800c7b9cd1c1cf096d"
                 },
                 "time": "2026-09-11T13:35:56+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig_smart_split.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig_smart_split.git",
                     "reference": "4f67cf2f4da8666e7b20aaf2b77b721b03f1cb9e"
                 },
                 "time": "2021-07-01T14:13:57+00:00",

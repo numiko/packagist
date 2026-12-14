@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/accessible_color_picker.git",
+                    "url": "git@ssh.bitbucket.org:numiko/accessible_color_picker.git",
                     "reference": "e6b6fd1caab99ab4c11c947c1312f010aaf76dfe"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/accessible_color_picker.git",
+                    "url": "git@ssh.bitbucket.org:numiko/accessible_color_picker.git",
                     "reference": "d04565279a0592390d0fa6fdbf92bdf3d9e61829"
                 },
                 "dist": {
@@ -54,7 +54,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/accessible_color_picker.git",
+                    "url": "git@ssh.bitbucket.org:numiko/accessible_color_picker.git",
                     "reference": "f3b335fc7e3f3aebfd1dddd47b73716787b54be8"
                 },
                 "dist": {
@@ -76,7 +76,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/accessible_color_picker.git",
+                    "url": "git@ssh.bitbucket.org:numiko/accessible_color_picker.git",
                     "reference": "e6218e9eb56d714051c4bbad2b03f3303c1c394d"
                 },
                 "dist": {

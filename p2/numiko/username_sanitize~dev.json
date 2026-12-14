@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/username-sanitize.git",
+                    "url": "git@ssh.bitbucket.org:numiko/username-sanitize.git",
                     "reference": "0e72b8e0363f9b29dc0b6bbe99e00101d7f41111"
                 },
                 "require": {

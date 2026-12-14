@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "5afe24434b784d921fb92cb0630df104db69e511"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "dfd744bb80bd949c059880ee67c1d955627441cb"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "3116c51268aad64cfe66b74c9af304681064f0e4"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "3e58d82e19d3fa27758b454516b5db10fc28cb1f"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "8.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "3663a7428c17422976831478db09aef482ddd5e4"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "40c980698e897ee763f7e121c8830fdba4eca2a6"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "8.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "5322f158a47f3bbeb89926b90306e5fcd99633eb"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "8.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "1eec0ec42295364374748fd31e6aef674fa1aa6c"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "9.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "c8a21c186f7dfe5acf524fa9058754842d003290"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "9.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-view-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-view-display.git",
                     "reference": "b4cb3d6fb710e69e5af6da854e0834fd51c25fae"
                 },
                 "dist": {

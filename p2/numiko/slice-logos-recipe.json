@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-logos-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-logos-recipe.git",
                     "reference": "a7fa085579b6007d1870b7b2565a0113104b98ca"
                 },
                 "dist": {
@@ -29,7 +29,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-logos-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-logos-recipe.git",
                     "reference": "5561674a232cc41c97d1f3282690e7bef5b834a2"
                 },
                 "dist": {

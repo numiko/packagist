@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/d11-experiments",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/simple-domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/simple-domain-path.git",
                     "reference": "58badc521833a3fdbc719e644d9bc5d8e3c1544e"
                 },
                 "require": {
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-feature/domains-list",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/simple-domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/simple-domain-path.git",
                     "reference": "06a423e50d27f8d54eefebc6715f38df27278d58"
                 },
                 "require": {
@@ -52,7 +52,7 @@
                 "version_normalized": "dev-feature/multiple-domain",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/simple-domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/simple-domain-path.git",
                     "reference": "f13d0d783f2b502cfa4d57673cc67c5b8111c039"
                 },
                 "require": {
@@ -78,7 +78,7 @@
                 "version_normalized": "dev-fix/uol-issues",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/simple-domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/simple-domain-path.git",
                     "reference": "fadbd388dc5a20b5c10be2436ae1ca6ac734f873"
                 },
                 "require": {
@@ -104,7 +104,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/simple-domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/simple-domain-path.git",
                     "reference": "3663c48c9456e24736db7e67f8a7351b5111bc21"
                 },
                 "require": {
@@ -131,7 +131,7 @@
                 "version_normalized": "dev-release/4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/simple-domain-path.git",
+                    "url": "git@ssh.bitbucket.org:numiko/simple-domain-path.git",
                     "reference": "f0f8e85089696ccfd329c2434337fa0bb55f54bb"
                 },
                 "require": {

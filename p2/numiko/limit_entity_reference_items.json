@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "dec47e2e17f8eed29dd1ff22466a645f16ae2902"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "0f91f695ea073950f374984870afedead20d7696"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "55a2778b88e849adc7c12584bd75868a8178de35"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "de35b160cc62939c92a7d0594b1ef3b8a6260f59"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "1.3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "f09bd3460a1d2298d340a30620d848038609bb38"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "1.3.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "bde8b1cfabf187f77ccb607099c3d128f9da9eba"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "1.3.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "040c1c40ef21e29a62ca34e5ac06580bac45ab0d"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "80df397b7d76487e459c63b8ddff3f401dbc400c"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "3b693ab522ac5f2242435327f8fd896eaef347d9"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "1.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "b0bf7af170224af2e4d1edd693a4d9f9f5c522ab"
                 },
                 "dist": {
@@ -257,7 +257,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "6bf4edd01c0a04be78edb025e7e9faa9018d5358"
                 },
                 "dist": {
@@ -282,7 +282,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "3ce59c602734ace460d7ccd72025b96d840e7a71"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "3.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "bb63937ae61ad342f98b499144ebec02b9c67e21"
                 },
                 "dist": {
@@ -332,7 +332,7 @@
                 "version_normalized": "3.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "53434af30c7277e66dc5edaac0ca0892dc487651"
                 },
                 "dist": {
@@ -357,7 +357,7 @@
                 "version_normalized": "3.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
                     "reference": "08fbd91d92b4a0395bc99f6fa5a387ae7feec9db"
                 },
                 "dist": {
@@ -368,6 +368,32 @@
                 },
                 "time": "2026-02-02T09:44:20+00:00",
                 "type": "drupal-module",
+                "license": [
+                    "GPL-2.0+"
+                ],
+                "description": "Allows an entity reference field to have a minimum and maximum number of items set",
+                "keywords": [
+                    "Drupal"
+                ]
+            },
+            {
+                "name": "numiko/limit_entity_reference_items",
+                "version": "3.1.2",
+                "version_normalized": "3.1.2.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@ssh.bitbucket.org:numiko/limit-entity-reference-items.git",
+                    "reference": "beb5cfb2aa48cc00640751a5ea8b419d0fb97b2d"
+                },
+                "dist": {
+                    "type": "tar",
+                    "url": "https://numiko.github.io/packagist/dist/numiko/limit_entity_reference_items/numiko-limit_entity_reference_items-3.1.2-02f3c4.tar",
+                    "reference": "beb5cfb2aa48cc00640751a5ea8b419d0fb97b2d",
+                    "shasum": "5584d01a39f224637e925bd5518ecb3047e103c3"
+                },
+                "time": "2026-12-02T10:50:43+00:00",
+                "type": "drupal-module",
+                "installation-source": "source",
                 "license": [
                     "GPL-2.0+"
                 ],

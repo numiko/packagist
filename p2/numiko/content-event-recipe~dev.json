@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-event-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-event-recipe.git",
                     "reference": "c13767c17f86711843d5f4e02344719e96874b92"
                 },
                 "require": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "fd537b25ddfbabb56bbb3a645ec9fabb2dcdae0a"
                 },
                 "time": "2022-09-14T16:06:15+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-8.x-2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "6979d41c5c4bde67fff82361621c036b187ec409"
                 },
                 "time": "2020-03-03T15:17:07+00:00",
@@ -45,7 +45,7 @@
                 "version_normalized": "dev-8.x-3.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "8e301b8a7f44d869cb28af11bd06721f57f6ade0"
                 },
                 "time": "2021-01-20T15:53:22+00:00",
@@ -64,7 +64,7 @@
                 "version_normalized": "dev-8.x-4.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "e07988db3f7b69ac5e0b03aa26c2d84c2960c862"
                 },
                 "time": "2025-02-21T14:38:02+00:00",
@@ -83,7 +83,7 @@
                 "version_normalized": "dev-feature/active-trail-root",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "1cf81027eb0cc07d92ca0e22f930fc0ea2ce1655"
                 },
                 "time": "2018-05-08T12:58:10+00:00",
@@ -102,7 +102,7 @@
                 "version_normalized": "dev-feature/d11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "1895c6316d01149b1940b2f37f09b6389d03466c"
                 },
                 "time": "2026-01-29T13:38:11+00:00",
@@ -121,7 +121,7 @@
                 "version_normalized": "dev-fix/dependency-injection",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "5dda23c607d6f5ea014fcfd1bf3fd196768424f1"
                 },
                 "time": "2026-08-12T12:54:28+00:00",
@@ -140,7 +140,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/descendants-menu-block.git",
+                    "url": "git@ssh.bitbucket.org:numiko/descendants-menu-block.git",
                     "reference": "f4978a735e5da4d9148a633650bb8ff0af9d217e"
                 },
                 "time": "2026-07-23T12:14:07+00:00",

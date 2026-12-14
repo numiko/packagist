@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/instance-migrate.git",
+                    "url": "git@ssh.bitbucket.org:numiko/instance-migrate.git",
                     "reference": "c15b43db3903b6dc81d3bed0fb666c9358b40cae"
                 },
                 "time": "2017-09-25T10:42:40+00:00",

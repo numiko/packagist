@@ -7,7 +7,7 @@
                 "version_normalized": "dev-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "5806286742fee3aacdf368282d2f117d0700a126"
                 },
                 "require": {
@@ -27,7 +27,7 @@
                 "version_normalized": "dev-feature/drupal-11-compatibility",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "13a7ee4ca081953456e2c784ba5ee31dc8490f46"
                 },
                 "require": {
@@ -47,7 +47,7 @@
                 "version_normalized": "dev-feature/prepopulate",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "8113dc3d5e1e8b5797e0601e7048e66b63dbff27"
                 },
                 "require": {
@@ -67,7 +67,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "6ed064fc0147a45f842088fcb21b0c1ca38c0566"
                 },
                 "require": {

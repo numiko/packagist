@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/parent",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-vite-asset.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-vite-asset.git",
                     "reference": "6f7c4afa818ecb5f3f5493b82433d0f9fcb4143d"
                 },
                 "require": {
@@ -31,7 +31,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-vite-asset.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-vite-asset.git",
                     "reference": "171ba67a508b945bdc9eca2ea9c5b7062a41f731"
                 },
                 "require": {
@@ -57,7 +57,7 @@
                 "version_normalized": "dev-sprint/manifest_url_change",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-vite-asset.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-vite-asset.git",
                     "reference": "217e2b33980ece32625be2dfb2a04676c684e3aa"
                 },
                 "require": {

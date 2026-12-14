@@ -7,7 +7,7 @@
                 "version_normalized": "0.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/styleguide.git",
+                    "url": "git@ssh.bitbucket.org:numiko/styleguide.git",
                     "reference": "7e646b5c1ed139b3668d3f60e5ab41a1bdcafd64"
                 },
                 "dist": {
@@ -31,7 +31,7 @@
                 "version_normalized": "0.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/styleguide.git",
+                    "url": "git@ssh.bitbucket.org:numiko/styleguide.git",
                     "reference": "0a65aede57a4d45cd6ea8bdd6227812e63da09fb"
                 },
                 "dist": {
@@ -55,7 +55,7 @@
                 "version_normalized": "0.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/styleguide.git",
+                    "url": "git@ssh.bitbucket.org:numiko/styleguide.git",
                     "reference": "a29175c8374e2f76d961052dea1f7e08b924768d"
                 },
                 "dist": {
@@ -79,7 +79,7 @@
                 "version_normalized": "0.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/styleguide.git",
+                    "url": "git@ssh.bitbucket.org:numiko/styleguide.git",
                     "reference": "f9d92206b1a3787e5a269bc2d4ce0afe5e8297a4"
                 },
                 "dist": {

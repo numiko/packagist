@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/file-size-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/file-size-display.git",
                     "reference": "fdb11dc6987890a6a1003de938575b39df98e87c"
                 },
                 "dist": {
@@ -34,7 +34,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/file-size-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/file-size-display.git",
                     "reference": "65226a761fa96f86255b82d22cafb29069d33149"
                 },
                 "dist": {
@@ -61,7 +61,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/file-size-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/file-size-display.git",
                     "reference": "b2eefb12c685e6bee05ff12769863200746a31ad"
                 },
                 "dist": {

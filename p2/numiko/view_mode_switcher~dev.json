@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/view-mode-switcher.git",
+                    "url": "git@ssh.bitbucket.org:numiko/view-mode-switcher.git",
                     "reference": "39bf4d7c95b57fae6541330484eb66f2fa0ce1fd"
                 },
                 "require": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-logos-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-logos-recipe.git",
                     "reference": "5561674a232cc41c97d1f3282690e7bef5b834a2"
                 },
                 "time": "2025-01-23T13:35:25+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.9999999.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "394dbf9444a569f06838db04f683416772ed1b8e"
                 },
                 "require": {
@@ -70,7 +70,7 @@
                 "version_normalized": "8.2.10.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "aa7e083dbe6204f8dd39c4beb39d16698daee7c4"
                 },
                 "require": {
@@ -132,7 +132,7 @@
                 "version_normalized": "8.2.9999999.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "39ed86cdc571c576d39d6c545c3e40f63569ad3f"
                 },
                 "require": {
@@ -196,7 +196,7 @@
                 "version_normalized": "8.3.9999999.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "28f193dd98d059d6e6bf0ee0ea40c60af3585868"
                 },
                 "require": {
@@ -262,7 +262,7 @@
                 "version_normalized": "8.9999999.9999999.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "862b41b6f5afac73b8b6c74567b2ea9ae5cd659b"
                 },
                 "require": {
@@ -327,7 +327,7 @@
                 "version_normalized": "dev-8.2.5-beta",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "a6e8317c6b5cdb4cae25139f519ddbe1f5da8aaa"
                 },
                 "require": {
@@ -389,7 +389,7 @@
                 "version_normalized": "dev-8.2.9-beta",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "30698919c4b5735fb584e14315e9b3c7408e2617"
                 },
                 "require": {
@@ -451,7 +451,7 @@
                 "version_normalized": "dev-8.2.x-beta",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "69dafd06aba24bbf0649522fdeacd7333227a40d"
                 },
                 "require": {
@@ -515,7 +515,7 @@
                 "version_normalized": "dev-release/8.2.16-uol",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-media-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-media-profile.git",
                     "reference": "69ae6d1e112e270fc5d8d5d17db6215870d67251"
                 },
                 "require": {

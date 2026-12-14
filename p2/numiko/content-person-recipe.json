@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-person-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-person-recipe.git",
                     "reference": "5d9abdd98280bdbeead2eeb4c2f0f6ff60d26b96"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-person-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-person-recipe.git",
                     "reference": "6f15a589af05719c3f1f226429736c8b44a13f2c"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-person-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-person-recipe.git",
                     "reference": "d44bde8b054a5f147827b6fadfdd564b79bfa926"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-person-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-person-recipe.git",
                     "reference": "6cc332565e14932577fb4edbccb460345d02de5d"
                 },
                 "dist": {
@@ -104,7 +104,7 @@
                 "version_normalized": "1.0.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-person-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-person-recipe.git",
                     "reference": "7c83633e60857921367e3e6a9318671505698fe2"
                 },
                 "dist": {

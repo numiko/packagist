@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/saml-user-persona.git",
+                    "url": "git@ssh.bitbucket.org:numiko/saml-user-persona.git",
                     "reference": "13eacb504c7f0ff885b30d88abb8f772c7efc065"
                 },
                 "dist": {

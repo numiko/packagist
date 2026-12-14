@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/time-field-select.git",
+                    "url": "git@ssh.bitbucket.org:numiko/time-field-select.git",
                     "reference": "5692c1dbb935028e9c5774a7cf8c8c4e1eb2086f"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/time-field-select.git",
+                    "url": "git@ssh.bitbucket.org:numiko/time-field-select.git",
                     "reference": "68a933bade732eec87d1c97aa400ca26198f7dd1"
                 },
                 "dist": {

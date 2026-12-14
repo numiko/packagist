@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
                     "reference": "05927b6dd6ff7290cd5ad5de67aaa17f1ae27f1e"
                 },
                 "time": "2025-05-29T13:55:32+00:00",
@@ -24,7 +24,7 @@
                 "version_normalized": "dev-test/custom_actions",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/feature-slice-jump-link-recipe.git",
                     "reference": "bfe0bf7eca416663c41e68d5200965593bd589ef"
                 },
                 "require": {

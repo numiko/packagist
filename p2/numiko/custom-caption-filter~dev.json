@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "770132aaa485f8044344177d37649992540682a9"
                 },
                 "time": "2018-08-24T13:38:12+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "2dedeb192711ae6df3b4de38e7ea073f5e45a084"
                 },
                 "time": "2026-01-29T13:19:29+00:00",
@@ -46,7 +46,7 @@
                 "version_normalized": "dev-release/3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "fb4bb7e74149d3fad8136e36de87016b99d074a8"
                 },
                 "time": "2021-11-03T12:08:05+00:00",
@@ -65,7 +65,7 @@
                 "version_normalized": "dev-release/3.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-caption-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-caption-filter.git",
                     "reference": "5e168bb39d0a5908ac69bd124686c8a6bf8801f1"
                 },
                 "time": "2025-09-12T13:07:01+00:00",

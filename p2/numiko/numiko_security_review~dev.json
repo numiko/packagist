@@ -7,7 +7,7 @@
                 "version_normalized": "dev-IBET-158",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-security-review.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-security-review.git",
                     "reference": "aee381c7b7802f8e3cc188b212cc4cee3e9566f3"
                 },
                 "require": {
@@ -24,7 +24,7 @@
                 "version_normalized": "dev-IBET-158-fixes",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-security-review.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-security-review.git",
                     "reference": "8c2fa44869f4cdfcfdb352c739da9da373685f86"
                 },
                 "require": {
@@ -41,7 +41,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-security-review.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-security-review.git",
                     "reference": "86cb4761b0703828bde72d44cee88b77cfc9e902"
                 },
                 "time": "2025-07-18T05:46:00+00:00",
@@ -55,7 +55,7 @@
                 "version_normalized": "dev-sprint/1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-security-review.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-security-review.git",
                     "reference": "7c1dbdce61be463435f851bf0004434ecb36da85"
                 },
                 "time": "2021-05-07T14:20:28+00:00",
@@ -68,7 +68,7 @@
                 "version_normalized": "dev-sprint/2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-security-review.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-security-review.git",
                     "reference": "7c1dbdce61be463435f851bf0004434ecb36da85"
                 },
                 "time": "2021-05-07T14:20:28+00:00",
@@ -81,7 +81,7 @@
                 "version_normalized": "dev-sprint/internal-week-22",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiko-security-review.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiko-security-review.git",
                     "reference": "40ecd76b2990cf182322dc7ed0050e8e0f04c8c9"
                 },
                 "time": "2022-10-21T13:55:22+00:00",

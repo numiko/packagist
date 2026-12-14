@@ -7,7 +7,7 @@
                 "version_normalized": "dev-Remove-ai-text-test",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "834257eb95350a73575815b37bbadf7f87580125"
                 },
                 "require": {
@@ -24,7 +24,7 @@
                 "version_normalized": "dev-alpha-restructure",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "8da33b530aac9fc2ead91f2b30f6e39822245fc2"
                 },
                 "require": {
@@ -42,7 +42,7 @@
                 "version_normalized": "dev-diff",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "cf641df03c5089c12eeaf7a995f21616d2e2de39"
                 },
                 "require": {
@@ -60,7 +60,7 @@
                 "version_normalized": "dev-feature/ai-module-backend",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "9de75725fae980df24170e6339cf0d9b0b9cd4e3"
                 },
                 "time": "2024-07-31T10:22:25+00:00",
@@ -73,7 +73,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-writing-assistant.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-writing-assistant.git",
                     "reference": "7214ac36aebef446d9005641261eadbb8dc14508"
                 },
                 "require": {

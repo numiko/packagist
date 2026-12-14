@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/file-size-display.git",
+                    "url": "git@ssh.bitbucket.org:numiko/file-size-display.git",
                     "reference": "b2eefb12c685e6bee05ff12769863200746a31ad"
                 },
                 "time": "2026-06-30T15:25:21+00:00",

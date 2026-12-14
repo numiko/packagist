@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-testimonial-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-testimonial-recipe.git",
                     "reference": "6d812fc87219020c4dfccf74784b7e3911785a7a"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-testimonial-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-testimonial-recipe.git",
                     "reference": "e0654596c5007c08876a5d9519b39d2c90c41779"
                 },
                 "dist": {
@@ -54,7 +54,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-testimonial-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-testimonial-recipe.git",
                     "reference": "d4c009213fb38e1237dd731d2e7549a3191491b4"
                 },
                 "dist": {
@@ -76,7 +76,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-testimonial-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-testimonial-recipe.git",
                     "reference": "5e2820f7a3402953a8dfa482cfad42ef93ee49ad"
                 },
                 "dist": {

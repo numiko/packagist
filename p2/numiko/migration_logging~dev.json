@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migration-logging.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migration-logging.git",
                     "reference": "8d54bf6570acb441471e92301e84948556f2c339"
                 },
                 "require": {

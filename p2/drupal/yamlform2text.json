@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/yaml-form2text.git",
+                    "url": "git@ssh.bitbucket.org:numiko/yaml-form2text.git",
                     "reference": "ade3b4b31481ad353d63b4fbafa462189323c5be"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/yaml-form2text.git",
+                    "url": "git@ssh.bitbucket.org:numiko/yaml-form2text.git",
                     "reference": "3585ebfc96963b1ce9b5d00e9feb088cbee8f290"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/yaml-form2text.git",
+                    "url": "git@ssh.bitbucket.org:numiko/yaml-form2text.git",
                     "reference": "d06ecd7a82b6afa5fc1b145115c3171db72e0a18"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/field-items-limit",
+                    "url": "git@ssh.bitbucket.org:numiko/field-items-limit",
                     "reference": "7aa29de4f4e539725ebeb3e81260fda297e515e8"
                 },
                 "time": "2022-09-05T13:48:26+00:00",

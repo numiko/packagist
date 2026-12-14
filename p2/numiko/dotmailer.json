@@ -7,7 +7,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/dotmailer.git",
+                    "url": "git@ssh.bitbucket.org:numiko/dotmailer.git",
                     "reference": "9115c0358fadffecf93d201873273e87b605ed37"
                 },
                 "dist": {

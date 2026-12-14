@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "c65a9001da02a694dc92fa36a139a71db75defd3"
                 },
                 "time": "2025-10-17T10:53:04+00:00",

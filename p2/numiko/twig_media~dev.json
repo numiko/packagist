@@ -7,7 +7,7 @@
                 "version_normalized": "dev-KU-465",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-media.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-media.git",
                     "reference": "64ac0b66bcffd3581fa4099882975209ef34c971"
                 },
                 "time": "2025-12-08T10:57:52+00:00",
@@ -27,7 +27,7 @@
                 "version_normalized": "dev-SKP-404-keep-alt-text",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-media.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-media.git",
                     "reference": "80e37d210106d014303dc77086e1385954445b7c"
                 },
                 "time": "2026-10-21T12:36:16+00:00",
@@ -47,7 +47,7 @@
                 "version_normalized": "dev-feature/source-plugin",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-media.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-media.git",
                     "reference": "338921fc23a48953466e81e26759007d3ce7f952"
                 },
                 "time": "2024-10-04T21:14:27+00:00",
@@ -67,7 +67,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-media.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-media.git",
                     "reference": "00cf12a689055ebbc9e262ddad696e72d4ba66e3"
                 },
                 "time": "2026-10-21T12:41:42+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-all-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-all-links.git",
                     "reference": "3bda804061793a9924ebc0b0f76b9674844f6492"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-all-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-all-links.git",
                     "reference": "4a798f4d759f2754f6725ebff8934763f21a8bea"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-all-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-all-links.git",
                     "reference": "b518f18a523015de8c10b0d4b219c87645461234"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-all-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-all-links.git",
                     "reference": "14c14aa60647b47fdd6fc6a2eb4ee0ec8b3e4b99"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-all-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-all-links.git",
                     "reference": "0429a57445de4a3d38b0d90e0d4f306c6bfe09a4"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "d838efe3b10430abacdc68c2fe8aaf82a1e03ff5"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "39e9001e147f0283ebcda539b3694c02d7653b82"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "e935869fb91fe9156df8a437ba0e474b0a13b079"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.0.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "ae230d478f48ee20708e76bdd1231ecfa3930c8f"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "1.0.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "4f4793d824199c8124d9f9e3556408e1fec6669f"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "fdea0e911cc120155a6af33451e88b389bae9438"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/assigned-content.git",
+                    "url": "git@ssh.bitbucket.org:numiko/assigned-content.git",
                     "reference": "c65a9001da02a694dc92fa36a139a71db75defd3"
                 },
                 "dist": {

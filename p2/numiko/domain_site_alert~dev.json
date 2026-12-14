@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-site-alert.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-site-alert.git",
                     "reference": "beb7548bc6ce9d49f49a390f52f36220218d6ae6"
                 },
                 "time": "2025-07-28T14:35:09+00:00",

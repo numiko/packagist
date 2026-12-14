@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-site-alert.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-site-alert.git",
                     "reference": "aa441a7adc459878a67eacc8970fc7ad8e2022e2"
                 },
                 "dist": {
@@ -29,7 +29,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-site-alert.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-site-alert.git",
                     "reference": "1579253f63a01804e8c63b2e0d7f41d143e85194"
                 },
                 "dist": {
@@ -51,7 +51,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-site-alert.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-site-alert.git",
                     "reference": "beb7548bc6ce9d49f49a390f52f36220218d6ae6"
                 },
                 "dist": {

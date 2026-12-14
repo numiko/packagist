@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-dashboards.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-dashboards.git",
                     "reference": "51bd00345857d66db9f3564a183f68dd3e397242"
                 },
                 "time": "2025-07-28T08:44:58+00:00",

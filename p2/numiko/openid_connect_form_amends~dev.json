@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/openid-connect-form-amends.git",
+                    "url": "git@ssh.bitbucket.org:numiko/openid-connect-form-amends.git",
                     "reference": "8372954ed5b184735a0ac8e349b4d85db2fd3805"
                 },
                 "require": {

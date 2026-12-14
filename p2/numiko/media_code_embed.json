@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "acce6732a9a9fd726eb098075a393031e53ba1de"
                 },
                 "dist": {
@@ -29,7 +29,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "2c3d62eeae9b3ec41cc04c484f0ce610c7bbe7a9"
                 },
                 "dist": {
@@ -51,7 +51,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "9248a675da4cd302727d56a14fa350c49f2e5926"
                 },
                 "dist": {
@@ -73,7 +73,7 @@
                 "version_normalized": "1.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "4eb13965a7f31cf476b2f5d8fbe84f370330d436"
                 },
                 "dist": {
@@ -92,7 +92,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "85758c0bdfb71ec3daf72b235eb083378f729287"
                 },
                 "dist": {
@@ -111,7 +111,7 @@
                 "version_normalized": "1.3.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-code-embed.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-code-embed.git",
                     "reference": "384035fcd115c1b428746fe0d12e61075785a5d0"
                 },
                 "dist": {

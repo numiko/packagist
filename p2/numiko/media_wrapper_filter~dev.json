@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media_wrapper_filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media_wrapper_filter.git",
                     "reference": "3a86f73f26c739e90464398d98e65c824571a9a2"
                 },
                 "time": "2025-07-28T13:33:43+00:00",

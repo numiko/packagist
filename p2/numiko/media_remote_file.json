@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "aed83bd39b4dc03df606a3bba154499ca6fa0224"
                 },
                 "dist": {
@@ -29,7 +29,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "cfd66038e1a333fed70f170fae36af8ab8a5b790"
                 },
                 "dist": {
@@ -51,7 +51,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "845810e00d1ee81ecce6eaa7f3e3f8abe59839d6"
                 },
                 "dist": {
@@ -73,7 +73,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "ffad6450cb007f43bc687cef5bd3539af4e6af55"
                 },
                 "dist": {
@@ -92,7 +92,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "f124c352c7ca002776097ed4a5f337f9bebbe5e4"
                 },
                 "dist": {
@@ -111,7 +111,7 @@
                 "version_normalized": "1.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "3819f79fcda3836b6fb14e65ac93ef730182d3a6"
                 },
                 "dist": {
@@ -130,7 +130,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "9dadc35220b90ca677f677a055b8487e639dbacc"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/visible-trim.git",
+                    "url": "git@ssh.bitbucket.org:numiko/visible-trim.git",
                     "reference": "18316f2abdbdde904d6b8e8a8e4cf307928cb270"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/visible-trim.git",
+                    "url": "git@ssh.bitbucket.org:numiko/visible-trim.git",
                     "reference": "16b0c363137808f19691348bbf0874b55a9bf52b"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/visible-trim.git",
+                    "url": "git@ssh.bitbucket.org:numiko/visible-trim.git",
                     "reference": "9392d7b1e2e571c66d84b657da6cc2a7a3eebe8a"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/visible-trim.git",
+                    "url": "git@ssh.bitbucket.org:numiko/visible-trim.git",
                     "reference": "41737ec33f1feb7c9d0244ff3bdb6185b1e78504"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/visible-trim.git",
+                    "url": "git@ssh.bitbucket.org:numiko/visible-trim.git",
                     "reference": "c054f8c0b6fa79003a3205d3f337428ffd545672"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/visible-trim.git",
+                    "url": "git@ssh.bitbucket.org:numiko/visible-trim.git",
                     "reference": "d60424635e201ef9f58df8811a95a3392b4d03df"
                 },
                 "dist": {

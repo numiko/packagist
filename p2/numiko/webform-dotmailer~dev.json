@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform-dotmailer.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform-dotmailer.git",
                     "reference": "c9189fb72d17c6cefb8594294fc644944f3f0b28"
                 },
                 "time": "2023-01-30T12:27:42+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/boilerplate-tests",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "0b2cd16f3b9c234003a0703bfcb59ef410c215af"
                 },
                 "require": {
@@ -24,7 +24,7 @@
                 "version_normalized": "dev-feature/d10-compatibility",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "6842780f92aad9699f4321c6419538a170e00796"
                 },
                 "require": {
@@ -41,7 +41,7 @@
                 "version_normalized": "dev-feature/d11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "30331424b8017eb2044f00b10ae8efff4fe1f7e6"
                 },
                 "require": {
@@ -58,7 +58,7 @@
                 "version_normalized": "dev-feature/initial-commit",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "647a1ec84bcb6dd09c4793cbe4a9a00640406d9b"
                 },
                 "require": {
@@ -75,7 +75,7 @@
                 "version_normalized": "dev-feature/listing-filters",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "cf3dbdaa7e527885cc8a826e257ae0e86d689d0d"
                 },
                 "require": {
@@ -92,7 +92,7 @@
                 "version_normalized": "dev-fix/drupal_version",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "3da1d72cf513108ebe101385e3c8bdaaafbd1eaf"
                 },
                 "require": {
@@ -109,7 +109,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "35d8e04c8548f33de9e4e53f58ac31155ac7e6f6"
                 },
                 "require": {
@@ -127,7 +127,7 @@
                 "version_normalized": "dev-release/2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "7846a6a50b46ffa404111abe82ffbd85f86b5357"
                 },
                 "require": {
@@ -144,7 +144,7 @@
                 "version_normalized": "dev-release/2.1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/integration-tests.git",
+                    "url": "git@ssh.bitbucket.org:numiko/integration-tests.git",
                     "reference": "3ef5d63dddcd37b331d24467cd80a3f61600ba8c"
                 },
                 "require": {

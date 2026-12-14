@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-attachment.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-attachment.git",
                     "reference": "808a3d05c19c82a9c25160dbec54d749c495780f"
                 },
                 "time": "2019-08-23T15:44:10+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-8.x-2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-attachment.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-attachment.git",
                     "reference": "1e4454362ae1ed9a02aa923174b458623c8ac20c"
                 },
                 "time": "2021-09-10T14:56:03+00:00",
@@ -45,7 +45,7 @@
                 "version_normalized": "dev-9.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-attachment.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-attachment.git",
                     "reference": "342d336da3717ef74e6ba0350b59d3ccff6d67e0"
                 },
                 "time": "2022-05-20T13:34:38+00:00",
@@ -64,7 +64,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-attachment.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-attachment.git",
                     "reference": "879a59cc33b6a4b6e5a15bfc60f7247a9130ab02"
                 },
                 "time": "2026-01-29T15:14:47+00:00",
@@ -84,7 +84,7 @@
                 "version_normalized": "dev-release/2.1.1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-attachment.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-attachment.git",
                     "reference": "342d336da3717ef74e6ba0350b59d3ccff6d67e0"
                 },
                 "time": "2022-05-20T13:34:38+00:00",

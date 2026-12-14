@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/accessible_color_picker.git",
+                    "url": "git@ssh.bitbucket.org:numiko/accessible_color_picker.git",
                     "reference": "e6218e9eb56d714051c4bbad2b03f3303c1c394d"
                 },
                 "time": "2025-09-08T12:01:05+00:00",

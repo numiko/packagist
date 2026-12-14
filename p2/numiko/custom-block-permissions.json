@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-block-permissions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-block-permissions.git",
                     "reference": "da6b1909f90b282d522a03f27a1fa64a832f4bc6"
                 },
                 "dist": {
@@ -29,7 +29,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-block-permissions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-block-permissions.git",
                     "reference": "07b81ab06d096fcc279020e21ae7d3ecceca30a9"
                 },
                 "dist": {
@@ -51,7 +51,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-block-permissions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-block-permissions.git",
                     "reference": "f852fe26b2d775a5507755fa654ffd7177b4f41f"
                 },
                 "dist": {
@@ -73,7 +73,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-block-permissions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-block-permissions.git",
                     "reference": "4b9c62561295eaf5e8a0a50dc30909635e9d619d"
                 },
                 "dist": {
@@ -95,7 +95,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-block-permissions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-block-permissions.git",
                     "reference": "2998695be169cd464d9bd321abc3445004535db8"
                 },
                 "dist": {

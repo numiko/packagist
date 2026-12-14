@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-media-embed-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-media-embed-recipe.git",
                     "reference": "203bfabed971d53088b0f9aea619d621d4d96aac"
                 },
                 "time": "2025-01-15T11:49:46+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform_settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform_settings.git",
                     "reference": "9470ee59ab99bb227830e174e6cf9f43f27a134c"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform_settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform_settings.git",
                     "reference": "ccc7d9a81ae2312584c94018c51b4dc9ae179635"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform_settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform_settings.git",
                     "reference": "03f9ef0743554b6a4225a64706b2bb5f256680bd"
                 },
                 "dist": {

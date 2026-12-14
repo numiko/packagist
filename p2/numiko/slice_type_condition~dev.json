@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-type-condition.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-type-condition.git",
                     "reference": "138a5138350e0396c22b012af8d489ea350f491e"
                 },
                 "time": "2017-01-17T11:56:53+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-statistics-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-statistics-recipe.git",
                     "reference": "4bf71ddd54655bbb8f4750ba874268016048c57a"
                 },
                 "require": {

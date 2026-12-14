@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/tfa.git",
+                    "url": "git@ssh.bitbucket.org:numiko/tfa.git",
                     "reference": "acf7d45229660692dab758bcbb6ae8081e7d01c1"
                 },
                 "require": {

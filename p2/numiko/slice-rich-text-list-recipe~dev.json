@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-rich-text-list-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-rich-text-list-recipe.git",
                     "reference": "670de7b63d9a352d43b1e2e314db42e031c69a07"
                 },
                 "require": {

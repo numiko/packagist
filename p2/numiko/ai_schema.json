@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-schema.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-schema.git",
                     "reference": "8423c7e71d52ea09c368547d1a65501dad986a15"
                 },
                 "dist": {
@@ -40,7 +40,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-schema.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-schema.git",
                     "reference": "c6783dc14c0fb46eeb030249b511fbf8aabb75f1"
                 },
                 "dist": {
@@ -73,7 +73,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-schema.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-schema.git",
                     "reference": "4bb8ed98f76ea8300df305557fc145fb82743acb"
                 },
                 "dist": {

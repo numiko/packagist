@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/random-number-field",
+                    "url": "git@ssh.bitbucket.org:numiko/random-number-field",
                     "reference": "68e4847a63329b6d9f6480ca7c1645b94ee750fb"
                 },
                 "dist": {

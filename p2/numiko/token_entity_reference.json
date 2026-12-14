@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "f26d47a46881b693499c605de74a917c55d1ddd6"
                 },
                 "dist": {
@@ -31,7 +31,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "d9878bdecd2dc2337e4a86a761c90e7e96e5472e"
                 },
                 "dist": {
@@ -55,7 +55,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "4ddde2ca9ee49b9c8590608ae71969eb9ac86ef7"
                 },
                 "dist": {
@@ -79,7 +79,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "6956645c386c0a82cdaf559dc61b90f9cc91768e"
                 },
                 "dist": {
@@ -103,7 +103,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "96766f02dfc0b69c3dc55e3a6f13b05dd4db9def"
                 },
                 "dist": {
@@ -127,7 +127,7 @@
                 "version_normalized": "1.2.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "aab373e0c851cd208d0c84691f0d1b965d088037"
                 },
                 "dist": {
@@ -151,7 +151,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "c6bfb97ba7221b3b97ab0fc98bfaf9176fdcff44"
                 },
                 "dist": {
@@ -175,7 +175,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "80d96b2a8f96d30b9b2aa8722ea900cceff1be69"
                 },
                 "dist": {

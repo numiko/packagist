@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/form-display-settings",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/linkit-field-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/linkit-field-formatter.git",
                     "reference": "3eeec896d4814d5e01892d22ef26dd42de74aa28"
                 },
                 "time": "2024-07-29T12:45:47+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/linkit-field-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/linkit-field-formatter.git",
                     "reference": "cccdb7fa9d38a01b33212460a5f2ffc4f3b72eaa"
                 },
                 "time": "2025-08-13T08:51:56+00:00",

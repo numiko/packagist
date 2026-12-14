@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "cd44fada19d034965c394cad9e766bf06e444c14"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "f4531573472c05645e7248625a892aaa41db80dd"
                 },
                 "dist": {
@@ -67,7 +67,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "03921cde938b6b253734bd7951a48ba723026e15"
                 },
                 "dist": {
@@ -97,7 +97,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "5b36e54a4229463adc32fabee7340abbb4ddc7f7"
                 },
                 "dist": {
@@ -127,7 +127,7 @@
                 "version_normalized": "1.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "6b4ac00f1af750662a675990d59aca52de51cdbe"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "1.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "5709d37932fe703da73154832ffb71cdac7f73a0"
                 },
                 "dist": {
@@ -187,7 +187,7 @@
                 "version_normalized": "1.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "60e11d047da39d46145b19fc1ce1295fbed3543a"
                 },
                 "dist": {
@@ -217,7 +217,7 @@
                 "version_normalized": "1.2.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "ee61c5542c01322dd94e122846d917c547fb7ea9"
                 },
                 "dist": {
@@ -247,7 +247,7 @@
                 "version_normalized": "1.2.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "badf9f8a427a726d752ef4dfdf0f5fc745d5f22b"
                 },
                 "dist": {
@@ -277,7 +277,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "6b4af81c82fe35c63cffe449bc0162b17d190024"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "7598f35aa77ce54c4dfaa0f47a944c9079b55421"
                 },
                 "dist": {
@@ -337,7 +337,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "9f99bdc174298a4a92395cbadc0fa820bf46373a"
                 },
                 "dist": {
@@ -367,7 +367,7 @@
                 "version_normalized": "2.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "75ddf8e8a630d39813eb5b5dc569c7d6dcd295a2"
                 },
                 "dist": {

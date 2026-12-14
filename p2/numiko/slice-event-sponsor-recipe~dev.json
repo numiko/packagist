@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-event-sponsor-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-event-sponsor-recipe.git",
                     "reference": "53af825f5f0d5fce91df26e66b190d574f7bc0c1"
                 },
                 "time": "2025-01-15T10:31:30+00:00",

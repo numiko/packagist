@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/minimal-date-fields.git",
+                    "url": "git@ssh.bitbucket.org:numiko/minimal-date-fields.git",
                     "reference": "b177233aa889c248ba159e9513a243c58fe0e060"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-author-name-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-author-name-recipe.git",
                     "reference": "472a4577570a076015b808434db0416c532d9cc2"
                 },
                 "time": "2025-01-09T14:33:18+00:00",

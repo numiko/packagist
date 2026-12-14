@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-statistics-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-statistics-recipe.git",
                     "reference": "e3867b494da306159502482d939933985394ab12"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-statistics-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-statistics-recipe.git",
                     "reference": "4bf71ddd54655bbb8f4750ba874268016048c57a"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-event-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-event-recipe.git",
                     "reference": "0d218cc14019c286509324fda7a790a80542938c"
                 },
                 "dist": {
@@ -33,7 +33,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-event-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-event-recipe.git",
                     "reference": "30ce1aec84e64ef7d153fd9e990219dfdbd9cf66"
                 },
                 "dist": {
@@ -60,7 +60,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-event-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-event-recipe.git",
                     "reference": "313a6183859482efe895ecf59d1a08dd7347c599"
                 },
                 "dist": {
@@ -86,7 +86,7 @@
                 "version_normalized": "1.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-event-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-event-recipe.git",
                     "reference": "c13767c17f86711843d5f4e02344719e96874b92"
                 },
                 "dist": {

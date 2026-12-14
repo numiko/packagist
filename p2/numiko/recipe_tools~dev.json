@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/drupal-composer-template-3.2.2-fix",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/recipe-tools.git",
+                    "url": "git@ssh.bitbucket.org:numiko/recipe-tools.git",
                     "reference": "03522579b08432cbf2f3a3e0187ee152f069658d"
                 },
                 "require": {
@@ -28,7 +28,7 @@
                 "version_normalized": "dev-feature/recipe-order",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/recipe-tools.git",
+                    "url": "git@ssh.bitbucket.org:numiko/recipe-tools.git",
                     "reference": "c524c1675924581786a0e7a9abe20c40df75bf48"
                 },
                 "require": {
@@ -49,7 +49,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/recipe-tools.git",
+                    "url": "git@ssh.bitbucket.org:numiko/recipe-tools.git",
                     "reference": "7e84bc68a52c4b00ec1eb4569a2eb8d03956b45e"
                 },
                 "require": {
@@ -71,7 +71,7 @@
                 "version_normalized": "dev-test-install",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/recipe-tools.git",
+                    "url": "git@ssh.bitbucket.org:numiko/recipe-tools.git",
                     "reference": "cd2c0ad575d5516e27913fa0f809832f49c7efbc"
                 },
                 "require": {

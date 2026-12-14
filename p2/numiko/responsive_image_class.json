@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "fab4990dc8a5eba5a54089845b503fdec2ed903d"
                 },
                 "dist": {
@@ -26,7 +26,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "71dee5880192907f7e84cf614408a8cd761d68e0"
                 },
                 "dist": {
@@ -45,7 +45,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "9be2dae2f4d9777b12666d21c528c874c787f1cf"
                 },
                 "dist": {
@@ -64,7 +64,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "1d992a0ac37d08d235dbcbde10fab670bb3add6f"
                 },
                 "dist": {
@@ -83,7 +83,7 @@
                 "version_normalized": "1.2.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "1a97d424bf5ad2aa93ea93984f4b347d2e27a60c"
                 },
                 "dist": {
@@ -102,7 +102,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "a68982cda6c265a9deb347ac684c45bff278ea94"
                 },
                 "dist": {
@@ -121,7 +121,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "a3a97a78a28185f7958376ac8fae8302e3ed6228"
                 },
                 "dist": {
@@ -140,7 +140,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "6201a0a1c12ae64d44ca8b097de187cdbcb26c75"
                 },
                 "dist": {
@@ -159,7 +159,7 @@
                 "version_normalized": "1.5.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "8ae6fa61add4eade079cd5599da23cb05ce6ea9b"
                 },
                 "dist": {
@@ -178,7 +178,7 @@
                 "version_normalized": "1.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "d2b62fb79a6cafe189c07ecfe3c12c0cb79049e5"
                 },
                 "dist": {
@@ -200,7 +200,7 @@
                 "version_normalized": "1.6.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/responsive-image-class.git",
+                    "url": "git@ssh.bitbucket.org:numiko/responsive-image-class.git",
                     "reference": "53c8534840dc50b74d5f6bcd98baf3518ef10db0"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/socialfeed-multi.git",
+                    "url": "git@ssh.bitbucket.org:numiko/socialfeed-multi.git",
                     "reference": "9a18f0e8564a6f36156bae456e4db3dfe0723bda"
                 },
                 "require": {
@@ -30,7 +30,7 @@
                 "version_normalized": "dev-8.x-1.x-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/socialfeed-multi.git",
+                    "url": "git@ssh.bitbucket.org:numiko/socialfeed-multi.git",
                     "reference": "6d6d61ea6577e9ae3fa9e6d7fa839836e1c47209"
                 },
                 "require": {

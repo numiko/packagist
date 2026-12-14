@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/pet-importer.git",
+                    "url": "git@ssh.bitbucket.org:numiko/pet-importer.git",
                     "reference": "245a9456fd2486adcf680b05e3a47b16c9d4e36f"
                 },
                 "dist": {

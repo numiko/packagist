@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-defaults",
+                    "url": "git@ssh.bitbucket.org:numiko/token-defaults",
                     "reference": "83dd18bbc4db6ca75e6b8ea22bf49023b1568bbb"
                 },
                 "dist": {

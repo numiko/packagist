@@ -7,7 +7,7 @@
                 "version_normalized": "dev-BRITMUSEUM-1910",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "9d9ee62974d0110c6cf6f9ec4229cc8d70fafc2b"
                 },
                 "require": {
@@ -40,7 +40,7 @@
                 "version_normalized": "dev-BRITMUSEUM-2148",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "635b6bed4b0c343cc8dcbf9be3a7f9ebd8f89c8f"
                 },
                 "require": {
@@ -73,7 +73,7 @@
                 "version_normalized": "dev-BRITMUSEUM-2176",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "77baad342c46a4df04af4b9105c661df5e98c8b0"
                 },
                 "require": {
@@ -106,7 +106,7 @@
                 "version_normalized": "dev-feature/authority-browsing",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "76bcb760f2642fec4b22fa64b35eaf6049799a58"
                 },
                 "require": {
@@ -139,7 +139,7 @@
                 "version_normalized": "dev-feature/drupal10",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "eecb984b47f5c62158883b72d53af5367b8d9f5a"
                 },
                 "require": {
@@ -172,7 +172,7 @@
                 "version_normalized": "dev-feature/phase-2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "7f79e05f772201608631daaf0171d4e2ea41ddab"
                 },
                 "require": {
@@ -205,7 +205,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/collections-api.git",
+                    "url": "git@ssh.bitbucket.org:numiko/collections-api.git",
                     "reference": "9d9ee62974d0110c6cf6f9ec4229cc8d70fafc2b"
                 },
                 "require": {

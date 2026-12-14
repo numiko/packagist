@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/paragraphs-category-modal.git",
+                    "url": "git@ssh.bitbucket.org:numiko/paragraphs-category-modal.git",
                     "reference": "8c3b4aa2c15dfea5cbcc3549ab4a5a1079375eb1"
                 },
                 "time": "2025-06-03T11:06:56+00:00",

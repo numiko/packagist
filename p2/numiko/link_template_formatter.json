@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/link-template-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/link-template-formatter.git",
                     "reference": "432f89a1aaec67e6620e852fa1cdee9b2ef602d5"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/link-template-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/link-template-formatter.git",
                     "reference": "674c89a46143f2e304005806bb6caa32e4989bba"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/link-template-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/link-template-formatter.git",
                     "reference": "5e956b9e2aba47f4072e75aa42ec13fe7639b206"
                 },
                 "dist": {

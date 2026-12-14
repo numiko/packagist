@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/enforceuserlogincsrf.git",
+                    "url": "git@ssh.bitbucket.org:numiko/enforceuserlogincsrf.git",
                     "reference": "75ddf8e8a630d39813eb5b5dc569c7d6dcd295a2"
                 },
                 "time": "2026-06-30T14:55:02+00:00",

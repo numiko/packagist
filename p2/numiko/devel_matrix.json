@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/devel-matrix.git",
+                    "url": "git@ssh.bitbucket.org:numiko/devel-matrix.git",
                     "reference": "f3fed4a342f478302fcfc1e4f03b3f212bf22f1f"
                 },
                 "dist": {

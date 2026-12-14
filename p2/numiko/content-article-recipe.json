@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-article-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-article-recipe.git",
                     "reference": "46693497659f87792e08c4f77b7fea46ba99d75e"
                 },
                 "dist": {
@@ -34,7 +34,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-article-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-article-recipe.git",
                     "reference": "027f5b2c4f36b23fac3c23ac55cd774fa6c6f327"
                 },
                 "dist": {
@@ -60,7 +60,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-article-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-article-recipe.git",
                     "reference": "5cff50e68468f9e00544acb29c2bb7fbfa55f285"
                 },
                 "dist": {
@@ -86,7 +86,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-article-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-article-recipe.git",
                     "reference": "66d9a7acb78a4757aa149dd33ba9e6cc565a35a9"
                 },
                 "dist": {
@@ -112,7 +112,7 @@
                 "version_normalized": "1.0.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-article-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-article-recipe.git",
                     "reference": "2f7562040da365e00cb832903ebcb999364fb79e"
                 },
                 "dist": {

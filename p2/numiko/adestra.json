@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "21144024518ed0ab82701535677c409f9ce7666c"
                 },
                 "dist": {
@@ -33,7 +33,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "8833d8a12a9dd9470a086850c3fc41fd22043a8f"
                 },
                 "dist": {
@@ -59,7 +59,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "5806286742fee3aacdf368282d2f117d0700a126"
                 },
                 "dist": {
@@ -85,7 +85,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "4c4b42d183d074278fa1967e42b772e93e4ec69a"
                 },
                 "dist": {
@@ -111,7 +111,7 @@
                 "version_normalized": "4.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "6ed064fc0147a45f842088fcb21b0c1ca38c0566"
                 },
                 "dist": {
@@ -137,7 +137,7 @@
                 "version_normalized": "4.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "8113dc3d5e1e8b5797e0601e7048e66b63dbff27"
                 },
                 "dist": {
@@ -163,7 +163,7 @@
                 "version_normalized": "5.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "ca3b6bf92dbf05ac48b3a51beea409e01f625807"
                 },
                 "dist": {
@@ -189,7 +189,7 @@
                 "version_normalized": "5.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/adestra.git",
+                    "url": "git@ssh.bitbucket.org:numiko/adestra.git",
                     "reference": "13a7ee4ca081953456e2c784ba5ee31dc8490f46"
                 },
                 "dist": {

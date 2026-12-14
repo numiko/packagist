@@ -7,7 +7,7 @@
                 "version_normalized": "1.9999999.9999999.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "26849418e041ca08eba90e9fa6ef27d9b5ae1efd"
                 },
                 "time": "2026-07-24T08:18:16+00:00",
@@ -31,7 +31,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "57db22da14a026c9092383680b51c87e73225227"
                 },
                 "time": "2016-11-03T16:52:44+00:00",
@@ -56,7 +56,7 @@
                 "version_normalized": "dev-8.x-2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "2baa76c56b440dd53d472113d43b84042580642a"
                 },
                 "time": "2016-11-01T14:03:37+00:00",
@@ -80,7 +80,7 @@
                 "version_normalized": "dev-8.x-3.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "eed6c4638361e6bcd3a13858fb9dc7f41ec6ca46"
                 },
                 "time": "2018-09-25T12:46:10+00:00",
@@ -104,7 +104,7 @@
                 "version_normalized": "dev-8.x-4.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "3b4eec8d79163435922041022de0b89a0ba71d03"
                 },
                 "time": "2018-09-25T13:55:34+00:00",
@@ -128,7 +128,7 @@
                 "version_normalized": "dev-feature/slice_widget",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slices.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slices.git",
                     "reference": "f04bf85f09e7a72283994e3c283e97b4008972b0"
                 },
                 "time": "2016-11-08T10:55:41+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-all-links.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-all-links.git",
                     "reference": "4a798f4d759f2754f6725ebff8934763f21a8bea"
                 },
                 "time": "2022-09-06T10:23:57+00:00",

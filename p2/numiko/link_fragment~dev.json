@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/link-fragment.git",
+                    "url": "git@ssh.bitbucket.org:numiko/link-fragment.git",
                     "reference": "1c6f11177121d40e60618a9bda54313e1a086e7d"
                 },
                 "time": "2021-10-19T12:26:24+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/redirect-unpublished.git",
+                    "url": "git@ssh.bitbucket.org:numiko/redirect-unpublished.git",
                     "reference": "cc2af3eac57d3acd1cfcfaae1fa748a3a7395dd7"
                 },
                 "dist": {
@@ -26,7 +26,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/redirect-unpublished.git",
+                    "url": "git@ssh.bitbucket.org:numiko/redirect-unpublished.git",
                     "reference": "5fbe3c3a28850f904e9f7a04563c9ce5eb19a8e8"
                 },
                 "dist": {
@@ -45,7 +45,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/redirect-unpublished.git",
+                    "url": "git@ssh.bitbucket.org:numiko/redirect-unpublished.git",
                     "reference": "a4a0e9ad6d53aa5a4f3bea718b109e7911e0c5b6"
                 },
                 "dist": {

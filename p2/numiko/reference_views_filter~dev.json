@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reference-views-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reference-views-filter.git",
                     "reference": "f7590f0aaf3de9fa58c5a0597b1a0f539b3d1584"
                 },
                 "time": "2019-03-04T15:42:24+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reference-views-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reference-views-filter.git",
                     "reference": "8bd54a9e0242cf404bb10dbaa91a8c2b37b64daa"
                 },
                 "time": "2026-08-07T09:26:52+00:00",
@@ -46,7 +46,7 @@
                 "version_normalized": "dev-release/2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/reference-views-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/reference-views-filter.git",
                     "reference": "87105b49f103528578ab68c5ec9bb2102db6fc3f"
                 },
                 "time": "2021-08-24T08:19:56+00:00",

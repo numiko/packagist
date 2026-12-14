@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "9905163be9306447aaffa7fb84e37dc9d17f4bd0"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "48e9d07bdc221e2b8e6131dc4a76d39944d9bf3d"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "615693e0a1bbf9684e07978d2690f1e5e56a6e53"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.2.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "7084e46dbc837d77039408e5999b2a362aceff2b"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "1.2.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "cfb13f19518a1554b4aea2b0d11d0c5bd4bb873e"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "1.2.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "bee712413e93557b59694894b75ccfd625abf97f"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "1.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "23337506c0f620fda8257db068cea4ff2f0b2f11"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "1.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "9212264251fd18a5b815cdc0530cb7950d5ef44a"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "1.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "6a81ae734ee2740990e356eb634a4cfcb90ef250"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "1.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "c7c7f11748435be8337e1fd370145667ff25954a"
                 },
                 "dist": {
@@ -257,7 +257,7 @@
                 "version_normalized": "1.6.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "c7c7f11748435be8337e1fd370145667ff25954a"
                 },
                 "dist": {
@@ -282,7 +282,7 @@
                 "version_normalized": "2.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "73a23369c4180e6db8a65cb3dd177dba4d1037ec"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "2.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "1d4343460d1d978a42a548dc0376614e1b768038"
                 },
                 "dist": {
@@ -332,7 +332,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "a9c541e79ef437afbf5caa719293d2e46e0b66a5"
                 },
                 "dist": {
@@ -357,7 +357,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "99c23386d8fe901b18695b2106d3f152dfca3443"
                 },
                 "dist": {
@@ -382,7 +382,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "2f14260820a25f12cdbf657565130fabd6171844"
                 },
                 "dist": {
@@ -407,7 +407,7 @@
                 "version_normalized": "8.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "a81fe142b186bc07e0373726725d5af688541674"
                 },
                 "dist": {

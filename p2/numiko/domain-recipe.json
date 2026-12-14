@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain.git",
                     "reference": "144856678772ba8fa62831aac881969048274571"
                 },
                 "dist": {
@@ -36,7 +36,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain.git",
                     "reference": "723127c9b5b63c6972314a04fa3ec9a9a6a759c0"
                 },
                 "dist": {
@@ -65,7 +65,7 @@
                 "version_normalized": "1.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain.git",
                     "reference": "29bcab71df843a2a797b225f2158ae3466b73674"
                 },
                 "dist": {
@@ -95,7 +95,7 @@
                 "version_normalized": "1.0.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain.git",
                     "reference": "ae233da2a22f86326fe994d88786e1a87d7c4821"
                 },
                 "dist": {
@@ -125,7 +125,7 @@
                 "version_normalized": "1.0.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain.git",
                     "reference": "fe6f9b2659b9e73b2c67bf020af54b365948012f"
                 },
                 "dist": {
@@ -155,7 +155,7 @@
                 "version_normalized": "1.0.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain.git",
                     "reference": "4ad7b4d48043f593745edc3d1c247f44f9c61232"
                 },
                 "dist": {

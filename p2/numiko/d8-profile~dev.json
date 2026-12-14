@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/csp_per_page",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "03c191d52ce6ae1074cb27f9528305d757daf0b4"
                 },
                 "require": {
@@ -120,7 +120,7 @@
                 "version_normalized": "dev-feature/docker",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "876a029a6ce3d6388f1f188e15a152fd9d63ce6f"
                 },
                 "require": {
@@ -231,7 +231,7 @@
                 "version_normalized": "dev-feature/media-library",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "3b43f34b8fc2d46a26fff7fb7ebb239b8f322d33"
                 },
                 "require": {
@@ -346,7 +346,7 @@
                 "version_normalized": "dev-feature/paragraphs",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "c9663386e79e28a95307e0dd40b72a7d9086c084"
                 },
                 "require": {
@@ -457,7 +457,7 @@
                 "version_normalized": "dev-feature/password-policy",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "5aa991827fa89c26e8d84280adc45056b8710e0b"
                 },
                 "require": {
@@ -575,7 +575,7 @@
                 "version_normalized": "dev-feature/system-performace",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "641a372afaf900d9cede451b0f57e84635dfd37f"
                 },
                 "require": {
@@ -687,7 +687,7 @@
                 "version_normalized": "dev-feature/video_embed",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "0e900d3ffa6f0280e747b79e64c782f2972f3634"
                 },
                 "require": {
@@ -802,7 +802,7 @@
                 "version_normalized": "dev-feature/workbench",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "e30acc5013baf22e29f8964422971af5fa733397"
                 },
                 "require": {
@@ -920,7 +920,7 @@
                 "version_normalized": "dev-fix/button-ajax",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "402fb4c0358ec22b8441ade80f5b4f0e1de91a2a"
                 },
                 "require": {
@@ -1032,7 +1032,7 @@
                 "version_normalized": "dev-fix/entity-clone",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "cc21e05d9483df75b11a26b450eb6c8bdcc65c01"
                 },
                 "require": {
@@ -1141,7 +1141,7 @@
                 "version_normalized": "dev-hotfix/media_responsive_thumbnail",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "cdc91c327e34e14d84ac63f2c73427763959a46e"
                 },
                 "require": {
@@ -1252,7 +1252,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "e834cbb9bc262bcf396d6f692b8c62a186f70fe1"
                 },
                 "require": {
@@ -1365,7 +1365,7 @@
                 "version_normalized": "dev-release/0.2.3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "fe93d493a22b5350fd5b1dbcd7385e1baab70d32"
                 },
                 "require": {
@@ -1479,7 +1479,7 @@
                 "version_normalized": "dev-release/2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "bf243be9228ac01dc5c802bed071946bb7cab08f"
                 },
                 "require": {
@@ -1590,7 +1590,7 @@
                 "version_normalized": "dev-release/2.0.1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "8c877e373381796b72fdac2c9378d71db0af89e6"
                 },
                 "require": {
@@ -1701,7 +1701,7 @@
                 "version_normalized": "dev-release/2.1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "d69baf33926d70a1604c698824c29b160ac4bdec"
                 },
                 "require": {
@@ -1812,7 +1812,7 @@
                 "version_normalized": "dev-release/2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "c91e947aa939f6ce1e51a0f0e3ee9948b6610e45"
                 },
                 "require": {
@@ -1923,7 +1923,7 @@
                 "version_normalized": "dev-release/3.0.1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "57b40fdb745a4f13e26f07ec932cbe3afac8016c"
                 },
                 "require": {
@@ -2035,7 +2035,7 @@
                 "version_normalized": "dev-release/3.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "0a277b5a9aafb3a6bb055c912270eae2d23a6ff6"
                 },
                 "require": {
@@ -2144,7 +2144,7 @@
                 "version_normalized": "dev-release/4.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "41d79ba8facf79ff9409b2abfef6d830a958c3b9"
                 },
                 "require": {
@@ -2255,7 +2255,7 @@
                 "version_normalized": "dev-release/4.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d8-profile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d8-profile.git",
                     "reference": "82d0e82ae29d29cf37322089d5f905548918cfb6"
                 },
                 "require": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "04ad5c459d779dc75a5cab62bd8f0770d41fb55f"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "4f68af7bf6581f042b256866df8e58ab7f77449b"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "24659fbe42798d6ff4b6265786ff9585f18ae13b"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "463556eda1cc207ee680f1a726f8f64c44f34fda"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "01f6fed50d4e2d74b5d3815a3f41c8a7d00b6f15"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "2.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "3b00516224c978ff5e56f86b1350ca360178bf6f"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "bdef8a9685fe96b2f7628413d396448f5263ee9f"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "2.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "0330422850febf1e9ea02f6057eec34f7e26c081"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "2.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "dc88e08e7fa04ed8d5aa120f908f5de7a452a797"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "2.3.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "35cdafcd15a9431bae5054ac3825ac2b30961831"
                 },
                 "dist": {
@@ -257,7 +257,7 @@
                 "version_normalized": "2.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "3c9ec63d34d830bbf2a42a9479984e942f7cbec1"
                 },
                 "dist": {
@@ -282,7 +282,7 @@
                 "version_normalized": "2.4.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "908369c041d1eddfade9f033c4d73ca81fb17374"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "2.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "62c918fafd0ca61dacb59a67a98507fa710621db"
                 },
                 "dist": {
@@ -332,7 +332,7 @@
                 "version_normalized": "2.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "ea60cff7d21fed0844d409a088f3c3d5c9c239ba"
                 },
                 "dist": {
@@ -357,7 +357,7 @@
                 "version_normalized": "2.5.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "b42e405662b0ee2e4981fa1cad1ebb5da710d30b"
                 },
                 "dist": {
@@ -382,7 +382,7 @@
                 "version_normalized": "2.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/site-settings.git",
+                    "url": "git@ssh.bitbucket.org:numiko/site-settings.git",
                     "reference": "366384bbba409c09e545493cfdc80af0f7b7e3a0"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/visible-trim.git",
+                    "url": "git@ssh.bitbucket.org:numiko/visible-trim.git",
                     "reference": "9392d7b1e2e571c66d84b657da6cc2a7a3eebe8a"
                 },
                 "time": "2021-12-10T12:50:09+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-teaser-list-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-teaser-list-recipe.git",
                     "reference": "83999f9a9e6b441b5f7e0946915f6f207c95a049"
                 },
                 "time": "2025-01-10T08:10:23+00:00",

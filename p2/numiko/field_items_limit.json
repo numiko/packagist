@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/field-items-limit",
+                    "url": "git@ssh.bitbucket.org:numiko/field-items-limit",
                     "reference": "35b769dd5c20f01304844d826972cde67034370e"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/field-items-limit",
+                    "url": "git@ssh.bitbucket.org:numiko/field-items-limit",
                     "reference": "bf6487b5de7d47c10f0f018cb1c8eccbf42781c7"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/field-items-limit",
+                    "url": "git@ssh.bitbucket.org:numiko/field-items-limit",
                     "reference": "7aa29de4f4e539725ebeb3e81260fda297e515e8"
                 },
                 "dist": {

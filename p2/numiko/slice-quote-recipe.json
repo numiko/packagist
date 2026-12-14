@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-quote-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-quote-recipe.git",
                     "reference": "6bd6073110e223335df60fdc03839a36f46db90e"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-quote-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-quote-recipe.git",
                     "reference": "0dbafc07827445ca469f60d3be4f40cc6c818e88"
                 },
                 "dist": {
@@ -54,7 +54,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-quote-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-quote-recipe.git",
                     "reference": "fb7a0f32557f62522e66a7ba402be46f545335c8"
                 },
                 "dist": {

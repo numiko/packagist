@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-document-download-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-document-download-recipe.git",
                     "reference": "d4ebb19539fee7d1b126765ecf540e26ecc56f8c"
                 },
                 "time": "2025-01-22T17:10:59+00:00",

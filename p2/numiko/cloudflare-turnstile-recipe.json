@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/cloudflare-turnstile.git",
+                    "url": "git@ssh.bitbucket.org:numiko/cloudflare-turnstile.git",
                     "reference": "6a0360bd25561ce298502cd9e86b081ce0ef6992"
                 },
                 "dist": {

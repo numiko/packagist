@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter-location.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter-location.git",
                     "reference": "f8c7e69057f8605525f822860d99a6c271ec6d8a"
                 },
                 "require": {

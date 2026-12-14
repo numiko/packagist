@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "1fa225097e9ff1b538082d8011a04258e3e09cd4"
                 },
                 "dist": {
@@ -39,7 +39,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "ab63de1bad42ef2814e3e5511119459b899a7398"
                 },
                 "dist": {
@@ -71,7 +71,7 @@
                 "version_normalized": "1.0.0.0-beta3",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "c7f8a69711ae665648816b2646a840b1e2b7169e"
                 },
                 "dist": {
@@ -103,7 +103,7 @@
                 "version_normalized": "1.0.0.0-beta4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "19f14b365c2843098a35faa23baaeacbeda57a6e"
                 },
                 "dist": {
@@ -135,7 +135,7 @@
                 "version_normalized": "1.0.0.0-beta5",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "d2d5b70f1474d32300beddf6b1d002bd597674f9"
                 },
                 "dist": {
@@ -167,7 +167,7 @@
                 "version_normalized": "1.0.0.0-beta6",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "7099b862e8f8aef6caed6f64750aa254cd488628"
                 },
                 "dist": {
@@ -199,7 +199,7 @@
                 "version_normalized": "1.0.0.0-beta7",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-suggest.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-suggest.git",
                     "reference": "f948c48e6b78c97eb28cd6910ea8db3d16a500c5"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ckeditor-lazysizes-support.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ckeditor-lazysizes-support.git",
                     "reference": "0ed2320cc2c6268414cd096ae07bd3a228f1c170"
                 },
                 "dist": {
@@ -26,7 +26,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ckeditor-lazysizes-support.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ckeditor-lazysizes-support.git",
                     "reference": "78f2f48581358911f8e89ef6cac0915fedc7cbe5"
                 },
                 "dist": {

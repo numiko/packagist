@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/update-core-version",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/search-api-exclude.git",
+                    "url": "git@ssh.bitbucket.org:numiko/search-api-exclude.git",
                     "reference": "13264c377c446b134c1a18d377e17073fbac8e9f"
                 },
                 "time": "2026-01-08T09:21:49+00:00",
@@ -30,7 +30,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/search-api-exclude.git",
+                    "url": "git@ssh.bitbucket.org:numiko/search-api-exclude.git",
                     "reference": "81a322336f9d322023770dc352b139769d7f3778"
                 },
                 "time": "2023-07-17T10:48:26+00:00",
@@ -54,7 +54,7 @@
                 "version_normalized": "dev-release/2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/search-api-exclude.git",
+                    "url": "git@ssh.bitbucket.org:numiko/search-api-exclude.git",
                     "reference": "723fb047cdd144b8f21a810288f24d988311380e"
                 },
                 "time": "2021-04-07T10:09:54+00:00",

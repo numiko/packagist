@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/workbench-moderation-bulk-actions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/workbench-moderation-bulk-actions.git",
                     "reference": "27466a4f352041436e0be7dc1b7db4206e227ce0"
                 },
                 "dist": {

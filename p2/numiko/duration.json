@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/duration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/duration.git",
                     "reference": "8ff6c1b44eb022baa377d4a88d13165bc68a4867"
                 },
                 "dist": {

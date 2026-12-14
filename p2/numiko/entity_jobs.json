@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-jobs.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-jobs.git",
                     "reference": "59995475a58007ba15f1601380db133c5d976aea"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-jobs.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-jobs.git",
                     "reference": "5281a155eb4fe9f1cc0cdfc7e919121eea7392fc"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-jobs.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-jobs.git",
                     "reference": "dea7e0deaad003947dd1dde9986b949e187b1985"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-jobs.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-jobs.git",
                     "reference": "19c673300b8bc39bbeb256501bb654dac5cb9ba2"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "1.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-jobs.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-jobs.git",
                     "reference": "b5f1a18d3781a8baa2d8be908fcb71d1c718eb66"
                 },
                 "dist": {

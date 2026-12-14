@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/content-checker",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-migration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-migration.git",
                     "reference": "0030fb05cd771624ea1617181de27d73a7eba1f7"
                 },
                 "require": {
@@ -33,7 +33,7 @@
                 "version_normalized": "dev-feature/content-extract-to-paragraph",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-migration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-migration.git",
                     "reference": "9816e6f252788ad765ed37fb52b579ca8c5d5226"
                 },
                 "require": {
@@ -59,7 +59,7 @@
                 "version_normalized": "dev-feature/pdf-extract",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-migration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-migration.git",
                     "reference": "d09ac05a85e53f16ddd2dafb924e446ba2f2ded1"
                 },
                 "require": {
@@ -85,7 +85,7 @@
                 "version_normalized": "dev-feature/rcvs-amends",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-migration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-migration.git",
                     "reference": "5d134310a34268eedf7c47ef31b99f148cafb96e"
                 },
                 "require": {
@@ -111,7 +111,7 @@
                 "version_normalized": "dev-feature/readability",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-migration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-migration.git",
                     "reference": "2d62675488d46536a142999decca811d22e14339"
                 },
                 "require": {
@@ -137,7 +137,7 @@
                 "version_normalized": "dev-feature/refactor",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-migration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-migration.git",
                     "reference": "31b217fd32339c607b9d6aedffd3656fe987df5b"
                 },
                 "require": {
@@ -163,7 +163,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-migration.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-migration.git",
                     "reference": "a5f9a93f67e9d4d50f2566ff0e5a6e5b65253501"
                 },
                 "require": {

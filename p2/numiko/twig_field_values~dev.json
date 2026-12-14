@@ -7,7 +7,7 @@
                 "version_normalized": "8.2.9999999.9999999-dev",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-field-extensions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-field-extensions.git",
                     "reference": "c855fa3ec74082b50dfb9cfbc4875289421e789c"
                 },
                 "time": "2022-09-06T10:21:09+00:00",
@@ -31,7 +31,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-field-extensions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-field-extensions.git",
                     "reference": "31aa0c6ca07201e81405e823343a847699d29b55"
                 },
                 "time": "2018-11-13T11:03:59+00:00",
@@ -55,7 +55,7 @@
                 "version_normalized": "dev-IBET-126",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-field-extensions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-field-extensions.git",
                     "reference": "d5bf5f512c1ab98e6aef58bf99a9dc3ea0c809fd"
                 },
                 "time": "2024-01-03T14:45:52+00:00",
@@ -75,7 +75,7 @@
                 "version_normalized": "dev-feature/caching",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-field-extensions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-field-extensions.git",
                     "reference": "f39cd07f5ddb285bc169ec1768f732f9c32d67b2"
                 },
                 "time": "2025-10-15T10:36:17+00:00",
@@ -95,7 +95,7 @@
                 "version_normalized": "dev-feature/paragraphs",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-field-extensions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-field-extensions.git",
                     "reference": "0e58a2ca4586a859557616d1d704d56760ded575"
                 },
                 "time": "2024-11-29T10:55:18+00:00",
@@ -115,7 +115,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/twig-field-extensions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/twig-field-extensions.git",
                     "reference": "10f64876654f2a1b484526cb55b5d863d05e5193"
                 },
                 "time": "2025-01-07T15:03:47+00:00",

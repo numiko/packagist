@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/redirect-unpublished.git",
+                    "url": "git@ssh.bitbucket.org:numiko/redirect-unpublished.git",
                     "reference": "a4a0e9ad6d53aa5a4f3bea718b109e7911e0c5b6"
                 },
                 "time": "2026-08-12T15:14:55+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/custom-block-permissions.git",
+                    "url": "git@ssh.bitbucket.org:numiko/custom-block-permissions.git",
                     "reference": "2998695be169cd464d9bd321abc3445004535db8"
                 },
                 "time": "2025-07-17T15:04:52+00:00",

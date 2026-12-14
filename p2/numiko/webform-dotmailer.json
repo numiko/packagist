@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform-dotmailer.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform-dotmailer.git",
                     "reference": "22214a645660eae9bc03167c85140c62d48e1768"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform-dotmailer.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform-dotmailer.git",
                     "reference": "c9189fb72d17c6cefb8594294fc644944f3f0b28"
                 },
                 "dist": {

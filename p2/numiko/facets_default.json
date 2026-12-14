@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-default.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-default.git",
                     "reference": "1757983fd6381c304ac9319a2eb001376d6a658a"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/facets-default.git",
+                    "url": "git@ssh.bitbucket.org:numiko/facets-default.git",
                     "reference": "8ed1a72918b9dfa4d25a33cfeba1e91db4674cb5"
                 },
                 "dist": {

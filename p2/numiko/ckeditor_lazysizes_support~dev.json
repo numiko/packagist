@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ckeditor-lazysizes-support.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ckeditor-lazysizes-support.git",
                     "reference": "78f2f48581358911f8e89ef6cac0915fedc7cbe5"
                 },
                 "time": "2025-01-07T14:44:17+00:00",

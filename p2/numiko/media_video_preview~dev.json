@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "3b0fa8ac1c988e17865d73e70f2d3bd5a43d9481"
                 },
                 "time": "2022-11-24T10:59:16+00:00",
@@ -27,7 +27,7 @@
                 "version_normalized": "dev-8.x-2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "209aba197d4bf1e4dff45df3d62ed46829223a08"
                 },
                 "time": "2019-03-12T15:26:06+00:00",
@@ -46,7 +46,7 @@
                 "version_normalized": "dev-feature/d11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "7dcf2ceaf121ea688bbe70eb9c8a55a79c6ba948"
                 },
                 "time": "2026-08-06T10:13:52+00:00",
@@ -65,7 +65,7 @@
                 "version_normalized": "dev-release/3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "78752b830e1ee1e8213da6a59794f82828f27b18"
                 },
                 "time": "2022-12-07T11:40:55+00:00",
@@ -84,7 +84,7 @@
                 "version_normalized": "dev-release/4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "39b26fad0650e90442dc3e4c01e13f10ce2286f5"
                 },
                 "time": "2024-01-04T11:25:15+00:00",
@@ -103,7 +103,7 @@
                 "version_normalized": "dev-release/5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-video-preview.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-video-preview.git",
                     "reference": "feb0a6d1a5d3efc77d7f86d758d5a35cb29e60d7"
                 },
                 "time": "2026-08-06T10:31:39+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-schema.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-schema.git",
                     "reference": "8423c7e71d52ea09c368547d1a65501dad986a15"
                 },
                 "require": {
@@ -34,7 +34,7 @@
                 "version_normalized": "dev-release/2.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-schema.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-schema.git",
                     "reference": "4bb8ed98f76ea8300df305557fc145fb82743acb"
                 },
                 "require": {

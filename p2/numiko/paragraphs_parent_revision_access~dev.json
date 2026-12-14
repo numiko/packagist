@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/drupal-11-compatibility",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/paragraphs-parent-revision-access.git",
+                    "url": "git@ssh.bitbucket.org:numiko/paragraphs-parent-revision-access.git",
                     "reference": "61282b2ba538f1ddb9413628ed5705efeb88f11f"
                 },
                 "time": "2026-09-11T13:24:53+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/paragraphs-parent-revision-access.git",
+                    "url": "git@ssh.bitbucket.org:numiko/paragraphs-parent-revision-access.git",
                     "reference": "98a6744a56ffea5aa789d9abd5baf5e738a46daa"
                 },
                 "time": "2023-10-17T07:39:42+00:00",

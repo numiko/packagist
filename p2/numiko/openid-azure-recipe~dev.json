@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/openid-azure.git",
+                    "url": "git@ssh.bitbucket.org:numiko/openid-azure.git",
                     "reference": "51db8cf47852589f0f041a2f3a5f986901b6a540"
                 },
                 "require": {

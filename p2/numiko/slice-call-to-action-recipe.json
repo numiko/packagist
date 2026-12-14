@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-call-to-action-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-call-to-action-recipe.git",
                     "reference": "693a83a2f72c57fc2562b111d71fcfec6799fc9b"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-call-to-action-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-call-to-action-recipe.git",
                     "reference": "a377e11cdd279967ca38c8d5e5c1d6d6724a05fa"
                 },
                 "dist": {
@@ -54,7 +54,7 @@
                 "version_normalized": "1.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-call-to-action-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-call-to-action-recipe.git",
                     "reference": "4b955b1c4c2cb22d98bd22c079222eafb7ea5da8"
                 },
                 "dist": {

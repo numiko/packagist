@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/purge-url-queuer.git",
+                    "url": "git@ssh.bitbucket.org:numiko/purge-url-queuer.git",
                     "reference": "2a0acef6b252af01cf23bd676e106c5434a5f93e"
                 },
                 "require": {

@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/autotagging.git",
+                    "url": "git@ssh.bitbucket.org:numiko/autotagging.git",
                     "reference": "ae6eeebe9f2620e6c622fb4ad7e787522fc9bf37"
                 },
                 "dist": {

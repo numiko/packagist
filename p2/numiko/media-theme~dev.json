@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/config-menu",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-theme.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-theme.git",
                     "reference": "143b46bc90795b7dd1a8f854da7323baba8fe20e"
                 },
                 "time": "2024-04-24T09:05:30+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-feature/d11-core-version-requirement",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-theme.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-theme.git",
                     "reference": "3b91952e5dd64f8f3c6ddde831d6506c6ed7c263"
                 },
                 "time": "2025-11-12T10:12:57+00:00",
@@ -45,7 +45,7 @@
                 "version_normalized": "dev-feature/d11-refactor",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-theme.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-theme.git",
                     "reference": "ded49a87f4c2af4ae53fd368ddcec4284403cb81"
                 },
                 "time": "2025-12-05T14:59:23+00:00",
@@ -64,7 +64,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-theme.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-theme.git",
                     "reference": "dd91ff25bcc005fd4bea73c17e771739d31acb6c"
                 },
                 "time": "2026-02-02T09:49:31+00:00",

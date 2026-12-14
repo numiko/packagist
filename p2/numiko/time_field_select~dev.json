@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/drupal-11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/time-field-select.git",
+                    "url": "git@ssh.bitbucket.org:numiko/time-field-select.git",
                     "reference": "cfb8f9acaa70e459c0152c1f6c4d0b16a0d8150e"
                 },
                 "time": "2025-07-29T14:10:03+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/time-field-select.git",
+                    "url": "git@ssh.bitbucket.org:numiko/time-field-select.git",
                     "reference": "68a933bade732eec87d1c97aa400ca26198f7dd1"
                 },
                 "time": "2025-07-29T14:33:45+00:00",

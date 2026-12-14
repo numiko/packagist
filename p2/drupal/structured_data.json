@@ -7,7 +7,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "c2882df15ef0f76518fd38c446d3363de244fd95"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "3c58f54206da573f4fbfe007d4d3b7ec2980775c"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "27452a5018de5d4a3f03668574b6ef0ebf76b768"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "8.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "9353d81c7f7e198073a02662d54e81cb4467b80c"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "8.1.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "48d5be75e5150d68c3f50b46b8ab09948e28c804"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "8.1.6.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "45790476b029ed0e0c94cca8e0a03e388d32661f"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "8.1.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "a8263a06b5d5cdc2fd1bf3e1b17929b9b3151f06"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "058362019180f129bea13358ac816a87458a4672"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "8.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "6e5ba47810e86e4310cf6318baef7261adfb1c65"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "8.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "53e3e2243b362a12e920f8933fe4772f4d5cbbe1"
                 },
                 "dist": {

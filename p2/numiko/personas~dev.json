@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/d9-personas.git",
+                    "url": "git@ssh.bitbucket.org:numiko/d9-personas.git",
                     "reference": "0cdb06e1dcb1e78aa1c5079dca88c7af9172145b"
                 },
                 "time": "2026-06-15T09:29:01+00:00",

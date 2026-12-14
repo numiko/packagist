@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "6b95e782fac6e52630d4f83e07c1635371e846b5"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "4bb5e58b7b05f16af9eb076a910ee0c8ef65de7a"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "fbebde42cdc0e6ad45ae1c455817d701cd09f0b2"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "2502a7f32e0e0317c68d6a6c6fa3a23844171e70"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "3.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "0352300cd5fa6c15d9b5d23a5d89a4c148cda3fb"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "3.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "93d7d96a7b28fb877b5935c21eac1650ac1b7577"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "3.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "61415110e193dcdc19ad514e84eea14c04bcdcd7"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "3.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "6fe3290bec368a4ba8c424c39750aac1c6a12cfc"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "3.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "40dbc835cf440b1926380267ba3baf7c590b1b7d"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "4.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-linkit.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-linkit.git",
                     "reference": "ee3eaa4008ae7ff2c6458a5cde1ef096f44311c5"
                 },
                 "dist": {

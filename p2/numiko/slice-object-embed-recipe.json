@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-object-embed-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-object-embed-recipe.git",
                     "reference": "b5b256e45cbc8b3a09f3c7586427a3e5ed236632"
                 },
                 "dist": {

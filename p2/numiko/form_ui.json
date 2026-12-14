@@ -7,7 +7,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "17689aa7e2f9ab6d9a10b9a645852b08d97dbb05"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "21ab19e88a0c8492df2661dcc3589b97c4892c76"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "17b4466a971cabcf8c7d175ac5bcdee8112e7f3e"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "764432219cbc34c55a99e75b30fef57f9d72c354"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "1.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f854fb268d87056b6f5798ac4d3c81b221947afc"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "1.1.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "52d52b65366188d209c60544c7633ea4069f038b"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "1.1.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "cf4c8e92ef6bee57cd66144d1b92a0f17d3237a3"
                 },
                 "dist": {
@@ -182,7 +182,7 @@
                 "version_normalized": "1.1.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "03663f842a69f75664c4326bbb041833b06721b3"
                 },
                 "dist": {
@@ -207,7 +207,7 @@
                 "version_normalized": "1.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "2928486912b8c5dcb9cdb36e2efac0298b3808ab"
                 },
                 "dist": {
@@ -232,7 +232,7 @@
                 "version_normalized": "1.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "554c68f2f461f9b05ef3bb189f3120215517f333"
                 },
                 "dist": {
@@ -257,7 +257,7 @@
                 "version_normalized": "1.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "04b61551e3712d27c5f869be9ae8e46fa9f56aaf"
                 },
                 "dist": {
@@ -282,7 +282,7 @@
                 "version_normalized": "1.2.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "16df279604068de1d1ae97f2cc2234d30289999d"
                 },
                 "dist": {
@@ -307,7 +307,7 @@
                 "version_normalized": "1.2.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "cb400ad04c26013b161f6d2162033a47e7e7bad5"
                 },
                 "dist": {
@@ -332,7 +332,7 @@
                 "version_normalized": "1.2.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "12239add7b1f5fa56941ba4545c43764f0556816"
                 },
                 "dist": {
@@ -357,7 +357,7 @@
                 "version_normalized": "1.2.5.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "cb37ddea8ce435489005a45861d44c49c40153f4"
                 },
                 "dist": {
@@ -382,7 +382,7 @@
                 "version_normalized": "1.2.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "142c8e172f7f760577dd6abf9aa172358f5137f2"
                 },
                 "dist": {
@@ -407,7 +407,7 @@
                 "version_normalized": "1.2.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "5c91fd6b63be6ae272c19627771f232850d5aa07"
                 },
                 "dist": {
@@ -432,7 +432,7 @@
                 "version_normalized": "1.2.8.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "8ddc7934dad60087da6e9b41d19dae52621c732c"
                 },
                 "dist": {
@@ -457,7 +457,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "64ae46505d609627e6119885c3024581e55e2908"
                 },
                 "dist": {
@@ -482,7 +482,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "454f02d9e54b6e5cbedb2a9b9a522a981c0d8404"
                 },
                 "dist": {
@@ -507,7 +507,7 @@
                 "version_normalized": "2.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "38269b14f6555b2931b409eb8b03995896d03a4e"
                 },
                 "dist": {
@@ -532,7 +532,7 @@
                 "version_normalized": "2.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "226c7d3ff0d3b4da6c42d8cfc5dc28b29d4145a7"
                 },
                 "dist": {
@@ -557,7 +557,7 @@
                 "version_normalized": "2.0.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "4f03d6faf1721af6de0ea4be98eacecbb85fb7a7"
                 },
                 "dist": {
@@ -582,7 +582,7 @@
                 "version_normalized": "2.0.4.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "4f03d6faf1721af6de0ea4be98eacecbb85fb7a7"
                 },
                 "dist": {
@@ -607,7 +607,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "2a15a155b6e31e3e6ac7b6f884828681d750b7a9"
                 },
                 "dist": {
@@ -632,7 +632,7 @@
                 "version_normalized": "2.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "306f106dc4ee21f589296907657eca0cb04a22f2"
                 },
                 "dist": {
@@ -657,7 +657,7 @@
                 "version_normalized": "2.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "569e4d3e38fab04fef8ef8b301541d13df6ea835"
                 },
                 "dist": {
@@ -682,7 +682,7 @@
                 "version_normalized": "2.2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "fb41943521a292a0ce38059ea3fbc2cd86219d68"
                 },
                 "dist": {
@@ -707,7 +707,7 @@
                 "version_normalized": "2.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f29588e04c39cb3856b1adbfdafa3f7fcfba5e6f"
                 },
                 "dist": {
@@ -732,7 +732,7 @@
                 "version_normalized": "2.3.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "4865c540ca52f3ee6c8fbc841ec5eb44c8ff3d54"
                 },
                 "dist": {
@@ -757,7 +757,7 @@
                 "version_normalized": "2.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "54cad1dcb3205e01a09c470ad28d55df0760c78b"
                 },
                 "dist": {
@@ -782,7 +782,7 @@
                 "version_normalized": "2.4.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "728b886be31cab595e79c79b98d047d38132d076"
                 },
                 "dist": {
@@ -807,7 +807,7 @@
                 "version_normalized": "2.4.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "54cad1dcb3205e01a09c470ad28d55df0760c78b"
                 },
                 "dist": {
@@ -832,7 +832,7 @@
                 "version_normalized": "2.4.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f048165d9b84aeadf7846b0e975c2bf53914a5a2"
                 },
                 "dist": {
@@ -857,7 +857,7 @@
                 "version_normalized": "2.4.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "cb4a4b0f4fb1f7075033d964a1ce8af2615ae6dc"
                 },
                 "dist": {
@@ -882,7 +882,7 @@
                 "version_normalized": "2.4.2.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "28ad768061a32018df4cf7bda85e684249401602"
                 },
                 "dist": {
@@ -907,7 +907,7 @@
                 "version_normalized": "2.4.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f11bf6926497eb05a6203290294e4c40a4be6c03"
                 },
                 "dist": {
@@ -932,7 +932,7 @@
                 "version_normalized": "2.5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "dd2e125edbd464a2a29736ca9fe9580b144a8a80"
                 },
                 "dist": {
@@ -957,7 +957,7 @@
                 "version_normalized": "2.5.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "cdef4a19cb05559deea8dc4d7b56b2867530bcaa"
                 },
                 "dist": {
@@ -982,7 +982,7 @@
                 "version_normalized": "2.5.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "7bfd0de2cde216562359a3e22ae74266157ea2d8"
                 },
                 "dist": {
@@ -1007,7 +1007,7 @@
                 "version_normalized": "2.5.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "1cf82db4f688aab0d17eed01b7938df9fc0cf409"
                 },
                 "dist": {
@@ -1032,7 +1032,7 @@
                 "version_normalized": "2.5.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "148c056466110838bd18b5d331eddba7558346d6"
                 },
                 "dist": {
@@ -1057,7 +1057,7 @@
                 "version_normalized": "2.5.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "65e90bf211c2a750934a5dcaad996d8d547cdc03"
                 },
                 "dist": {
@@ -1082,7 +1082,7 @@
                 "version_normalized": "2.6.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "415498e82b9288043ccb9c5b5813b47045a91526"
                 },
                 "dist": {
@@ -1107,7 +1107,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "aae292f2b0c20e9a31e73f16eb5d539954398c15"
                 },
                 "dist": {
@@ -1132,7 +1132,7 @@
                 "version_normalized": "3.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "713b541d52cf902a66148363a9cddfe5d452e964"
                 },
                 "dist": {
@@ -1157,7 +1157,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "228deafdee8bebc0028d2d8a54245870b0315724"
                 },
                 "dist": {
@@ -1182,7 +1182,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "ab4ccb1759c74e2f5c2361809c91830614396e5c"
                 },
                 "dist": {
@@ -1207,7 +1207,7 @@
                 "version_normalized": "8.1.10.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "cf2b33eaf8fb7db6c07a95ba2db7a5e2864b2550"
                 },
                 "dist": {
@@ -1232,7 +1232,7 @@
                 "version_normalized": "8.1.11.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "99bbe5afa75c6f03d8080a55df6b65c7070d9a39"
                 },
                 "dist": {
@@ -1257,7 +1257,7 @@
                 "version_normalized": "8.1.12.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "d4444a5f233de776c2436127a7ef9c2212a98dc7"
                 },
                 "dist": {
@@ -1282,7 +1282,7 @@
                 "version_normalized": "8.1.13.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "cb6542c94b50ddb08e47755cbf19964418d84e81"
                 },
                 "dist": {
@@ -1307,7 +1307,7 @@
                 "version_normalized": "8.1.14.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "0abd9e0d80e6ad99ee3c1804468843d4db65c83a"
                 },
                 "dist": {
@@ -1332,7 +1332,7 @@
                 "version_normalized": "8.1.15.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "98cb462a68db9958bf4d5d49150b015a65c3206b"
                 },
                 "dist": {
@@ -1357,7 +1357,7 @@
                 "version_normalized": "8.1.15.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "32b081d159f9d8a9b92a593ec3a9f9480bec45e2"
                 },
                 "dist": {
@@ -1382,7 +1382,7 @@
                 "version_normalized": "8.1.16.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "7eb7e596f736ff05744ed251e4b8734aa7c1dec4"
                 },
                 "dist": {
@@ -1407,7 +1407,7 @@
                 "version_normalized": "8.1.17.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f38ecf490e79d21c4b24593ea91e7e94e21ff66c"
                 },
                 "dist": {
@@ -1432,7 +1432,7 @@
                 "version_normalized": "8.1.18.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "e553910ba161a654cde131cbd636bd246bf6bfb2"
                 },
                 "dist": {
@@ -1457,7 +1457,7 @@
                 "version_normalized": "8.1.19.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "1f9e20984f5c834b0f128e79ae5d8820e6bd3614"
                 },
                 "dist": {
@@ -1482,7 +1482,7 @@
                 "version_normalized": "8.1.19.0-beta",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "679543eecb42b2c867167743771a60a9ddbe5869"
                 },
                 "dist": {
@@ -1507,7 +1507,7 @@
                 "version_normalized": "8.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f5d892e00aa6a2df7d29c42ba482740ca0be2d36"
                 },
                 "dist": {
@@ -1532,7 +1532,7 @@
                 "version_normalized": "8.1.20.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f1a8e6cb78d0d8d29dc084e63363f538b3da4302"
                 },
                 "dist": {
@@ -1557,7 +1557,7 @@
                 "version_normalized": "8.1.21.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "acd5e82e497a06f3de1d3d95112e3daeb7a3b4a7"
                 },
                 "dist": {
@@ -1582,7 +1582,7 @@
                 "version_normalized": "8.1.22.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "21ab19e88a0c8492df2661dcc3589b97c4892c76"
                 },
                 "dist": {
@@ -1607,7 +1607,7 @@
                 "version_normalized": "8.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f56fb2cd7ae6c0362a6967168e279239c220cfbc"
                 },
                 "dist": {
@@ -1632,7 +1632,7 @@
                 "version_normalized": "8.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "52c6ae34791ca2daaaa1250ca711ea3f7a65e8d4"
                 },
                 "dist": {
@@ -1657,7 +1657,7 @@
                 "version_normalized": "8.1.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "5c1187938589da1475e8d179992bf66ae29b2a87"
                 },
                 "dist": {
@@ -1682,7 +1682,7 @@
                 "version_normalized": "8.1.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "bfec714aa1de9e5ad248d310f0033e31938ff964"
                 },
                 "dist": {
@@ -1707,7 +1707,7 @@
                 "version_normalized": "8.1.7.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "20170680ebb6385553469b87f56551a865be7e35"
                 },
                 "dist": {
@@ -1732,7 +1732,7 @@
                 "version_normalized": "8.1.8.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "8e2675c1c7e1242b0ea214ca732acb7cbdccc06c"
                 },
                 "dist": {
@@ -1757,7 +1757,7 @@
                 "version_normalized": "8.1.9.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/form-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/form-ui.git",
                     "reference": "f5f1cbd73965d23521e0ce5a094f85663aa86735"
                 },
                 "dist": {

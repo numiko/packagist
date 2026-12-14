@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/webform-field-selector.git",
+                    "url": "git@ssh.bitbucket.org:numiko/webform-field-selector.git",
                     "reference": "d76c97f24349e5bd10bd93250d2c339f9176f2c5"
                 },
                 "time": "2017-11-30T12:19:29+00:00",

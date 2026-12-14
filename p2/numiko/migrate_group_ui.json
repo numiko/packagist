@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migrate-group-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migrate-group-ui.git",
                     "reference": "af198283cad5f7cecf947da11988fcdfde04518f"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "8.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migrate-group-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migrate-group-ui.git",
                     "reference": "782ce8aeb2328f54aab8163f78c33916f3362312"
                 },
                 "dist": {
@@ -67,7 +67,7 @@
                 "version_normalized": "8.2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migrate-group-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migrate-group-ui.git",
                     "reference": "5019f874144363bdfffe8ba6ae2a2655e88a925d"
                 },
                 "dist": {
@@ -97,7 +97,7 @@
                 "version_normalized": "8.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/migrate-group-ui.git",
+                    "url": "git@ssh.bitbucket.org:numiko/migrate-group-ui.git",
                     "reference": "e22f1bd6ecfd501283f6706a184462ddb6439c6e"
                 },
                 "dist": {

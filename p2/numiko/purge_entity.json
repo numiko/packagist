@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/purge-entity.git",
+                    "url": "git@ssh.bitbucket.org:numiko/purge-entity.git",
                     "reference": "d72f0fca5c13c3e34355b5df400be1387faeb8b9"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/purge-entity.git",
+                    "url": "git@ssh.bitbucket.org:numiko/purge-entity.git",
                     "reference": "8533e9b75791475b16fd8c2756e4781b792415d2"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/purge-entity.git",
+                    "url": "git@ssh.bitbucket.org:numiko/purge-entity.git",
                     "reference": "02d88d0cdd8184ac90dcdff976771d27e9a36d47"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/purge-entity.git",
+                    "url": "git@ssh.bitbucket.org:numiko/purge-entity.git",
                     "reference": "3feab31003728af301f14fad5d2354d55d9d43f7"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "1.1.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/purge-entity.git",
+                    "url": "git@ssh.bitbucket.org:numiko/purge-entity.git",
                     "reference": "cd32cf3b5b38b02c73f43250d0830068302d58d2"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "1.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/purge-entity.git",
+                    "url": "git@ssh.bitbucket.org:numiko/purge-entity.git",
                     "reference": "f076b232b29335ee0cdeb6aa742788bb2a69d4b0"
                 },
                 "dist": {

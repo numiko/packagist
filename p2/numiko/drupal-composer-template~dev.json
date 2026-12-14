@@ -7,7 +7,7 @@
                 "version_normalized": "dev-FEF-270",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "cde6fa54e2d078e74ab3dc457fa06ffc99d2dfec"
                 },
                 "require": {
@@ -220,7 +220,7 @@
                 "version_normalized": "dev-FEF-368",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "26372041139c38c5f67253e064005614eb2e5e07"
                 },
                 "require": {
@@ -427,7 +427,7 @@
                 "version_normalized": "dev-SKP-305",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "1f00a00233b6a13bd43b2aca44f0a05e5e01ef4e"
                 },
                 "require": {
@@ -628,7 +628,7 @@
                 "version_normalized": "dev-SKP-309",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "91c67ec5956b95511b54e695f3e0ed2048febc33"
                 },
                 "require": {
@@ -829,7 +829,7 @@
                 "version_normalized": "dev-SKP-391-restart-unless-stopped",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "f283a6f131568a2aba0dce9f3cb1021c0eb58def"
                 },
                 "require": {
@@ -1036,7 +1036,7 @@
                 "version_normalized": "dev-feature/3.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "78924cac99cfbd89ae26e5285168a035892a0a23"
                 },
                 "require": {
@@ -1255,7 +1255,7 @@
                 "version_normalized": "dev-feature/SKP-309-nvmrc-copy",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "3bbcc7fd9d39f760bfb4137ef5a81fe700d2bd99"
                 },
                 "require": {
@@ -1456,7 +1456,7 @@
                 "version_normalized": "dev-feature/claude",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "b94c43b72c633f382349f628c122e3da73367f59"
                 },
                 "require": {
@@ -1663,7 +1663,7 @@
                 "version_normalized": "dev-feature/d11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "56a7460be2bf893aa744c71d83ab4599964fdffc"
                 },
                 "require": {
@@ -1876,7 +1876,7 @@
                 "version_normalized": "dev-feature/listing-amends",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "52dead334847d9210c48880aeb4699fb604102da"
                 },
                 "require": {
@@ -2081,7 +2081,7 @@
                 "version_normalized": "dev-feature/next-release",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "105aa211dc985baed549d06c8105e4a29fbb6345"
                 },
                 "require": {
@@ -2295,7 +2295,7 @@
                 "version_normalized": "dev-feature/php-8.4",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "38a40abb174d339a606ff1af0a4da3561d9e1cf8"
                 },
                 "require": {
@@ -2496,7 +2496,7 @@
                 "version_normalized": "dev-feature/profile-detach",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "4c7bfd1b83ec4b941976f01d2d3de8fb56974727"
                 },
                 "require": {
@@ -2709,7 +2709,7 @@
                 "version_normalized": "dev-fix/readme",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "fb7b65051436afd5ebe1b51147bd6a838bdbd844"
                 },
                 "require": {
@@ -2916,7 +2916,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "3d2ce0d8d823c426303eb6f8e893e8435fd51bdc"
                 },
                 "require": {
@@ -3129,7 +3129,7 @@
                 "version_normalized": "dev-previous",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "dab9f687243a84eef6db26b9451c45cbc7ca332c"
                 },
                 "require": {
@@ -3319,7 +3319,7 @@
                 "version_normalized": "dev-release/4.1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "35023580a4fbb0d66ff659e91598eb14394f76ee"
                 },
                 "require": {
@@ -3527,7 +3527,7 @@
                 "version_normalized": "dev-release/4.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/drupal-composer-template.git",
+                    "url": "git@ssh.bitbucket.org:numiko/drupal-composer-template.git",
                     "reference": "24a9baab9778ec54d70d747a1e4cf5c20dcafedc"
                 },
                 "require": {

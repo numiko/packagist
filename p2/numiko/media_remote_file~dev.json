@@ -7,7 +7,7 @@
                 "version_normalized": "dev-fix/test-error",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "0cf1ba7ee1276fb4d84610cef47dadcf40a75117"
                 },
                 "time": "2025-01-29T09:09:01+00:00",
@@ -20,7 +20,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-remote-file.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-remote-file.git",
                     "reference": "9dadc35220b90ca677f677a055b8487e639dbacc"
                 },
                 "time": "2026-06-10T09:06:24+00:00",

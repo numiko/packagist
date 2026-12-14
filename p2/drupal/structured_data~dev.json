@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "53e3e2243b362a12e920f8933fe4772f4d5cbbe1"
                 },
                 "time": "2026-02-02T10:03:37+00:00",
@@ -27,7 +27,7 @@
                 "version_normalized": "dev-feature/validate_tokens_museum",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/structured-data.git",
+                    "url": "git@ssh.bitbucket.org:numiko/structured-data.git",
                     "reference": "0ded8e8269867b05b3d59794268c994e1450d7f7"
                 },
                 "time": "2018-01-18T14:53:39+00:00",

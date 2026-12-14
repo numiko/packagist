@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-landing-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-landing-recipe.git",
                     "reference": "621c78f7a09ebb30b6cad7a11730fc614ce5ea19"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/content-landing-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/content-landing-recipe.git",
                     "reference": "ca95106bd9ac582a7ad17dc7c65ee814dd11f112"
                 },
                 "dist": {

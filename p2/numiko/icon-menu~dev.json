@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "a81fe142b186bc07e0373726725d5af688541674"
                 },
                 "time": "2019-08-22T10:58:49+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/icon-menu.git",
+                    "url": "git@ssh.bitbucket.org:numiko/icon-menu.git",
                     "reference": "1d4343460d1d978a42a548dc0376614e1b768038"
                 },
                 "time": "2026-02-03T11:54:29+00:00",

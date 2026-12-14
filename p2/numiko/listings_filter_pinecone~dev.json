@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/query-plugin",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter-pinecone.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter-pinecone.git",
                     "reference": "85b1e5647341f72c259cadfbc47070c3c4d9e139"
                 },
                 "require": {
@@ -31,7 +31,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter-pinecone.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter-pinecone.git",
                     "reference": "bbc3725b8cfba74f80c47f3afa5694bfba7459ef"
                 },
                 "require": {

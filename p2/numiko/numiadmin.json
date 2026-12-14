@@ -7,7 +7,7 @@
                 "version_normalized": "0.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiadmin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiadmin.git",
                     "reference": "7752d701fa98f60e682880aed04d193f617602e5"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "0.2.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiadmin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiadmin.git",
                     "reference": "88777fcf105f07e6a2daa21ce970cfdc50bb9484"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "0.3.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiadmin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiadmin.git",
                     "reference": "3d532ca7cc5afb6885a2e37e08f8b6f52363a56d"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "0.4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiadmin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiadmin.git",
                     "reference": "0c391cc6de1f0a72fa0061b1fecb3cb44f605497"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiadmin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiadmin.git",
                     "reference": "217eebe2cbe9ce5c287f4cb56b66222bd1ef456e"
                 },
                 "dist": {
@@ -135,7 +135,7 @@
                 "version_normalized": "1.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/numiadmin.git",
+                    "url": "git@ssh.bitbucket.org:numiko/numiadmin.git",
                     "reference": "b8633eb4555e886786976bb823b2a7c8e99469c8"
                 },
                 "dist": {

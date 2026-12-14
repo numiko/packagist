@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "09a1079d4ac46f6acba5b96e86cc9053d1068921"
                 },
                 "dist": {
@@ -26,7 +26,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "f695c5cae8a34c14e055ed259d522132985a4690"
                 },
                 "dist": {
@@ -45,7 +45,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "6608a9f9bd860b0571aa73072a7bec82888cb7f2"
                 },
                 "dist": {
@@ -64,7 +64,7 @@
                 "version_normalized": "2.0.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "70534886d19f8f40fbe2c5b81b7f8e4635a13d88"
                 },
                 "dist": {
@@ -83,7 +83,7 @@
                 "version_normalized": "2.0.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "cffa2065dc161491f8c4d859d72770401a118606"
                 },
                 "dist": {
@@ -102,7 +102,7 @@
                 "version_normalized": "2.0.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "5d923b4849036fe04d2ece22ceafd45cae31f0e7"
                 },
                 "dist": {
@@ -121,7 +121,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "638e7f5f965b10e1d0ce938836983bf1ebc83249"
                 },
                 "dist": {
@@ -140,7 +140,7 @@
                 "version_normalized": "2.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "181f248881b8a7277a1a55ed62f2a1a324c2118a"
                 },
                 "dist": {
@@ -159,7 +159,7 @@
                 "version_normalized": "2.1.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "f657897c57ff2d602978df1f5cdbb807c2abbfbe"
                 },
                 "dist": {
@@ -178,7 +178,7 @@
                 "version_normalized": "2.1.3.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "bf2d8dc12d8b6e59773474d19121ff87fcbbc39a"
                 },
                 "dist": {
@@ -197,7 +197,7 @@
                 "version_normalized": "2.1.4.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "c02330bea4cea5fdb9e76deef6662723c1d9d58e"
                 },
                 "dist": {
@@ -216,7 +216,7 @@
                 "version_normalized": "2.1.5.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "f48888606572704dab13aba3f20d82f43506868b"
                 },
                 "dist": {
@@ -235,7 +235,7 @@
                 "version_normalized": "2.1.6.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/domain-simple-sitemap.git",
+                    "url": "git@ssh.bitbucket.org:numiko/domain-simple-sitemap.git",
                     "reference": "22e9e65d90e9a05c174ca595ac9564180d55845a"
                 },
                 "dist": {

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-UOLREBLD-1716-facet-search-id-in-results",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "e7198954412aebc4e563ff8433d484db33ca5dc6"
                 },
                 "require": {
@@ -31,7 +31,7 @@
                 "version_normalized": "dev-bugfix/FEF-303-no-site-index-ok",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "f4dccdfafce725188d430ff3adc884177049502d"
                 },
                 "require": {
@@ -55,7 +55,7 @@
                 "version_normalized": "dev-feature/SKP-56-autocomplete",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "48439800e37fbed1461f42b34da89d2b2bde11d8"
                 },
                 "require": {
@@ -79,7 +79,7 @@
                 "version_normalized": "dev-feature/alter-query-settings",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "c1d6f03ddd56df118adc5635059aa9551eba9642"
                 },
                 "require": {
@@ -103,7 +103,7 @@
                 "version_normalized": "dev-feature/api",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "8f79b0f6a6c78bab5c95afbd2dc3816dfa915eb7"
                 },
                 "require": {
@@ -129,7 +129,7 @@
                 "version_normalized": "dev-feature/api-tests",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "ae07573c05d3b8197c11a2a21be53e3c9da10ae9"
                 },
                 "require": {
@@ -155,7 +155,7 @@
                 "version_normalized": "dev-feature/entity-list-caching",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "4ea50e6995548dd776e47d67b9e932c66535aa20"
                 },
                 "require": {
@@ -179,7 +179,7 @@
                 "version_normalized": "dev-feature/field-data-option",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "9bc2f1d43dd1f895a50a3de4e726c9b1b600965e"
                 },
                 "require": {
@@ -203,7 +203,7 @@
                 "version_normalized": "dev-feature/global-listings",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "3fa52056811c57cfc6be5300818f5334477ef3a5"
                 },
                 "require": {
@@ -229,7 +229,7 @@
                 "version_normalized": "dev-feature/listing-query-processors-settings-test",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "75c15f3974574dc480965b58bc2af6f9edbbae07"
                 },
                 "require": {
@@ -255,7 +255,7 @@
                 "version_normalized": "dev-feature/listings-filter-ai",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "9270ae09bca0a20ce641593c31ca293a4b74c297"
                 },
                 "require": {
@@ -279,7 +279,7 @@
                 "version_normalized": "dev-feature/listings-without-a-paragraph",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "8ce8ca34d4d97cd013628752c126c446a9009423"
                 },
                 "require": {
@@ -305,7 +305,7 @@
                 "version_normalized": "dev-feature/plugin-sort-pinned-items",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "63e93b1c0d32d106074ef372f3eefe025b7a1067"
                 },
                 "require": {
@@ -329,7 +329,7 @@
                 "version_normalized": "dev-feature/promoted-facet-count-fix",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "db47cd1c0e8ee0c1bbf2d389305a059964a2396f"
                 },
                 "require": {
@@ -353,7 +353,7 @@
                 "version_normalized": "dev-feature/return-only-child-tagged-nodes-if-hierarchical-facet",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "96521fa0ca2a0ac55e547bcf35302dcee42d6c90"
                 },
                 "require": {
@@ -377,7 +377,7 @@
                 "version_normalized": "dev-feature/submodule-api-by-type",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "53f86c86e282a4a2ac54ac123ec8fca40692762c"
                 },
                 "require": {
@@ -401,7 +401,7 @@
                 "version_normalized": "dev-fix/SKP-411-potential-facets-exclusions",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "82255f9d8f3359079a5cf6412eddeb65da9c5965"
                 },
                 "require": {
@@ -425,7 +425,7 @@
                 "version_normalized": "dev-fix/improve-view-mode",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "c97588bdfe8642ae51a7091b811e07579e029cda"
                 },
                 "require": {
@@ -449,7 +449,7 @@
                 "version_normalized": "dev-fix/missing-results-offsets-using-promoted-nodes",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "2e49f68839457d0c520f4d6b6d1e0c87760bc0d6"
                 },
                 "require": {
@@ -473,7 +473,7 @@
                 "version_normalized": "dev-fix/pinned-order-items-legacy",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "49cd8069b612345a52f7827da817abef604abd88"
                 },
                 "require": {
@@ -498,7 +498,7 @@
                 "version_normalized": "dev-legacy/2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "49cd8069b612345a52f7827da817abef604abd88"
                 },
                 "require": {
@@ -523,7 +523,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "5e4ca5073ca3a940b45b87cbe5efd4ad7fe0a8a9"
                 },
                 "require": {
@@ -547,7 +547,7 @@
                 "version_normalized": "dev-release/2.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "49cd8069b612345a52f7827da817abef604abd88"
                 },
                 "require": {
@@ -572,7 +572,7 @@
                 "version_normalized": "dev-release/2.2.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "49cd8069b612345a52f7827da817abef604abd88"
                 },
                 "require": {
@@ -597,7 +597,7 @@
                 "version_normalized": "dev-release/4.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "dd1acb7046f80db9fda7dfc4519d5b07a746c178"
                 },
                 "require": {
@@ -621,7 +621,7 @@
                 "version_normalized": "dev-release/5.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "e17d62dfa564c7275bbd7ecdfb48d5c4c9960b9f"
                 },
                 "require": {
@@ -646,7 +646,7 @@
                 "version_normalized": "dev-task/add-exclude-field-logic",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "7fcfbb8cf70c79806d2b37f4aee0a12f6ff2eb71"
                 },
                 "require": {
@@ -672,7 +672,7 @@
                 "version_normalized": "dev-task/add-keyword-required-property",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "6e46123c7b407551e50471dad0d8a1af0aaa7f57"
                 },
                 "require": {
@@ -698,7 +698,7 @@
                 "version_normalized": "dev-task/d10-dependencies",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/listings-filter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/listings-filter.git",
                     "reference": "10915fc7ade02591d2631e113f8d1416e9df08df"
                 },
                 "require": {

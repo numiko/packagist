@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0-beta1",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/bulk-field-change",
+                    "url": "git@ssh.bitbucket.org:numiko/bulk-field-change",
                     "reference": "29f869cd8e7471924c1ab2ca07e8611ef59b4f96"
                 },
                 "dist": {
@@ -37,7 +37,7 @@
                 "version_normalized": "1.0.0.0-beta2",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/bulk-field-change",
+                    "url": "git@ssh.bitbucket.org:numiko/bulk-field-change",
                     "reference": "87d1e269683253ed124c921ae8f932e00da27dae"
                 },
                 "dist": {

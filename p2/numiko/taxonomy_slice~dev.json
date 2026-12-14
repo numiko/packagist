@@ -7,7 +7,7 @@
                 "version_normalized": "dev-feature/d11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/taxonomy-slice",
+                    "url": "git@ssh.bitbucket.org:numiko/taxonomy-slice",
                     "reference": "2a9004d0551ba543241431e952bc46ec28c2d0c1"
                 },
                 "time": "2026-08-05T14:37:36+00:00",
@@ -26,7 +26,7 @@
                 "version_normalized": "dev-feature/optional-columns",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/taxonomy-slice",
+                    "url": "git@ssh.bitbucket.org:numiko/taxonomy-slice",
                     "reference": "23bddbb744c0d7f1ea9ee2029f1f070ccb9d9126"
                 },
                 "time": "2019-11-28T15:59:22+00:00",
@@ -45,7 +45,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/taxonomy-slice",
+                    "url": "git@ssh.bitbucket.org:numiko/taxonomy-slice",
                     "reference": "3a128a855d3dc29a7c9b2cef96fcf7c500409ea6"
                 },
                 "time": "2026-08-05T14:46:43+00:00",

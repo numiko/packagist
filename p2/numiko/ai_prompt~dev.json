@@ -7,7 +7,7 @@
                 "version_normalized": "dev-IB-29",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-prompt.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-prompt.git",
                     "reference": "f1d539ad49e18f349d1467b572c032313de456d1"
                 },
                 "require": {
@@ -31,7 +31,7 @@
                 "version_normalized": "dev-d11",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-prompt.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-prompt.git",
                     "reference": "47716f6959f493b8acada608cb34d2f9ab8f47dc"
                 },
                 "require": {
@@ -55,7 +55,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/ai-prompt.git",
+                    "url": "git@ssh.bitbucket.org:numiko/ai-prompt.git",
                     "reference": "9072c05e5d9d1c658de0525295b90c8efb2d17f8"
                 },
                 "require": {

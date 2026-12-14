@@ -7,7 +7,7 @@
                 "version_normalized": "2.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-responsive-thumbnail.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-responsive-thumbnail.git",
                     "reference": "6c4462689c87a4ad477cf43287126a5dde37cf1d"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "2.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-responsive-thumbnail.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-responsive-thumbnail.git",
                     "reference": "021bf3a746fa312793af7be64d8b56fbbcc97d94"
                 },
                 "dist": {
@@ -57,7 +57,7 @@
                 "version_normalized": "3.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-responsive-thumbnail.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-responsive-thumbnail.git",
                     "reference": "f243a1136751af5b4920ba7081e50df3c9226ddc"
                 },
                 "dist": {
@@ -82,7 +82,7 @@
                 "version_normalized": "4.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-responsive-thumbnail.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-responsive-thumbnail.git",
                     "reference": "c3062982f1b07325cd752f41a879cabb71e95642"
                 },
                 "dist": {
@@ -107,7 +107,7 @@
                 "version_normalized": "4.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-responsive-thumbnail.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-responsive-thumbnail.git",
                     "reference": "01a29b870c9b5b081220c6920459705e27eccfdb"
                 },
                 "dist": {
@@ -132,7 +132,7 @@
                 "version_normalized": "8.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-responsive-thumbnail.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-responsive-thumbnail.git",
                     "reference": "4fea972800e801b75d5c6f375999e98a0ae13f80"
                 },
                 "dist": {
@@ -157,7 +157,7 @@
                 "version_normalized": "8.1.1.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/media-responsive-thumbnail.git",
+                    "url": "git@ssh.bitbucket.org:numiko/media-responsive-thumbnail.git",
                     "reference": "80ca72cd982d5279b56e70f60bc5d81c3f41d615"
                 },
                 "dist": {

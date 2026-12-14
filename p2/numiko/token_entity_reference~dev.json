@@ -7,7 +7,7 @@
                 "version_normalized": "dev-master",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/token-entity-reference.git",
+                    "url": "git@ssh.bitbucket.org:numiko/token-entity-reference.git",
                     "reference": "80d96b2a8f96d30b9b2aa8722ea900cceff1be69"
                 },
                 "time": "2026-07-23T13:45:31+00:00",

@@ -7,7 +7,7 @@
                 "version_normalized": "dev-8.x-1.x",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/link-template-formatter.git",
+                    "url": "git@ssh.bitbucket.org:numiko/link-template-formatter.git",
                     "reference": "674c89a46143f2e304005806bb6caa32e4989bba"
                 },
                 "time": "2022-09-05T10:14:46+00:00",

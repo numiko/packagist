@@ -7,7 +7,7 @@
                 "version_normalized": "1.0.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-revisions-context.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-revisions-context.git",
                     "reference": "17bf8654ffe2904973544260833ed1704ee3d74d"
                 },
                 "dist": {
@@ -32,7 +32,7 @@
                 "version_normalized": "1.1.0.0",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/entity-reference-revisions-context.git",
+                    "url": "git@ssh.bitbucket.org:numiko/entity-reference-revisions-context.git",
                     "reference": "b579f0b448e117c1b52f662437e19c3fdcf3ddf4"
                 },
                 "dist": {

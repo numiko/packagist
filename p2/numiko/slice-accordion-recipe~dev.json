@@ -7,7 +7,7 @@
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
-                    "url": "git@bitbucket.org:numiko/slice-accordion-recipe.git",
+                    "url": "git@ssh.bitbucket.org:numiko/slice-accordion-recipe.git",
                     "reference": "d2ca1090339be9a49d204850cc605999cb92178d"
                 },
                 "time": "2025-01-13T14:41:20+00:00",
